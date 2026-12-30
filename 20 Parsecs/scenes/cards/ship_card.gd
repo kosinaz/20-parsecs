@@ -1,57 +1,36 @@
-extends VBoxContainer
+extends CardView
 
-signal helped
 
-var card = {
-	"buy": 20,
-	"name": "Freighter3",
-	"speed": 7,
-	"attack": 4,
-	"armor": 5,
-	"cargo": 1,
-	"cargomod": 1,
-	"mod": 1,
-	"crew": 3,
-}
+func handles(value: CardData) -> bool:
+	return value is ShipData
 
-func update_view():
-	if card.has("used"):
-		$"%Used".show()
-		$"%Data".hide()
+
+func _render() -> void:
+	var c := card as ShipData
+	_set_shown("Used", c.used_yard)
+	_set_shown("Data", not c.used_yard)
+	if c.used_yard:
 		return
-	$"%Used".hide()
-	$"%Data".show()
-	$"%BuyLabel".text = str(card.buy) + "K"
-	$"%Speed".text = str(card.speed)
-	$"%Attack".text = str(card.attack)
-	$"%Armor".text = str(card.armor)
-	$"%Cargo".text = str(card.cargo)
-	if card.has("cargomod"):
-		$"%CargoModContainer".show()
-		$"%CargoMod".text = str(card.cargomod)
-	else:
-		$"%CargoModContainer".hide()
-	if card.has("mod"):
-		$"%ModContainer".show()
-		$"%Mod".text = str(card.mod)
-	else:
-		$"%ModContainer".hide()
-	$"%Crew".text = str(card.crew)
+	_set_text("BuyLabel", "%dK" % c.buy)
+	_set_text("Speed", c.speed)
+	_set_text("Attack", c.attack)
+	_set_text("Armor", c.armor)
+	_set_text("Cargo", c.cargo)
+	_set_shown("CargoModContainer", c.cargo_mods > 0)
+	_set_text("CargoMod", c.cargo_mods)
+	_set_shown("ModContainer", c.mods > 0)
+	_set_text("Mod", c.mods)
+	_set_text("Crew", c.crew)
 
-func _on_help_pressed():
-	var text = "Ship\n"
-	if card.has("used"):
-		text += "Buy any ship that is more expensive than the one you have, but suffer 3 damage."
-		emit_signal("helped", text)
-		return
-	text += ""
-	text += str(card.speed) + " speed\n"
-	text += str(card.attack) + " ship attack\n"
-	text += str(card.armor) + " ship armor\n"
-	text += str(card.cargo) + " cargo slot\n"
-	if card.has("cargomod"):
+
+func help_text() -> String:
+	var c := card as ShipData
+	if c.used_yard:
+		return "Ship\nBuy any ship that is more expensive than the one you have, but suffer 3 damage."
+	var text := "Ship\n%d speed\n%d ship attack\n%d ship armor\n%d cargo slot\n" % [
+		c.speed, c.attack, c.armor, c.cargo]
+	if c.cargo_mods > 0:
 		text += "1 cargo/mod slot\n"
-	if card.has("mod"):
+	if c.mods > 0:
 		text += "1 mod slot\n"
-	text += str(card.crew) + " crew slot\n"
-	emit_signal("helped", text)
+	return text + "%d crew slot\n" % c.crew

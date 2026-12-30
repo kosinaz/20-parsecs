@@ -1,0 +1,86 @@
+[gd_resource type="Resource" script_class="CardList" format=3]
+
+[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_0tr5f"]
+[ext_resource type="Script" path="res://game/data/cargo_data.gd" id="2_m16eo"]
+[ext_resource type="Script" path="res://game/data/item_data.gd" id="3_armea"]
+[ext_resource type="Script" path="res://game/data/crew_data.gd" id="4_hnc0l"]
+[ext_resource type="Script" path="res://game/data/card_list.gd" id="5_1w5it"]
+
+[sub_resource type="Resource" id="Resource_ypryn"]
+script = ExtResource("2_m16eo")
+special = 2
+title = "Holotable"
+id = &"holotable"
+buy = 10
+
+[sub_resource type="Resource" id="Resource_f762h"]
+script = ExtResource("2_m16eo")
+destination = "Fatat"
+fame = 2
+rep = "A"
+buy = 20
+patrol = "A"
+patrol_move = 4
+
+[sub_resource type="Resource" id="Resource_6lyuc"]
+script = ExtResource("3_armea")
+is_gear = true
+is_armor = true
+armor = 3
+title = "nai armor"
+id = &"nai_armor"
+buy = 10
+patrol = "A"
+patrol_move = 3
+help = "Gear
+Gain 3 ground armor."
+
+[sub_resource type="Resource" id="Resource_bgg33"]
+script = ExtResource("3_armea")
+is_gear = true
+title = "robe"
+id = &"robe"
+buy = 15
+patrol = "B"
+patrol_move = 4
+help = "Gear
+As long as you have at least 2 positive reputations, have 1 more fame. If you have 4 positive reputations, have 2 additional fame."
+
+[sub_resource type="Resource" id="Resource_d5mda"]
+script = ExtResource("3_armea")
+attack = 1
+title = "torpedo"
+id = &"torpedo"
+buy = 15
+patrol = "D"
+patrol_move = 4
+help = "Gear
+Gain 1 ship attack. If you defeat a patrol that has a fame reward, gain 1 more fame."
+
+[sub_resource type="Resource" id="Resource_qibxr"]
+script = ExtResource("3_armea")
+title = "chrome"
+id = &"chrome"
+buy = 20
+patrol = "C"
+patrol_move = 4
+help = "Gear
+When you gain fame, gain 1 additional fame."
+
+[sub_resource type="Resource" id="Resource_doit0"]
+script = ExtResource("4_hnc0l")
+skills = PackedStringArray("influence", "tactics")
+title = "Sel"
+id = &"sel"
+buy = 10
+
+[sub_resource type="Resource" id="Resource_j2pfg"]
+script = ExtResource("4_hnc0l")
+skills = PackedStringArray("stealth")
+title = "Rev"
+id = &"rev"
+buy = 10
+
+[resource]
+script = ExtResource("5_1w5it")
+cards = Array[ExtResource("1_0tr5f")]([SubResource("Resource_ypryn"), SubResource("Resource_f762h"), SubResource("Resource_6lyuc"), SubResource("Resource_bgg33"), SubResource("Resource_d5mda"), SubResource("Resource_qibxr"), SubResource("Resource_doit0"), SubResource("Resource_j2pfg")])

@@ -1,25 +1,18 @@
-extends VBoxContainer
+extends CardView
 
-signal helped
 
-var card = {
-	"name": "San",
-	"attack": 3,
-	"armor": 4,
-	"skills": ["piloting", "tactics"]
-}
+func handles(value: CardData) -> bool:
+	return value is CharacterData
 
-func _ready():
-	update_view()
 
-func update_view():
-	$"%Attack".text = str(card.attack)
-	$"%Armor".text = str(card.armor)
-	for skill in $"%Skills".get_children():
-		if card.skills.has(skill.name.to_lower()):
-			skill.show()
-		else:
-			skill.hide()
+func _render() -> void:
+	var c := card as CharacterData
+	_set_text("Attack", c.attack)
+	_set_text("Armor", c.armor)
+	_show_skills(c.skills)
 
-func _on_help_pressed():
-	emit_signal("helped", "Character\nSan\n3 ground attack\n4 ground armor\nSkills: piloting, tactics")
+
+func help_text() -> String:
+	var c := card as CharacterData
+	return "Character\n%s\n%d ground attack\n%d ground armor\nSkills: %s" % [
+		c.title, c.attack, c.armor, join_skills(c.skills)]

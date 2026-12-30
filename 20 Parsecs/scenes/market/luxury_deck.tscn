@@ -1,0 +1,126 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://images/fame.png" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/cards/cargo_card.tscn" id="4"]
+[ext_resource type="Texture2D" path="res://images/deck.png" id="5"]
+[ext_resource type="Texture2D" path="res://images/buy.png" id="6"]
+[ext_resource type="Texture2D" path="res://images/skip.png" id="7"]
+[ext_resource type="Script" path="res://scenes/market/market_deck.gd" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/cards/gear_card.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/cards/crew_card.tscn" id="10"]
+[ext_resource type="Texture2D" path="res://images/cargo-bg.png" id="11"]
+[ext_resource type="PackedScene" path="res://scenes/cards/mod_card.tscn" id="12"]
+[ext_resource type="Resource" path="res://data/luxury.tres" id="list"]
+
+[node name="LuxuryDeck" type="TextureRect"]
+unique_name_in_owner = true
+offset_right = 96.0
+offset_bottom = 128.0
+texture = ExtResource("5")
+script = ExtResource("8")
+card_list = ExtResource("list")
+deck_id = &"luxury"
+
+[node name="Bg" type="TextureRect" parent="."]
+visible = false
+modulate = Color(1, 1, 1, 0.0392157)
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -48.0
+offset_top = -48.0
+offset_right = 48.0
+offset_bottom = 48.0
+texture = ExtResource("11")
+
+[node name="DeckType" type="TextureRect" parent="."]
+offset_left = 8.0
+offset_top = 8.0
+offset_right = 20.0
+offset_bottom = 20.0
+texture = ExtResource("2")
+
+[node name="MarginContainer" type="MarginContainer" parent="."]
+anchor_right = 1.0
+anchor_bottom = 1.0
+theme_override_constants/margin_right = 4
+theme_override_constants/margin_top = 4
+theme_override_constants/margin_left = 7
+theme_override_constants/margin_bottom = 4
+
+[node name="Card" type="VBoxContainer" parent="MarginContainer"]
+unique_name_in_owner = true
+offset_left = 7.0
+offset_top = 4.0
+offset_right = 92.0
+offset_bottom = 124.0
+
+[node name="CargoCard" parent="MarginContainer/Card" instance=ExtResource("4")]
+visible = false
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 85.0
+offset_bottom = 81.0
+size_flags_vertical = 3
+
+[node name="CrewCard" parent="MarginContainer/Card" instance=ExtResource("10")]
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 85.0
+offset_bottom = 97.0
+size_flags_vertical = 3
+
+[node name="GearCard" parent="MarginContainer/Card" instance=ExtResource("9")]
+visible = false
+offset_left = 0.0
+offset_top = 144.0
+offset_right = 85.0
+offset_bottom = 225.0
+size_flags_vertical = 3
+
+[node name="ModCard" parent="MarginContainer/Card" instance=ExtResource("12")]
+visible = false
+offset_left = 0.0
+offset_top = 229.0
+offset_right = 85.0
+offset_bottom = 324.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Bottom" type="HBoxContainer" parent="MarginContainer/Card"]
+unique_name_in_owner = true
+offset_top = 101.0
+offset_right = 85.0
+offset_bottom = 120.0
+
+[node name="MarginContainer" type="MarginContainer" parent="MarginContainer/Card/Bottom"]
+offset_right = 57.0
+offset_bottom = 19.0
+size_flags_horizontal = 3
+
+[node name="Buy" type="Button" parent="MarginContainer/Card/Bottom/MarginContainer"]
+unique_name_in_owner = true
+offset_right = 38.0
+offset_bottom = 19.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 10
+disabled = true
+text = "1K"
+icon = ExtResource("6")
+
+[node name="MarginContainer2" type="MarginContainer" parent="MarginContainer/Card/Bottom"]
+offset_left = 61.0
+offset_right = 85.0
+offset_bottom = 19.0
+
+[node name="Skip" type="Button" parent="MarginContainer/Card/Bottom/MarginContainer2"]
+unique_name_in_owner = true
+offset_right = 24.0
+offset_bottom = 19.0
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_font_sizes/font_size = 10
+disabled = true
+icon = ExtResource("7")

@@ -1,0 +1,27 @@
+[gd_resource type="Resource" script_class="CardList" format=3]
+
+[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_bcqa6"]
+[ext_resource type="Script" path="res://game/data/ship_data.gd" id="2_1vdoc"]
+[ext_resource type="Script" path="res://game/data/card_list.gd" id="3_xqr3m"]
+
+[sub_resource type="Resource" id="Resource_v3h56"]
+script = ExtResource("2_1vdoc")
+speed = 5
+attack = 3
+armor = 4
+mods = 1
+title = "Fighter"
+id = &"fighter"
+
+[sub_resource type="Resource" id="Resource_yb30f"]
+script = ExtResource("2_1vdoc")
+speed = 6
+attack = 2
+armor = 3
+mods = 1
+title = "Rigger"
+id = &"rigger"
+
+[resource]
+script = ExtResource("3_xqr3m")
+cards = Array[ExtResource("1_bcqa6")]([SubResource("Resource_v3h56"), SubResource("Resource_yb30f")])

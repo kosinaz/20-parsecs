@@ -69,7 +69,7 @@ func clear():
 		$Drop.hide()
 	if has_node("Barter"):
 		$Barter.hide()
-		$Barter.pressed = false
+		$Barter.button_pressed = false
 	if has_node("Move"):
 		$Move.hide()
 	is_mod = true

@@ -1,0 +1,151 @@
+[gd_resource type="Resource" script_class="CardList" format=3]
+
+[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_iohyi"]
+[ext_resource type="Script" path="res://game/data/job_data.gd" id="2_3tjdm"]
+[ext_resource type="Script" path="res://game/data/card_list.gd" id="3_sj4dm"]
+
+[sub_resource type="Resource" id="Resource_h1ids"]
+script = ExtResource("2_3tjdm")
+skills = PackedStringArray("influence")
+destination = "Bord"
+reward = 5
+rep_gained = "A"
+overclock_rep_lost = "B"
+overclock_fame = 1
+title = "Ahut Favor"
+id = &"ahut_favor"
+patrol = "A"
+patrol_move = 4
+
+[sub_resource type="Resource" id="Resource_4663g"]
+script = ExtResource("2_3tjdm")
+skills = PackedStringArray("knowledge")
+destination = "Ganal"
+reward = 5
+rep_gained = "B"
+overclock_rep_lost = "A"
+overclock_fame = 1
+title = "Basyn Favor"
+id = &"basyn_favor"
+patrol = "B"
+patrol_move = 4
+
+[sub_resource type="Resource" id="Resource_xre1w"]
+script = ExtResource("2_3tjdm")
+skills = PackedStringArray("tactics")
+destination = "Haryl"
+reward = 5
+rep_gained = "C"
+overclock_rep_lost = "D"
+overclock_fame = 1
+title = "Cimp Favor"
+id = &"cimp_favor"
+patrol = "C"
+patrol_move = 4
+
+[sub_resource type="Resource" id="Resource_3dwbs"]
+script = ExtResource("2_3tjdm")
+skills = PackedStringArray("knowledge")
+destination = "Clot"
+reward = 5
+rep_gained = "D"
+overclock_rep_lost = "C"
+overclock_fame = 1
+title = "Dreb Favor"
+id = &"dreb_favor"
+patrol = "D"
+patrol_move = 4
+
+[sub_resource type="Resource" id="Resource_riucg"]
+script = ExtResource("2_3tjdm")
+skills = PackedStringArray("influence", "strength", "tactics", "knowledge", "piloting")
+destination = "Ekes"
+reward = 10
+fame = 2
+title = "Ekes Run"
+id = &"ekes_run"
+patrol = "D"
+patrol_move = 3
+
+[sub_resource type="Resource" id="Resource_sqfk5"]
+script = ExtResource("2_3tjdm")
+skills = PackedStringArray("knowledge", "tactics", "influence", "stealth", "strength")
+destination = "Inab"
+reward = 15
+fame = 1
+title = "Jewel Heist"
+id = &"jewel_heist"
+patrol = "C"
+patrol_move = 3
+
+[sub_resource type="Resource" id="Resource_jgdbl"]
+script = ExtResource("2_3tjdm")
+skills = PackedStringArray("influence", "tech", "strength")
+destination = "Acan"
+reward = 15
+title = "Casino Heist"
+id = &"casino_heist"
+patrol = "D"
+patrol_move = 3
+
+[sub_resource type="Resource" id="Resource_ny83n"]
+script = ExtResource("2_3tjdm")
+skills = PackedStringArray("knowledge", "stealth", "strength")
+destination = "Ekes"
+reward = 8
+fame = 1
+rep_lost = "B"
+title = "Mine Rescue"
+id = &"mine_rescue"
+patrol = "B"
+patrol_move = 3
+
+[sub_resource type="Resource" id="Resource_3eejg"]
+script = ExtResource("2_3tjdm")
+skills = PackedStringArray("knowledge", "stealth", "strength")
+destination = "Jakaf"
+reward = 5
+fame = 2
+rep_gained = "A"
+title = "Freighter Hijack"
+id = &"freighter_hijack"
+patrol = "B"
+patrol_move = 3
+
+[sub_resource type="Resource" id="Resource_vl2o6"]
+script = ExtResource("2_3tjdm")
+skills = PackedStringArray("influence", "knowledge", "tactics")
+destination = "Katak"
+reward = 5
+fame = 1
+title = "Spy Hunt"
+id = &"spy_hunt"
+patrol = "A"
+patrol_move = 3
+
+[sub_resource type="Resource" id="Resource_do86d"]
+script = ExtResource("2_3tjdm")
+skills = PackedStringArray("knowledge", "stealth", "tactics")
+destination = "Damon"
+reward = 5
+fame = 1
+title = "Temple Raid"
+id = &"temple_raid"
+patrol = "C"
+patrol_move = 3
+
+[sub_resource type="Resource" id="Resource_laybl"]
+script = ExtResource("2_3tjdm")
+skills = PackedStringArray("piloting", "stealth", "knowledge", "tech")
+destination = "Fatat"
+reward = 10
+fame = 1
+rep_lost = "A"
+title = "Stash Raid"
+id = &"stash_raid"
+patrol = "A"
+patrol_move = 3
+
+[resource]
+script = ExtResource("3_sj4dm")
+cards = Array[ExtResource("1_iohyi")]([SubResource("Resource_h1ids"), SubResource("Resource_4663g"), SubResource("Resource_xre1w"), SubResource("Resource_3dwbs"), SubResource("Resource_riucg"), SubResource("Resource_sqfk5"), SubResource("Resource_jgdbl"), SubResource("Resource_ny83n"), SubResource("Resource_3eejg"), SubResource("Resource_vl2o6"), SubResource("Resource_do86d"), SubResource("Resource_laybl")])

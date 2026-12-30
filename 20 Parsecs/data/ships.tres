@@ -1,0 +1,105 @@
+[gd_resource type="Resource" script_class="CardList" format=3]
+
+[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_n4st6"]
+[ext_resource type="Script" path="res://game/data/ship_data.gd" id="2_6d68s"]
+[ext_resource type="Script" path="res://game/data/card_list.gd" id="3_d5kam"]
+
+[sub_resource type="Resource" id="Resource_p18d3"]
+script = ExtResource("2_6d68s")
+speed = 6
+attack = 3
+armor = 4
+mods = 1
+crew = 2
+title = "Freighter"
+id = &"freighter"
+buy = 5
+
+[sub_resource type="Resource" id="Resource_2q70o"]
+script = ExtResource("2_6d68s")
+speed = 6
+attack = 2
+armor = 5
+cargo_mods = 1
+crew = 2
+title = "Hauler"
+id = &"hauler"
+buy = 5
+
+[sub_resource type="Resource" id="Resource_oinnb"]
+script = ExtResource("2_6d68s")
+speed = 6
+attack = 3
+armor = 5
+cargo_mods = 1
+crew = 3
+title = "Lifter"
+id = &"lifter"
+buy = 10
+
+[sub_resource type="Resource" id="Resource_a82ys"]
+script = ExtResource("2_6d68s")
+speed = 6
+attack = 4
+armor = 5
+mods = 1
+crew = 2
+title = "Pursuiter"
+id = &"pursuiter"
+buy = 10
+
+[sub_resource type="Resource" id="Resource_3rfyj"]
+script = ExtResource("2_6d68s")
+speed = 7
+attack = 3
+armor = 5
+cargo = 2
+cargo_mods = 1
+crew = 3
+title = "Freighter2"
+id = &"freighter2"
+buy = 15
+
+[sub_resource type="Resource" id="Resource_ipjrm"]
+script = ExtResource("2_6d68s")
+speed = 6
+attack = 5
+armor = 5
+cargo_mods = 1
+mods = 1
+crew = 2
+title = "Fighter2"
+id = &"fighter2"
+buy = 15
+
+[sub_resource type="Resource" id="Resource_44nmo"]
+script = ExtResource("2_6d68s")
+speed = 6
+attack = 5
+armor = 6
+cargo_mods = 1
+mods = 1
+crew = 2
+title = "Patroler"
+id = &"patroler"
+buy = 20
+
+[sub_resource type="Resource" id="Resource_rl4wt"]
+script = ExtResource("2_6d68s")
+speed = 7
+attack = 4
+armor = 5
+cargo_mods = 1
+mods = 1
+crew = 3
+title = "Freighter3"
+id = &"freighter3"
+buy = 20
+
+[sub_resource type="Resource" id="Resource_srwjt"]
+script = ExtResource("2_6d68s")
+used_yard = true
+
+[resource]
+script = ExtResource("3_d5kam")
+cards = Array[ExtResource("1_n4st6")]([SubResource("Resource_p18d3"), SubResource("Resource_2q70o"), SubResource("Resource_oinnb"), SubResource("Resource_a82ys"), SubResource("Resource_3rfyj"), SubResource("Resource_ipjrm"), SubResource("Resource_44nmo"), SubResource("Resource_rl4wt"), SubResource("Resource_srwjt")])

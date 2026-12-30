@@ -1,0 +1,29 @@
+[gd_resource type="Resource" script_class="CardList" format=3]
+
+[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_6nkgs"]
+[ext_resource type="Script" path="res://game/data/job_data.gd" id="2_626fp"]
+[ext_resource type="Script" path="res://game/data/card_list.gd" id="3_fxiq4"]
+
+[sub_resource type="Resource" id="Resource_dcgya"]
+script = ExtResource("2_626fp")
+skills = PackedStringArray("influence", "strength", "tactics")
+destination = "Clot"
+reward = 7
+fame = 1
+rep_gained = "C"
+title = "Clot Rebellion"
+id = &"clot_rebellion"
+
+[sub_resource type="Resource" id="Resource_g0j4m"]
+script = ExtResource("2_626fp")
+skills = PackedStringArray("stealth", "piloting")
+destination = "Cimp Patrol"
+fame = 2
+rep_gained = "D"
+rep_lost = "C"
+title = "Prison Break"
+id = &"prison_break"
+
+[resource]
+script = ExtResource("3_fxiq4")
+cards = Array[ExtResource("1_6nkgs")]([SubResource("Resource_dcgya"), SubResource("Resource_g0j4m")])

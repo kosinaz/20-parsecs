@@ -1,78 +1,27 @@
-extends VBoxContainer
+extends CardView
 
-signal helped
-
-var card = {
-	"type": "Gear",
-	"trait": "Armor",
-	"buy": 3,
-	"name": "armored vest",
-	"armor": 2,
-	"patrol": "C",
-	"move": 3,
+## Item name -> node that illustrates its combat effect.
+const COMBAT_NODES := {
+	&"vibroknife": "Knife", &"blaster_rifle": "Rifle", &"vibroax": "Ax",
+	&"jetpack": "Jet", &"plastoid_armor": "Plast",
 }
 
-var armor = false
 
-func _ready():
-	update_view()
+func handles(value: CardData) -> bool:
+	return value is ItemData and value.is_gear
 
-func update_view():
-	if card.has("trait") and card.trait == "Armor":
-		armor = true
-		$"%Trait".show()
-		$"%Armor".show()
-		$"%ArmorLabel".text = str(card.armor)
-		$"%Info".show()
-		$"%ArmorInfo".show()
-	else:
-		armor = false
-		$"%Trait".hide()
-		$"%Armor".hide()
-		$"%Info".hide()
-		$"%ArmorInfo".hide()
-	if card.has("attack") or (card.has("trait") and card.trait == "Armor"):
-		$"%Buff".show()
-	else:
-		$"%Buff".hide()
-	$"%Combat".hide()
-	if card.name == "robe":
-		$"%Robe".show()
-	else:
-		$"%Robe".hide()
-	if card.name == "vibroknife":
-		$"%Combat".show()
-		$"%Knife".show()
-		$"%KnifeSkill".show()
-	else:
-		$"%Knife".hide()
-		$"%KnifeSkill".hide()
-	if card.name == "blaster rifle":
-		$"%Combat".show()
-		$"%Rifle".show()
-	else:
-		$"%Rifle".hide()
-	if card.name == "vibroax":
-		$"%Combat".show()
-		$"%Ax".show()
-	else:
-		$"%Ax".hide()
-	if card.name == "jetpack":
-		$"%Combat".show()
-		$"%Jet".show()
-	else:
-		$"%Jet".hide()
-	if card.name == "plastoid armor":
-		$"%Combat".show()
-		$"%Plast".show()
-	else:
-		$"%Plast".hide()
-	$"%BuyLabel".text = str(card.buy) + "K"
-	if card.has("attack"):
-		$"%Attack".show()
-		$"%AttackLabel".text = str(card.attack)
-	else:
-		$"%Attack".hide()
 
-func _on_help_pressed():
-	emit_signal("helped", card.help)
+func _render() -> void:
+	var c := card as ItemData
+	for node_name: String in ["Trait", "Armor", "Info", "ArmorInfo"]:
+		_set_shown(node_name, c.is_armor)
+	_set_text("ArmorLabel", c.armor)
+	_set_shown("Buff", c.attack > 0 or c.is_armor)
+	_set_shown("Robe", c.id == &"robe")
+	_set_shown("Combat", c.id in COMBAT_NODES)
+	for id: StringName in COMBAT_NODES:
+		_set_shown(COMBAT_NODES[id], id == c.id)
+	_set_shown("KnifeSkill", c.id == &"vibroknife")
+	_set_text("BuyLabel", "%dK" % c.buy)
+	_set_shown("Attack", c.attack > 0)
+	_set_text("AttackLabel", c.attack)

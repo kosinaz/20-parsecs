@@ -1,0 +1,118 @@
+[gd_resource type="Resource" script_class="CardList" format=3]
+
+[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_bmdhl"]
+[ext_resource type="Script" path="res://game/data/crew_data.gd" id="2_lhdij"]
+[ext_resource type="Script" path="res://game/data/card_list.gd" id="3_mnx3p"]
+
+[sub_resource type="Resource" id="Resource_ktd6q"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("tactics")
+ground_attack = 1
+title = "Mol"
+id = &"mol"
+help = "Provides 1 ground attack."
+
+[sub_resource type="Resource" id="Resource_djn17"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("strength")
+title = "Nat"
+id = &"nat"
+
+[sub_resource type="Resource" id="Resource_x3eck"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("stealth")
+title = "Tne"
+id = &"tne"
+
+[sub_resource type="Resource" id="Resource_7fxli"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("piloting")
+title = "Keh"
+id = &"keh"
+
+[sub_resource type="Resource" id="Resource_gap05"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("piloting", "strength")
+ground_armor = 1
+ship_armor = 2
+title = "Acc"
+id = &"acc"
+help = "Provides 1 ground armor and 2 ship armor."
+
+[sub_resource type="Resource" id="Resource_fiu07"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("tech")
+title = "Naz"
+id = &"naz"
+
+[sub_resource type="Resource" id="Resource_80aqa"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("knowledge")
+title = "Nad"
+id = &"nad"
+
+[sub_resource type="Resource" id="Resource_36ae4"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("stealth")
+title = "Ode"
+id = &"ode"
+
+[sub_resource type="Resource" id="Resource_83v0k"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("piloting")
+title = "All"
+id = &"all"
+
+[sub_resource type="Resource" id="Resource_2thdo"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("influence")
+title = "Aka"
+id = &"aka"
+
+[sub_resource type="Resource" id="Resource_fysyx"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("strength")
+ground_armor = 2
+title = "Dio"
+id = &"dio"
+help = "Provides 2 ground armor."
+
+[sub_resource type="Resource" id="Resource_gag4q"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("strength")
+title = "Os2"
+id = &"os2"
+
+[sub_resource type="Resource" id="Resource_8owll"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("tech")
+title = "Tob"
+id = &"tob"
+
+[sub_resource type="Resource" id="Resource_4d76l"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("influence", "knowledge")
+title = "Ata"
+id = &"ata"
+
+[sub_resource type="Resource" id="Resource_r11xo"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("strength")
+title = "Aba"
+id = &"aba"
+
+[sub_resource type="Resource" id="Resource_vhapa"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("tactics")
+title = "Are"
+id = &"are"
+
+[sub_resource type="Resource" id="Resource_oc22i"]
+script = ExtResource("2_lhdij")
+skills = PackedStringArray("influence")
+title = "El1"
+id = &"el1"
+
+[resource]
+script = ExtResource("3_mnx3p")
+cards = Array[ExtResource("1_bmdhl")]([SubResource("Resource_ktd6q"), SubResource("Resource_djn17"), SubResource("Resource_x3eck"), SubResource("Resource_7fxli"), SubResource("Resource_gap05"), SubResource("Resource_fiu07"), SubResource("Resource_80aqa"), SubResource("Resource_36ae4"), SubResource("Resource_83v0k"), SubResource("Resource_2thdo"), SubResource("Resource_fysyx"), SubResource("Resource_gag4q"), SubResource("Resource_8owll"), SubResource("Resource_4d76l"), SubResource("Resource_r11xo"), SubResource("Resource_vhapa"), SubResource("Resource_oc22i")])

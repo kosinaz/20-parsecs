@@ -1,92 +1,46 @@
-extends VBoxContainer
+extends CardView
 
-signal helped
 
-var card = {
-	"deck": "JobDeck",
-	"name": "Dreb Favor",
-	"skills": ["knowledge"],
-	"to": "Clot",
-	"reward": 5,
-	"positive_rep": "D",
-	"overclock_negative_rep": "C",
-	"overclock_fame": 1,
-	"patrol": "D",
-	"move": 4,
-}
+func handles(value: CardData) -> bool:
+	return value is JobData
 
-func _ready():
-	update_view()
 
-func update_view():
-	$"%Name".text = card.name
-	for skill in $"%Skills".get_children():
-		if card.skills.has(skill.name.to_lower()):
-			skill.show()
-		else:
-			skill.hide()
-	$"%To".text = card.to
-	if card.has("reward"):
-		$"%Reward".show()
-		$"%RewardLabel".text = str(card.reward)
-	else:
-		$"%Reward".hide()
-	if card.has("fame"):
-		$"%Fame".show()
-		$"%FameLabel".text = str(card.fame)
-	else:
-		$"%Fame".hide()
-	if card.has("positive_rep"):
-		$"%PositiveRep".show()
-		$"%PositiveRepTexture".texture = load("res://images/patrol-" + card.positive_rep.to_lower() + "-icon.png")
-	else:
-		$"%PositiveRep".hide()
-	if card.has("negative_rep"):
-		$"%NegativeRep".show()
-		$"%NegativeRepTexture".texture = load("res://images/patrol-" + card.negative_rep.to_lower() + "-icon.png")
-	else:
-		$"%NegativeRep".hide()
-	if card.has("overclock_fame"):
-		$"%Overclock".show()
-		$"%OCPositiveRepTexture".texture = load("res://images/positive-rep-" + card.positive_rep.to_lower() + ".png")
-		$"%OCNegativeRepTexture".texture = load("res://images/patrol-" + card.overclock_negative_rep.to_lower() + "-icon.png")
-	else:
-		$"%Overclock".hide()
+func _render() -> void:
+	var c := card as JobData
+	_set_text("Name", c.title)
+	_show_skills(c.skills)
+	_set_text("To", c.destination)
+	_set_shown("Reward", c.reward > 0)
+	_set_text("RewardLabel", c.reward)
+	_set_shown("Fame", c.fame > 0)
+	_set_text("FameLabel", c.fame)
+	_set_shown("PositiveRep", c.rep_gained != "")
+	if c.rep_gained != "":
+		get_node("%PositiveRepTexture").set("texture", Factions.icon(c.rep_gained))
+	_set_shown("NegativeRep", c.rep_lost != "")
+	if c.rep_lost != "":
+		get_node("%NegativeRepTexture").set("texture", Factions.icon(c.rep_lost))
+	_set_shown("Overclock", c.overclock_fame > 0)
+	if c.overclock_fame > 0:
+		get_node("%OCPositiveRepTexture").set("texture",
+			load("res://images/positive-rep-%s.png" % c.rep_gained.to_lower()))
+		get_node("%OCNegativeRepTexture").set("texture", Factions.icon(c.overclock_rep_lost))
 
-func _on_help_pressed():
-	var reps = {
-		"A": "Ahut",
-		"B": "Basyn",
-		"C": "Clot",
-		"D": "Dreb",
-	}
-	var text = "Job\n"
-	text += card.name + "\n"
-	text += "You will need: " + card.skills[0]
-	if card.skills.size() > 1:
-		for i in card.skills.size() - 1:
-			text += ", " + card.skills[i + 1]
-	text += ".\nGo to " + card.to
-	text += " and complete the job to gain"
-	if card.has("reward"):
-		text += " " + str(card.reward) + "K"
-	if card.has("fame"):
-		if card.has("reward"):
-			if not card.has("positive_rep") and not card.has("negative_rep"):
-				text += " and"
-			else:
-				text += ", "
-		text += " " + str(card.fame) + " fame"
-	if card.has("positive_rep"):
-		if card.has("reward") or card.has("fame"):
-			if not card.has("negative_rep"):
-				text += " and"
-			else:
-				text += ","
-		text += " 1 " + reps[card.positive_rep] + " reputation"
-	if card.has("negative_rep"):
-		text += " and -1 " + reps[card.negative_rep] + " reputation"
-	text += "."
-	if card.has("overclock_fame"):
-		text += " If you already have 1 " + reps[card.positive_rep] + " reputation, lose 1 " + reps[card.overclock_negative_rep] + " reputation instead and gain 1 fame."
-	emit_signal("helped", text)
+
+func help_text() -> String:
+	var c := card as JobData
+	var rewards: PackedStringArray = []
+	if c.reward > 0:
+		rewards.append("%dK" % c.reward)
+	if c.fame > 0:
+		rewards.append("%d fame" % c.fame)
+	if c.rep_gained != "":
+		rewards.append("1 %s reputation" % Factions.NAMES[c.rep_gained])
+	if c.rep_lost != "":
+		rewards.append("-1 %s reputation" % Factions.NAMES[c.rep_lost])
+	var text := "Job\n%s\nYou will need: %s.\nGo to %s and complete the job to gain %s." % [
+		c.title, join_skills(c.skills), c.destination, ", ".join(rewards)]
+	if c.overclock_fame > 0:
+		text += " If you already have 1 %s reputation, lose 1 %s reputation instead and gain 1 fame." % [
+			Factions.NAMES[c.rep_gained], Factions.NAMES[c.overclock_rep_lost]]
+	return text

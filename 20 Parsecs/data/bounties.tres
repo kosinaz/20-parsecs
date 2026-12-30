@@ -1,0 +1,138 @@
+[gd_resource type="Resource" script_class="CardList" format=3]
+
+[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_qirwa"]
+[ext_resource type="Script" path="res://game/data/bounty_data.gd" id="2_byqpf"]
+[ext_resource type="Script" path="res://game/data/card_list.gd" id="3_imc80"]
+
+[sub_resource type="Resource" id="Resource_48ukd"]
+script = ExtResource("2_byqpf")
+attack = 3
+kill_reward = 6
+kill_fame = 1
+destination = "Ekes"
+deliver_reward = 8
+deliver_fame = 2
+rep_gained = "D"
+rep_lost = "C"
+title = "Nad"
+id = &"nad"
+patrol = "C"
+patrol_move = 4
+
+[sub_resource type="Resource" id="Resource_vomga"]
+script = ExtResource("2_byqpf")
+level = 2
+attack = 3
+ship_combat = true
+kill_reward = 6
+kill_fame = 1
+destination = "Ganal"
+deliver_reward = 8
+deliver_fame = 2
+title = "Keh"
+id = &"keh"
+
+[sub_resource type="Resource" id="Resource_01ktb"]
+script = ExtResource("2_byqpf")
+level = 2
+attack = 4
+kill_reward = 8
+kill_fame = 1
+destination = "Bord"
+deliver_reward = 9
+deliver_fame = 2
+rep_gained = "B"
+rep_lost = "A"
+title = "Ode"
+id = &"ode"
+patrol = "A"
+patrol_move = 4
+
+[sub_resource type="Resource" id="Resource_ev44y"]
+script = ExtResource("2_byqpf")
+level = 2
+attack = 4
+kill_reward = 8
+kill_fame = 1
+destination = "Fatat"
+deliver_reward = 10
+deliver_fame = 2
+title = "Mol"
+id = &"mol"
+patrol = "C"
+patrol_move = 3
+
+[sub_resource type="Resource" id="Resource_77qpu"]
+script = ExtResource("2_byqpf")
+level = 3
+attack = 5
+kill_reward = 5
+kill_fame = 2
+destination = "Inab"
+deliver_reward = 15
+deliver_fame = 2
+title = "Ata"
+id = &"ata"
+
+[sub_resource type="Resource" id="Resource_gy0e2"]
+script = ExtResource("2_byqpf")
+level = 3
+attack = 5
+ship_combat = true
+kill_reward = 6
+kill_fame = 2
+destination = "Clot"
+deliver_reward = 15
+deliver_fame = 2
+rep_gained = "C"
+rep_lost = "D"
+title = "All"
+id = &"all"
+patrol = "C"
+patrol_move = 3
+
+[sub_resource type="Resource" id="Resource_cesax"]
+script = ExtResource("2_byqpf")
+level = 3
+attack = 5
+kill_reward = 6
+kill_fame = 2
+destination = "Jakaf"
+deliver_reward = 16
+deliver_fame = 2
+rep_lost = "B"
+title = "Jom"
+id = &"jom"
+patrol = "B"
+patrol_move = 4
+
+[sub_resource type="Resource" id="Resource_4xlh4"]
+script = ExtResource("2_byqpf")
+level = 3
+attack = 6
+kill_reward = 8
+kill_fame = 2
+destination = "Jakaf"
+deliver_reward = 18
+deliver_fame = 2
+title = "Acc"
+id = &"acc"
+
+[sub_resource type="Resource" id="Resource_ljrwy"]
+script = ExtResource("2_byqpf")
+level = 3
+attack = 6
+kill_reward = 8
+kill_fame = 2
+destination = "Clot"
+deliver_reward = 17
+deliver_fame = 2
+rep_gained = "C"
+title = "Are"
+id = &"are"
+patrol = "D"
+patrol_move = 4
+
+[resource]
+script = ExtResource("3_imc80")
+cards = Array[ExtResource("1_qirwa")]([SubResource("Resource_48ukd"), SubResource("Resource_vomga"), SubResource("Resource_01ktb"), SubResource("Resource_ev44y"), SubResource("Resource_77qpu"), SubResource("Resource_gy0e2"), SubResource("Resource_cesax"), SubResource("Resource_4xlh4"), SubResource("Resource_ljrwy")])

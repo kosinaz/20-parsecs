@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="CardList" format=3]
+
+[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_u6m43"]
+[ext_resource type="Script" path="res://game/data/character_data.gd" id="2_1q1je"]
+[ext_resource type="Script" path="res://game/data/card_list.gd" id="3_k7v1l"]
+
+[sub_resource type="Resource" id="Resource_x0kkb"]
+script = ExtResource("2_1q1je")
+attack = 3
+armor = 4
+skills = PackedStringArray("piloting", "tactics")
+title = "San"
+id = &"san"
+
+[resource]
+script = ExtResource("3_k7v1l")
+cards = Array[ExtResource("1_u6m43")]([SubResource("Resource_x0kkb")])

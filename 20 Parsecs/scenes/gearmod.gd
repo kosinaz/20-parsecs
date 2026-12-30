@@ -3,7 +3,7 @@ extends TextureRect
 var _data = {}
 var is_empty = true
 var is_ship_cargo = false
-export var is_ship_mod = false
+@export var is_ship_mod = false
 var is_mod = false
 var is_gear = false
 var is_cargo = false
@@ -81,7 +81,7 @@ func clear():
 		$Drop.hide()
 	if has_node("Barter"):
 		$Barter.hide()
-		$Barter.pressed = false
+		$Barter.button_pressed = false
 	if has_node("Move"):
 		$Move.hide()
 	is_mod = true

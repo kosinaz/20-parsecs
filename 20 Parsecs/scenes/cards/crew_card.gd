@@ -1,33 +1,19 @@
-extends VBoxContainer
+extends CardView
 
-signal helped
 
-var card = {
-	"name": "Mol",
-	"skills": ["tactics"],
-	"ground_attack": 1,
-}
+func handles(value: CardData) -> bool:
+	return value is CrewData and not value is CharacterData
 
-func _ready():
-	update_view()
 
-func update_view():
-	$"%Name".text = card.name
-	$"%Mol".visible = card.name == "Mol"
-	$"%Acc".visible = card.name == "Acc"
-	$"%Dio".visible = card.name == "Dio"
-	for skill in $"%Skills".get_children():
-		if card.skills.has(skill.name.to_lower()):
-			skill.show()
-		else:
-			skill.hide()
+func _render() -> void:
+	var c := card as CrewData
+	_set_text("Name", c.title)
+	for portrait: String in ["Mol", "Acc", "Dio"]:
+		_set_shown(portrait, c.id == portrait.to_lower())
+	_show_skills(c.skills)
 
-func _on_help_pressed():
-	var text = "Crew\n" + card.name + "\n"
-	text += "Skills: " + card.skills[0]
-	if card.skills.size() > 1:
-		for i in card.skills.size() - 1:
-			text += ", " + card.skills[i + 1]
-	if card.has("help"):
-		text += "\n" + card.help
-	emit_signal("helped", text)
+
+func help_text() -> String:
+	var c := card as CrewData
+	var text := "Crew\n%s\nSkills: %s" % [c.title, join_skills(c.skills)]
+	return text if c.help == "" else text + "\n" + c.help

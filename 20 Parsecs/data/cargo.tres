@@ -1,0 +1,98 @@
+[gd_resource type="Resource" script_class="CardList" format=3]
+
+[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_04gwi"]
+[ext_resource type="Script" path="res://game/data/cargo_data.gd" id="2_n2qxa"]
+[ext_resource type="Script" path="res://game/data/card_list.gd" id="3_24kd7"]
+
+[sub_resource type="Resource" id="Resource_rfq33"]
+script = ExtResource("2_n2qxa")
+destination = "Ganal"
+sell = 5
+rep = "A"
+buy = 1
+patrol = "A"
+patrol_move = 4
+
+[sub_resource type="Resource" id="Resource_yr57b"]
+script = ExtResource("2_n2qxa")
+destination = "Bord"
+sell = 5
+rep = "B"
+buy = 1
+patrol = "B"
+patrol_move = 4
+
+[sub_resource type="Resource" id="Resource_mnjdl"]
+script = ExtResource("2_n2qxa")
+destination = "Haryl"
+sell = 5
+rep = "C"
+buy = 1
+patrol = "C"
+patrol_move = 4
+
+[sub_resource type="Resource" id="Resource_xipe6"]
+script = ExtResource("2_n2qxa")
+destination = "Damon"
+sell = 5
+rep = "D"
+buy = 1
+patrol = "D"
+patrol_move = 4
+
+[sub_resource type="Resource" id="Resource_v6wxf"]
+script = ExtResource("2_n2qxa")
+destination = "Katak"
+sell = 6
+buy = 1
+patrol = "A"
+patrol_move = 3
+
+[sub_resource type="Resource" id="Resource_18v52"]
+script = ExtResource("2_n2qxa")
+special = 1
+destination = "Acan"
+sell = 7
+fame = 1
+buy = 2
+
+[sub_resource type="Resource" id="Resource_6bn7e"]
+script = ExtResource("2_n2qxa")
+special = 1
+destination = "Ekes"
+sell = 7
+fame = 1
+buy = 2
+patrol = "B"
+patrol_move = 3
+
+[sub_resource type="Resource" id="Resource_wcqq7"]
+script = ExtResource("2_n2qxa")
+special = 1
+destination = "Fatat"
+sell = 7
+fame = 1
+buy = 2
+patrol = "C"
+patrol_move = 3
+
+[sub_resource type="Resource" id="Resource_15whb"]
+script = ExtResource("2_n2qxa")
+special = 1
+destination = "Jakaf"
+sell = 9
+fame = 1
+buy = 3
+patrol = "D"
+patrol_move = 3
+
+[sub_resource type="Resource" id="Resource_7mrp4"]
+script = ExtResource("2_n2qxa")
+special = 3
+title = "smuggling compartment"
+id = &"smuggling_compartment"
+buy = 2
+
+[resource]
+script = ExtResource("3_24kd7")
+cards = Array[ExtResource("1_04gwi")]([SubResource("Resource_rfq33"), SubResource("Resource_yr57b"), SubResource("Resource_mnjdl"), SubResource("Resource_xipe6"), SubResource("Resource_v6wxf"), SubResource("Resource_18v52"), SubResource("Resource_6bn7e"), SubResource("Resource_wcqq7"), SubResource("Resource_15whb"), SubResource("Resource_7mrp4")])

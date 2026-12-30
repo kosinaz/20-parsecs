@@ -1,0 +1,75 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scenes/board/space.gd" id="1"]
+[ext_resource type="Texture2D" path="res://images/navpoint-on.png" id="2"]
+[ext_resource type="Texture2D" path="res://images/navpoint-off.png" id="3"]
+[ext_resource type="Script" path="res://scenes/cards/valign.gd" id="5"]
+[ext_resource type="Texture2D" path="res://images/person1.png" id="7"]
+
+[sub_resource type="RichTextEffect" id="3"]
+script = ExtResource("5")
+
+[node name="Space" type="Node2D"]
+script = ExtResource("1")
+
+[node name="Button" type="TextureButton" parent="."]
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -21.0
+offset_top = -21.0
+offset_right = 21.0
+offset_bottom = 21.0
+disabled = true
+texture_normal = ExtResource("2")
+texture_disabled = ExtResource("3")
+
+[node name="Label" type="RichTextLabel" parent="."]
+visible = false
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -24.0
+offset_top = -35.0
+offset_right = 24.0
+offset_bottom = -21.0
+theme_override_font_sizes/normal_font_size = 12
+bbcode_enabled = true
+autowrap_mode = 0
+text = "[img]res://images/patrol-b-icon.png[/img][valign px=2] Bord[/valign]"
+scroll_active = false
+custom_effects = [SubResource("3")]
+
+[node name="Contact1" type="Button" parent="."]
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -22.0
+offset_top = 22.5
+offset_right = 22.0
+offset_bottom = 41.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 10
+disabled = true
+text = "???"
+icon = ExtResource("7")
+
+[node name="Contact2" type="Button" parent="."]
+visible = false
+offset_left = -22.0
+offset_top = 44.0
+offset_right = 22.0
+offset_bottom = 63.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 10
+disabled = true
+text = "???"
+icon = ExtResource("7")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Contact1" to="." method="_on_contact1_pressed"]
+[connection signal="pressed" from="Contact2" to="." method="_on_contact2_pressed"]

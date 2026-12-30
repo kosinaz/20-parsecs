@@ -1,69 +1,26 @@
-extends VBoxContainer
+extends CardView
 
-signal helped
-
-var card = {
-	"type": "Mod",
-	"buy": 2,
-	"name": "quad laser",
-	"attack": 1,
-	"patrol": "C",
-	"move": 3,
+## Mod name -> node that illustrates its combat effect.
+const COMBAT_NODES := {
+	&"targeting_computer": "Computer", &"maneuvering_thrusters": "Thruster",
+	&"ion_cannon": "Cannon", &"autoblaster": "Blaster",
 }
 
-func _ready():
-	update_view()
 
-func update_view():
-	$"%Buff".hide()
-	if card.has("attack"):
-		$"%Buff".show()
-		$"%Attack".show()
-	else:
-		$"%Attack".hide()
-	if card.has("armor"):
-		$"%Buff".show()
-		$"%Armor".show()
-	else:
-		$"%Armor".hide()
-	if card.has("speed"):
-		$"%Buff".show()
-		$"%Speed".show()
-	else:
-		$"%Speed".hide()
-	if card.name == "shield upgrade":
-		$"%Shield".show()
-	else:
-		$"%Shield".hide()
-	$"%Combat".hide()
-	if card.name == "targeting computer":
-		$"%Combat".show()
-		$"%Computer".show()
-	else:
-		$"%Computer".hide()
-	if card.name == "maneuvering thrusters":
-		$"%Combat".show()
-		$"%Thruster".show()
-	else:
-		$"%Thruster".hide()
-	$"%Torpedo".hide()
-	if card.name == "torpedo":
-		$"%Torpedo".show()
-		$"%Patrol".show()
-	if card.name == "chrome":
-		$"%Torpedo".show()
-		$"%Patrol".hide()
-	if card.name == "ion cannon":
-		$"%Combat".show()
-		$"%Cannon".show()
-	else:
-		$"%Cannon".hide()
-	if card.name == "autoblaster":
-		$"%Combat".show()
-		$"%Blaster".show()
-	else:
-		$"%Blaster".hide()
-	$"%BuyLabel".text = str(card.buy) + "K"
+func handles(value: CardData) -> bool:
+	return value is ItemData and not value.is_gear
 
-func _on_help_pressed():
-	emit_signal("helped", card.help)
+
+func _render() -> void:
+	var c := card as ItemData
+	_set_shown("Buff", c.attack > 0 or c.armor > 0 or c.speed > 0)
+	_set_shown("Attack", c.attack > 0)
+	_set_shown("Armor", c.armor > 0)
+	_set_shown("Speed", c.speed > 0)
+	_set_shown("Shield", c.id == &"shield_upgrade")
+	_set_shown("Combat", c.id in COMBAT_NODES)
+	for id: StringName in COMBAT_NODES:
+		_set_shown(COMBAT_NODES[id], id == c.id)
+	_set_shown("Torpedo", c.id in [&"torpedo", &"chrome"])
+	_set_shown("Patrol", c.id == &"torpedo")
+	_set_text("BuyLabel", "%dK" % c.buy)
