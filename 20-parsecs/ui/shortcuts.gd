@@ -2,7 +2,8 @@
 class_name Shortcuts
 extends Node
 
-const KEYS := {KEY_G: "Gain2K", KEY_R: "Recover", KEY_SPACE: "Finish", KEY_S: "Explore", KEY_J: "Job", KEY_A: "Attack"}
+const KEYS := {KEY_G: "Gain2K", KEY_R: "Recover", KEY_SPACE: "Finish", KEY_S: "Explore", KEY_J: "Job", KEY_A: "Attack",
+	KEY_I: "LoadoutToggle", KEY_ESCAPE: "LoadoutToggle"}
 
 var _root: Node
 
@@ -20,5 +21,7 @@ func _unhandled_key_input(event: InputEvent) -> void:
 		if popup.has_node("Window") and popup.visible:
 			return
 	var button: Button = _root.get_node("%" + KEYS[key.keycode])
+	if key.keycode == KEY_ESCAPE and not (button as LoadoutDrawer).is_open:
+		return
 	if button.is_visible_in_tree() and not button.disabled:
 		button.pressed.emit()

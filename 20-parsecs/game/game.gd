@@ -118,6 +118,8 @@ func _connect_signals() -> void:
 # --- Turn loop -------------------------------------------------------------
 
 func _start_planning() -> void:
+	# The map is needed now.
+	%LoadoutToggle.set_open(false)
 	phase = Phase.PLANNING
 	var character := loadout.character
 	var ship := loadout.ship
@@ -223,6 +225,7 @@ func refresh() -> void:
 
 
 func _update_hud() -> void:
+	%LoadoutToggle.update_summary(loadout)
 	%Money.text = "Money: %dK" % player.money
 	var fame := total_fame()
 	%Fame.text = "Fame: %d/%d" % [fame, FAME_TO_WIN]
@@ -363,6 +366,7 @@ func _on_buy_pressed(market: MarketDeck) -> void:
 	if next and next.patrol != "":
 		board.chase(next.patrol, next.patrol_move)
 	acted = true
+	%LoadoutToggle.flash()
 	market.redraw()
 	refresh()
 

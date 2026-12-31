@@ -1,5 +1,6 @@
 [gd_scene format=3]
 
+[ext_resource type="Script" path="res://ui/loadout_drawer.gd" id="drawer"]
 [ext_resource type="Texture2D" path="res://images/player.png" id="1"]
 [ext_resource type="PackedScene" path="res://scenes/board/space.tscn" id="2"]
 [ext_resource type="Script" path="res://game/game.gd" id="3"]
@@ -735,18 +736,22 @@ grow_vertical = 2
 theme_override_font_sizes/font_size = 14
 text = "Money: 0K"
 
-[node name="Market" type="HBoxContainer" parent="Dialogs"]
+[node name="Market" type="GridContainer" parent="Dialogs"]
 unique_name_in_owner = true
 modulate = Color(0.501961, 0.501961, 0.501961, 1)
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -288.0
-offset_top = -96.0
-offset_right = 288.0
-offset_bottom = 32.0
 theme_override_constants/separation = 0
+offset_left = -150.0
+offset_top = -90.0
+offset_right = 150.0
+offset_bottom = 172.0
+grow_horizontal = 2
+columns = 3
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
 
 [node name="BountyDeck" parent="Dialogs/Market" instance=ExtResource("49")]
 texture = ExtResource("79")
@@ -775,20 +780,22 @@ offset_left = 480.0
 offset_right = 576.0
 texture = ExtResource("79")
 
-[node name="UsedShipMarket" type="HBoxContainer" parent="Dialogs"]
+[node name="UsedShipMarket" type="GridContainer" parent="Dialogs"]
 unique_name_in_owner = true
 visible = false
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -48.0
-offset_top = -96.0
-offset_right = 48.0
-offset_bottom = 32.0
-grow_horizontal = 2
-grow_vertical = 2
 theme_override_constants/separation = 0
+offset_left = -201.0
+offset_top = -90.0
+offset_right = 201.0
+offset_bottom = 172.0
+grow_horizontal = 2
+columns = 4
+theme_override_constants/h_separation = 6
+theme_override_constants/v_separation = 6
 
 [node name="UsedShip" parent="Dialogs/UsedShipMarket" instance=ExtResource("4")]
 
@@ -820,6 +827,32 @@ offset_right = 672.0
 offset_left = 672.0
 offset_right = 768.0
 
+[node name="LoadoutPanel" type="Panel" parent="Dialogs"]
+unique_name_in_owner = true
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -456.0
+offset_top = 12.0
+offset_right = 456.0
+offset_bottom = 286.0
+theme_type_variation = &"DialogWindow"
+
+[node name="LoadoutToggle" type="Button" parent="Dialogs"]
+unique_name_in_owner = true
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -110.0
+offset_top = 254.0
+offset_right = 110.0
+offset_bottom = 278.0
+tooltip_text = "Show your character and ship (I)"
+script = ExtResource("drawer")
+
 [node name="CharacterSlots" type="HBoxContainer" parent="Dialogs"]
 unique_name_in_owner = true
 modulate = Color(0.501961, 0.501961, 0.501961, 1)
@@ -827,13 +860,12 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -48.0
-offset_top = 32.0
-offset_right = 48.0
-offset_bottom = 160.0
-grow_horizontal = 2
-grow_vertical = 2
 theme_override_constants/separation = 0
+offset_left = -48.0
+offset_top = 16.0
+offset_right = 48.0
+offset_bottom = 144.0
+grow_horizontal = 2
 
 [node name="Character" parent="Dialogs/CharacterSlots" instance=ExtResource("30")]
 
@@ -860,13 +892,12 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -96.0
-offset_top = 160.0
-offset_right = 96.0
-offset_bottom = 288.0
-grow_horizontal = 2
-grow_vertical = 2
 theme_override_constants/separation = 0
+offset_left = -96.0
+offset_top = 152.0
+offset_right = 96.0
+offset_bottom = 280.0
+grow_horizontal = 2
 
 [node name="Ship" parent="Dialogs/ShipSlots" instance=ExtResource("57")]
 

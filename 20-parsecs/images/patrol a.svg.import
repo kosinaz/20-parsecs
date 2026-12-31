@@ -1,0 +1,20 @@
+[remap]
+
+importer="svg"
+type="DPITexture"
+uid="uid://b7sagi377rjdj"
+path="res://.godot/imported/patrol a.svg-f8368a283391ba490ec0bfdaf53b8faa.dpitex"
+
+[deps]
+
+source_file="res://images/patrol a.svg"
+dest_files=["res://.godot/imported/patrol a.svg-f8368a283391ba490ec0bfdaf53b8faa.dpitex"]
+
+[params]
+
+base_scale=1.0
+saturation=1.0
+color_map={}
+fix_alpha_border=false
+premult_alpha=false
+compress=true

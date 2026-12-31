@@ -1,0 +1,20 @@
+[remap]
+
+importer="svg"
+type="DPITexture"
+uid="uid://b2gfewl7djd4m"
+path="res://.godot/imported/cargo plus.svg-ba983437c93d6425dbd9424d6e21ae12.dpitex"
+
+[deps]
+
+source_file="res://images/cargo plus.svg"
+dest_files=["res://.godot/imported/cargo plus.svg-ba983437c93d6425dbd9424d6e21ae12.dpitex"]
+
+[params]
+
+base_scale=1.0
+saturation=1.0
+color_map={}
+fix_alpha_border=false
+premult_alpha=false
+compress=true
