@@ -1,80 +1,80 @@
-[gd_scene format=3 uid="uid://d1lsg4eh57aso"]
+[gd_scene format=3]
 
-[ext_resource type="Texture2D" uid="uid://b6dkpskrg0dpw" path="res://images/player.png" id="1"]
+[ext_resource type="Texture2D" path="res://images/player.png" id="1"]
 [ext_resource type="PackedScene" path="res://scenes/board/space.tscn" id="2"]
-[ext_resource type="Script" uid="uid://dhyky701g57vj" path="res://game/game.gd" id="3"]
+[ext_resource type="Script" path="res://game/game.gd" id="3"]
 [ext_resource type="PackedScene" path="res://scenes/market/used_ship.tscn" id="4"]
-[ext_resource type="Texture2D" uid="uid://bk2l7cgdpucf5" path="res://images/planet-03-off.png" id="5"]
-[ext_resource type="Texture2D" uid="uid://bomwnocdvwdcm" path="res://images/planet-03-on.png" id="6"]
-[ext_resource type="Texture2D" uid="uid://wga071kwossr" path="res://images/planet-02-on.png" id="7"]
-[ext_resource type="Texture2D" uid="uid://cycnugxc3pa2s" path="res://images/planet-02-off.png" id="8"]
-[ext_resource type="Texture2D" uid="uid://dw6y6kpfplicx" path="res://images/planet-04-off.png" id="9"]
-[ext_resource type="Texture2D" uid="uid://dgtr2aaasoyws" path="res://images/planet-05-off.png" id="10"]
-[ext_resource type="Texture2D" uid="uid://cnqqyusax4wd6" path="res://images/planet-06-off.png" id="11"]
-[ext_resource type="Texture2D" uid="uid://csf4spk7goq88" path="res://images/planet-05-on.png" id="12"]
-[ext_resource type="Texture2D" uid="uid://ng072tkqd5ro" path="res://images/planet-06-on.png" id="13"]
-[ext_resource type="Texture2D" uid="uid://c77jv7tn42dy3" path="res://images/planet-07-off.png" id="14"]
-[ext_resource type="Texture2D" uid="uid://rr24konvw668" path="res://images/planet-01-on.png" id="15"]
-[ext_resource type="Texture2D" uid="uid://bdn7clsewwoh0" path="res://images/planet-04-on.png" id="16"]
-[ext_resource type="Texture2D" uid="uid://cfxh8pj3vfpch" path="res://images/planet-01-off.png" id="17"]
-[ext_resource type="Texture2D" uid="uid://byc0oceesqgf5" path="res://images/planet-11-on.png" id="18"]
-[ext_resource type="Texture2D" uid="uid://ws88ii1cow5e" path="res://images/planet-07-on.png" id="19"]
-[ext_resource type="Texture2D" uid="uid://dnsmkpyl4y76a" path="res://images/planet-10-on.png" id="20"]
-[ext_resource type="Texture2D" uid="uid://dffjlvt1wbnpv" path="res://images/planet-08-on.png" id="21"]
-[ext_resource type="Texture2D" uid="uid://cseqdshmhhhgg" path="res://images/planet-09-off.png" id="22"]
-[ext_resource type="Texture2D" uid="uid://dwy8eeb7ep3x5" path="res://images/planet-08-off.png" id="23"]
-[ext_resource type="Texture2D" uid="uid://dj8i5ylsiotyv" path="res://images/planet-09-on.png" id="24"]
-[ext_resource type="Texture2D" uid="uid://v66nw1opcuwh" path="res://images/planet-10-off.png" id="25"]
-[ext_resource type="Texture2D" uid="uid://brfmfbbs5xt28" path="res://images/planet-11-off.png" id="26"]
-[ext_resource type="Texture2D" uid="uid://cys7iu14rj0t8" path="res://images/maelstrom-off.png" id="27"]
-[ext_resource type="Texture2D" uid="uid://b2lwg8c4iq67q" path="res://images/maelstrom-on.png" id="28"]
+[ext_resource type="Texture2D" path="res://images/planet-03-off.png" id="5"]
+[ext_resource type="Texture2D" path="res://images/planet-03-on.png" id="6"]
+[ext_resource type="Texture2D" path="res://images/planet-02-on.png" id="7"]
+[ext_resource type="Texture2D" path="res://images/planet-02-off.png" id="8"]
+[ext_resource type="Texture2D" path="res://images/planet-04-off.png" id="9"]
+[ext_resource type="Texture2D" path="res://images/planet-05-off.png" id="10"]
+[ext_resource type="Texture2D" path="res://images/planet-06-off.png" id="11"]
+[ext_resource type="Texture2D" path="res://images/planet-05-on.png" id="12"]
+[ext_resource type="Texture2D" path="res://images/planet-06-on.png" id="13"]
+[ext_resource type="Texture2D" path="res://images/planet-07-off.png" id="14"]
+[ext_resource type="Texture2D" path="res://images/planet-01-on.png" id="15"]
+[ext_resource type="Texture2D" path="res://images/planet-04-on.png" id="16"]
+[ext_resource type="Texture2D" path="res://images/planet-01-off.png" id="17"]
+[ext_resource type="Texture2D" path="res://images/planet-11-on.png" id="18"]
+[ext_resource type="Texture2D" path="res://images/planet-07-on.png" id="19"]
+[ext_resource type="Texture2D" path="res://images/planet-10-on.png" id="20"]
+[ext_resource type="Texture2D" path="res://images/planet-08-on.png" id="21"]
+[ext_resource type="Texture2D" path="res://images/planet-09-off.png" id="22"]
+[ext_resource type="Texture2D" path="res://images/planet-08-off.png" id="23"]
+[ext_resource type="Texture2D" path="res://images/planet-09-on.png" id="24"]
+[ext_resource type="Texture2D" path="res://images/planet-10-off.png" id="25"]
+[ext_resource type="Texture2D" path="res://images/planet-11-off.png" id="26"]
+[ext_resource type="Texture2D" path="res://images/maelstrom-off.png" id="27"]
+[ext_resource type="Texture2D" path="res://images/maelstrom-on.png" id="28"]
 [ext_resource type="PackedScene" path="res://scenes/slots/character_slot.tscn" id="30"]
-[ext_resource type="Texture2D" uid="uid://doi3jmxkvqi6j" path="res://images/hud-rep.png" id="31"]
-[ext_resource type="Texture2D" uid="uid://b3bryug3nfmtp" path="res://images/hud-top.png" id="32"]
-[ext_resource type="Texture2D" uid="uid://gda2rb4tpcnp" path="res://images/hud-center.png" id="33"]
-[ext_resource type="Texture2D" uid="uid://kglrw7bmbusr" path="res://images/prompt.png" id="34"]
-[ext_resource type="Texture2D" uid="uid://cbk2tle1fiig0" path="res://bg.png" id="35"]
+[ext_resource type="Texture2D" path="res://images/hud-rep.png" id="31"]
+[ext_resource type="Texture2D" path="res://images/hud-top.png" id="32"]
+[ext_resource type="Texture2D" path="res://images/hud-center.png" id="33"]
+[ext_resource type="Texture2D" path="res://images/prompt.png" id="34"]
+[ext_resource type="Texture2D" path="res://bg.png" id="35"]
 [ext_resource type="PackedScene" path="res://scenes/market/luxury_deck.tscn" id="36"]
-[ext_resource type="Texture2D" uid="uid://brtdoi1rbb0nm" path="res://images/help.png" id="37"]
-[ext_resource type="Texture2D" uid="uid://w74s7gx20ba0" path="res://images/person3.png" id="40"]
-[ext_resource type="Texture2D" uid="uid://chn2hse72blti" path="res://images/patrol a.png" id="42"]
-[ext_resource type="Texture2D" uid="uid://baxjewxkri0gk" path="res://images/patrol d.png" id="43"]
-[ext_resource type="Script" uid="uid://dmbr14toaqmq2" path="res://scenes/board/patrol.gd" id="44"]
-[ext_resource type="Texture2D" uid="uid://cv0lcxfe8gkrd" path="res://images/hud-patrol.png" id="45"]
-[ext_resource type="Texture2D" uid="uid://robj13r883xa" path="res://images/patrol b.png" id="46"]
-[ext_resource type="Texture2D" uid="uid://cwuc72wvoo01" path="res://images/patrol c.png" id="47"]
-[ext_resource type="Texture2D" uid="uid://vll3ch7hacch" path="res://images/person2.png" id="48"]
+[ext_resource type="Texture2D" path="res://images/help.png" id="37"]
+[ext_resource type="Texture2D" path="res://images/person3.png" id="40"]
+[ext_resource type="Texture2D" path="res://images/patrol a.png" id="42"]
+[ext_resource type="Texture2D" path="res://images/patrol d.png" id="43"]
+[ext_resource type="Script" path="res://scenes/board/patrol.gd" id="44"]
+[ext_resource type="Texture2D" path="res://images/hud-patrol.png" id="45"]
+[ext_resource type="Texture2D" path="res://images/patrol b.png" id="46"]
+[ext_resource type="Texture2D" path="res://images/patrol c.png" id="47"]
+[ext_resource type="Texture2D" path="res://images/person2.png" id="48"]
 [ext_resource type="PackedScene" path="res://scenes/market/bounty_deck.tscn" id="49"]
 [ext_resource type="PackedScene" path="res://scenes/market/gear_mod_deck.tscn" id="50"]
 [ext_resource type="PackedScene" path="res://scenes/slots/cargo_mod_slot.tscn" id="51"]
 [ext_resource type="PackedScene" path="res://scenes/market/cargo_deck.tscn" id="52"]
 [ext_resource type="PackedScene" path="res://scenes/slots/cargo_slot.tscn" id="53"]
-[ext_resource type="Texture2D" uid="uid://dsgb4afa4apct" path="res://images/cargo-plus.png" id="54"]
+[ext_resource type="Texture2D" path="res://images/cargo-plus.png" id="54"]
 [ext_resource type="PackedScene" path="res://scenes/slots/gear_slot.tscn" id="55"]
 [ext_resource type="PackedScene" path="res://scenes/slots/mod_slot.tscn" id="56"]
 [ext_resource type="PackedScene" path="res://scenes/slots/ship_slot.tscn" id="57"]
-[ext_resource type="Script" uid="uid://ckqx7p03rdljh" path="res://scenes/cards/valign.gd" id="58"]
+[ext_resource type="Script" path="res://scenes/cards/valign.gd" id="58"]
 [ext_resource type="PackedScene" path="res://scenes/market/ship_deck.tscn" id="59"]
 [ext_resource type="PackedScene" path="res://scenes/slots/bounty_job_slot.tscn" id="60"]
-[ext_resource type="Texture2D" uid="uid://cw5s0nlxgohc3" path="res://images/ground-attack.png" id="62"]
-[ext_resource type="Texture2D" uid="uid://dltk2i2vkcj37" path="res://images/ground-combat.png" id="63"]
-[ext_resource type="Texture2D" uid="uid://b4nkcayeekj0s" path="res://images/encounter.png" id="64"]
-[ext_resource type="Texture2D" uid="uid://dfk5g8ya0e5ew" path="res://images/person1.png" id="65"]
-[ext_resource type="Texture2D" uid="uid://d0t6ujaepj7na" path="res://images/patrol-a-icon.png" id="66"]
-[ext_resource type="Texture2D" uid="uid://cq8mjr7xv68kh" path="res://images/bounty.png" id="67"]
-[ext_resource type="Texture2D" uid="uid://br0e00qwn35hj" path="res://images/fame.png" id="68"]
-[ext_resource type="Texture2D" uid="uid://c3xsmyg8oyaq6" path="res://images/to.png" id="69"]
-[ext_resource type="Texture2D" uid="uid://bfwi2w45l8joy" path="res://images/yes.png" id="70"]
-[ext_resource type="Texture2D" uid="uid://csje7iuj22qtx" path="res://images/hit.png" id="71"]
+[ext_resource type="Texture2D" path="res://images/ground-attack.png" id="62"]
+[ext_resource type="Texture2D" path="res://images/ground-combat.png" id="63"]
+[ext_resource type="Texture2D" path="res://images/encounter.png" id="64"]
+[ext_resource type="Texture2D" path="res://images/person1.png" id="65"]
+[ext_resource type="Texture2D" path="res://images/patrol-a-icon.png" id="66"]
+[ext_resource type="Texture2D" path="res://images/bounty.png" id="67"]
+[ext_resource type="Texture2D" path="res://images/fame.png" id="68"]
+[ext_resource type="Texture2D" path="res://images/to.png" id="69"]
+[ext_resource type="Texture2D" path="res://images/yes.png" id="70"]
+[ext_resource type="Texture2D" path="res://images/hit.png" id="71"]
 [ext_resource type="PackedScene" path="res://scenes/market/job_deck.tscn" id="72"]
-[ext_resource type="Texture2D" uid="uid://dn0sxvb8lvrbq" path="res://images/job.png" id="73"]
-[ext_resource type="Texture2D" uid="uid://dwp2spm2ub8gb" path="res://images/skip.png" id="74"]
-[ext_resource type="Texture2D" uid="uid://dowpiwytlmak8" path="res://images/buy.png" id="76"]
+[ext_resource type="Texture2D" path="res://images/job.png" id="73"]
+[ext_resource type="Texture2D" path="res://images/skip.png" id="74"]
+[ext_resource type="Texture2D" path="res://images/buy.png" id="76"]
 [ext_resource type="PackedScene" path="res://scenes/slots/crew_slot.tscn" id="77"]
-[ext_resource type="Texture2D" uid="uid://dta4dghvmwi0e" path="res://images/patrol-b-icon.png" id="78"]
-[ext_resource type="Texture2D" uid="uid://64d5lj6su76l" path="res://images/deck.png" id="79"]
-[ext_resource type="Script" uid="uid://cf6easjs7l47p" path="res://scenes/board/board.gd" id="board"]
-[ext_resource type="Script" uid="uid://d1v7v0edaxt0b" path="res://game/dialogs.gd" id="dialogs"]
+[ext_resource type="Texture2D" path="res://images/patrol-b-icon.png" id="78"]
+[ext_resource type="Texture2D" path="res://images/deck.png" id="79"]
+[ext_resource type="Script" path="res://scenes/board/board.gd" id="board"]
+[ext_resource type="Script" path="res://game/dialogs.gd" id="dialogs"]
 
 [sub_resource type="NoiseTexture2D" id="11"]
 width = 1024
@@ -83,558 +83,438 @@ height = 576
 [sub_resource type="RichTextEffect" id="12"]
 script = ExtResource("58")
 
-[node name="Game" type="Node2D" unique_id=206082341]
+[node name="Game" type="Node2D"]
 script = ExtResource("3")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2032114923]
+[node name="Sprite2D" type="Sprite2D" parent="."]
 visible = false
-z_index = -1
 position = Vector2(511.25, 288.25)
 scale = Vector2(1.51486, 1.71791)
+z_index = -1
 texture = ExtResource("35")
 
-[node name="Board" type="Node2D" parent="." unique_id=894569077]
+[node name="Board" type="Node2D" parent="."]
 unique_name_in_owner = true
 script = ExtResource("board")
 
-[node name="Space1" parent="Board" unique_id=623139521 instance=ExtResource("2")]
+[node name="Space1" parent="Board" instance=ExtResource("2")]
 position = Vector2(25, 549)
 
-[node name="Space2" parent="Board" unique_id=1778171796 instance=ExtResource("2")]
+[node name="Space2" parent="Board" instance=ExtResource("2")]
 position = Vector2(72, 535)
 
-[node name="Space3" parent="Board" unique_id=1893837553 instance=ExtResource("2")]
+[node name="Space3" parent="Board" instance=ExtResource("2")]
+links = PackedInt32Array(1)
 unique_name_in_owner = true
 position = Vector2(27, 463)
-links = PackedInt32Array(1)
 planet_name = "Acan"
 
 [node name="Button" parent="Board/Space3" index="0"]
-anchors_preset = 8
-grow_horizontal = 2
-grow_vertical = 2
 texture_normal = ExtResource("15")
 texture_disabled = ExtResource("17")
 
 [node name="Label" parent="Board/Space3" index="1"]
 visible = true
-anchors_preset = 5
 offset_left = -16.0
-offset_top = 0.0
 offset_right = 15.0
-offset_bottom = 14.0
-grow_horizontal = 2
+text = "Acan"
 text = "Acan"
 
 [node name="Contact1" parent="Board/Space3" index="2"]
 visible = true
-anchors_preset = 8
-offset_top = -9.5
-offset_bottom = 9.5
 icon = ExtResource("48")
 
 [node name="Contact2" parent="Board/Space3" index="3"]
 visible = true
 icon = ExtResource("40")
 
-[node name="Space4" parent="Board" unique_id=1649107503 instance=ExtResource("2")]
-position = Vector2(75, 465)
+[node name="Space4" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(2, 3)
+position = Vector2(75, 465)
 
-[node name="Space5" parent="Board" unique_id=763454149 instance=ExtResource("2")]
+[node name="Space5" parent="Board" instance=ExtResource("2")]
+links = PackedInt32Array(4)
 unique_name_in_owner = true
 position = Vector2(136, 372)
-links = PackedInt32Array(4)
 faction = "B"
 planet_name = "Bord"
 
 [node name="Button" parent="Board/Space5" index="0"]
-anchors_preset = 8
-grow_horizontal = 2
-grow_vertical = 2
 texture_normal = ExtResource("7")
 texture_disabled = ExtResource("8")
 
 [node name="Label" parent="Board/Space5" index="1"]
 visible = true
-anchors_preset = 5
-offset_top = 0.0
-offset_bottom = 14.0
-grow_horizontal = 2
 
 [node name="Contact1" parent="Board/Space5" index="2"]
 visible = true
-anchors_preset = 8
-offset_top = -9.5
-offset_bottom = 9.5
 
 [node name="Contact2" parent="Board/Space5" index="3"]
 visible = true
 icon = ExtResource("40")
 
-[node name="Space6" parent="Board" unique_id=413826517 instance=ExtResource("2")]
-position = Vector2(90, 359)
+[node name="Space6" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(4)
+position = Vector2(90, 359)
 
-[node name="Space7" parent="Board" unique_id=97800071 instance=ExtResource("2")]
-position = Vector2(104, 273)
+[node name="Space7" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(6)
+position = Vector2(104, 273)
 
-[node name="Space8" parent="Board" unique_id=1424738776 instance=ExtResource("2")]
-position = Vector2(144, 281)
+[node name="Space8" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(7)
+position = Vector2(144, 281)
 
-[node name="Space9" parent="Board" unique_id=124308078 instance=ExtResource("2")]
+[node name="Space9" parent="Board" instance=ExtResource("2")]
+links = PackedInt32Array(5, 8)
 unique_name_in_owner = true
 position = Vector2(195, 282)
-links = PackedInt32Array(5, 8)
 faction = "C"
 planet_name = "Clot"
 
 [node name="Button" parent="Board/Space9" index="0"]
-anchors_preset = 8
-grow_horizontal = 2
-grow_vertical = 2
 texture_normal = ExtResource("6")
 texture_disabled = ExtResource("5")
 
 [node name="Label" parent="Board/Space9" index="1"]
 visible = true
-anchors_preset = 5
 offset_left = -19.0
-offset_top = 0.0
-offset_bottom = 14.0
-grow_horizontal = 2
 text = "[img]res://images/patrol-c-icon.png[/img][valign px=2] Clot[/valign]"
 
 [node name="Contact1" parent="Board/Space9" index="2"]
 visible = true
-anchors_preset = 8
-offset_top = -9.5
-offset_bottom = 9.5
 
 [node name="Contact2" parent="Board/Space9" index="3"]
 visible = true
 icon = ExtResource("48")
 
-[node name="Space10" parent="Board" unique_id=2054691822 instance=ExtResource("2")]
+[node name="Space10" parent="Board" instance=ExtResource("2")]
+links = PackedInt32Array(8)
 unique_name_in_owner = true
 position = Vector2(194, 142)
-links = PackedInt32Array(8)
 faction = "D"
 planet_name = "Damon"
 
 [node name="Button" parent="Board/Space10" index="0"]
-anchors_preset = 8
-grow_horizontal = 2
-grow_vertical = 2
 texture_normal = ExtResource("16")
 texture_disabled = ExtResource("9")
 
 [node name="Label" parent="Board/Space10" index="1"]
 visible = true
-anchors_preset = 5
 offset_left = -29.0
-offset_top = 0.0
 offset_right = 28.0
-offset_bottom = 14.0
-grow_horizontal = 2
 text = "[img]res://images/patrol-d-icon.png[/img][valign px=2] Damon[/valign]"
 
 [node name="Contact1" parent="Board/Space10" index="2"]
 visible = true
-anchors_preset = 8
-offset_top = -9.5
-offset_bottom = 9.5
 icon = ExtResource("48")
 
 [node name="Contact2" parent="Board/Space10" index="3"]
 visible = true
 icon = ExtResource("40")
 
-[node name="Space11" parent="Board" unique_id=2127137762 instance=ExtResource("2")]
-position = Vector2(243, 109)
+[node name="Space11" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(10)
+position = Vector2(243, 109)
 
-[node name="Space12" parent="Board" unique_id=1051108178 instance=ExtResource("2")]
-position = Vector2(311, 127)
+[node name="Space12" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(11)
+position = Vector2(311, 127)
 
-[node name="Space13" parent="Board" unique_id=832058342 instance=ExtResource("2")]
-position = Vector2(350, 100)
+[node name="Space13" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(12)
 hazard = true
+position = Vector2(350, 100)
 
 [node name="Button" parent="Board/Space13" index="0"]
-anchors_preset = 8
-grow_horizontal = 2
-grow_vertical = 2
 texture_normal = ExtResource("28")
 texture_disabled = ExtResource("27")
 
-[node name="Label" parent="Board/Space13" index="1"]
-anchors_preset = 5
-offset_top = 0.0
-offset_bottom = 14.0
-grow_horizontal = 2
-
-[node name="Contact1" parent="Board/Space13" index="2"]
-anchors_preset = 8
-offset_top = -9.5
-offset_bottom = 9.5
-
-[node name="Space14" parent="Board" unique_id=1384711403 instance=ExtResource("2")]
+[node name="Space14" parent="Board" instance=ExtResource("2")]
+links = PackedInt32Array(13)
 unique_name_in_owner = true
 position = Vector2(391, 76)
-links = PackedInt32Array(13)
 faction = "B"
 planet_name = "Ekes"
 
 [node name="Button" parent="Board/Space14" index="0"]
-anchors_preset = 8
-grow_horizontal = 2
-grow_vertical = 2
 texture_normal = ExtResource("12")
 texture_disabled = ExtResource("10")
 
 [node name="Label" parent="Board/Space14" index="1"]
 visible = true
-anchors_preset = 5
 offset_left = -22.0
-offset_top = 0.0
 offset_right = 23.0
-offset_bottom = 14.0
-grow_horizontal = 2
 text = "[img]res://images/patrol-b-icon.png[/img][valign px=2] Ekes[/valign]"
 
 [node name="Contact1" parent="Board/Space14" index="2"]
 visible = true
-anchors_preset = 8
-offset_top = -9.5
-offset_bottom = 9.5
 icon = ExtResource("40")
 
 [node name="Contact2" parent="Board/Space14" index="3"]
 visible = true
 icon = ExtResource("40")
 
-[node name="Space15" parent="Board" unique_id=2010369063 instance=ExtResource("2")]
-position = Vector2(261, 160)
+[node name="Space15" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(10)
+position = Vector2(261, 160)
 
-[node name="Space16" parent="Board" unique_id=1362017846 instance=ExtResource("2")]
-position = Vector2(369, 158)
+[node name="Space16" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(12, 15)
+position = Vector2(369, 158)
 
-[node name="Space17" parent="Board" unique_id=1883942755 instance=ExtResource("2")]
-position = Vector2(466, 117)
+[node name="Space17" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(16)
+position = Vector2(466, 117)
 
-[node name="Space18" parent="Board" unique_id=1610560398 instance=ExtResource("2")]
-position = Vector2(383, 19)
+[node name="Space18" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(14)
+position = Vector2(383, 19)
 
-[node name="Space19" parent="Board" unique_id=1602009456 instance=ExtResource("2")]
-position = Vector2(434, 24)
+[node name="Space19" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(18)
+position = Vector2(434, 24)
 
-[node name="Space20" parent="Board" unique_id=443754791 instance=ExtResource("2")]
-position = Vector2(433, 97)
+[node name="Space20" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(19)
+position = Vector2(433, 97)
 
-[node name="Space21" parent="Board" unique_id=363936115 instance=ExtResource("2")]
-position = Vector2(475, 63)
+[node name="Space21" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(17, 20)
+position = Vector2(475, 63)
 
-[node name="Space22" parent="Board" unique_id=1020347101 instance=ExtResource("2")]
-position = Vector2(528, 26)
+[node name="Space22" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(21)
+position = Vector2(528, 26)
 
-[node name="Space23" parent="Board" unique_id=138682645 instance=ExtResource("2")]
-position = Vector2(560, 53)
+[node name="Space23" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(22)
+position = Vector2(560, 53)
 
-[node name="Space24" parent="Board" unique_id=1677772690 instance=ExtResource("2")]
-position = Vector2(643, 63)
+[node name="Space24" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(23)
+position = Vector2(643, 63)
 
-[node name="Space25" parent="Board" unique_id=426290347 instance=ExtResource("2")]
+[node name="Space25" parent="Board" instance=ExtResource("2")]
+links = PackedInt32Array(24)
+path_weight = 0.5
 unique_name_in_owner = true
 position = Vector2(694, 36)
-links = PackedInt32Array(24)
 faction = "A"
 planet_name = "Fatat"
-path_weight = 0.5
 
 [node name="Button" parent="Board/Space25" index="0"]
-anchors_preset = 8
-grow_horizontal = 2
-grow_vertical = 2
 texture_normal = ExtResource("21")
 texture_disabled = ExtResource("23")
 
 [node name="Label" parent="Board/Space25" index="1"]
 visible = true
-anchors_preset = 5
 offset_left = -26.0
-offset_top = 0.0
 offset_right = 26.0
-offset_bottom = 14.0
-grow_horizontal = 2
 text = "[img]res://images/patrol-a-icon.png[/img][valign px=2] Fatat[/valign]"
 
 [node name="Contact1" parent="Board/Space25" index="2"]
 visible = true
-anchors_preset = 8
-offset_top = -9.5
-offset_bottom = 9.5
 
 [node name="Contact2" parent="Board/Space25" index="3"]
 visible = true
 icon = ExtResource("40")
 
-[node name="Space26" parent="Board" unique_id=588744425 instance=ExtResource("2")]
-position = Vector2(530, 115)
+[node name="Space26" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(17)
+position = Vector2(530, 115)
 
-[node name="Space27" parent="Board" unique_id=1019356503 instance=ExtResource("2")]
+[node name="Space27" parent="Board" instance=ExtResource("2")]
+links = PackedInt32Array(24, 26)
 unique_name_in_owner = true
 position = Vector2(637, 120)
-links = PackedInt32Array(24, 26)
 faction = "A"
 planet_name = "Ganal"
 
 [node name="Button" parent="Board/Space27" index="0"]
-anchors_preset = 8
-grow_horizontal = 2
-grow_vertical = 2
 texture_normal = ExtResource("24")
 texture_disabled = ExtResource("22")
 
 [node name="Label" parent="Board/Space27" index="1"]
 visible = true
-anchors_preset = 5
 offset_left = -25.0
-offset_top = 0.0
 offset_right = 26.0
-offset_bottom = 14.0
-grow_horizontal = 2
 text = "[img]res://images/patrol-a-icon.png[/img][valign px=2] Ganal[/valign]"
 
 [node name="Contact1" parent="Board/Space27" index="2"]
 visible = true
-anchors_preset = 8
-offset_top = -9.5
-offset_bottom = 9.5
 
 [node name="Contact2" parent="Board/Space27" index="3"]
 visible = true
 icon = ExtResource("40")
 
-[node name="Space28" parent="Board" unique_id=1342486584 instance=ExtResource("2")]
-position = Vector2(737, 80)
+[node name="Space28" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(25)
 path_weight = 0.5
+position = Vector2(737, 80)
 
-[node name="Space29" parent="Board" unique_id=944376674 instance=ExtResource("2")]
-position = Vector2(695, 127)
+[node name="Space29" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(24)
+position = Vector2(695, 127)
 
-[node name="Space30" parent="Board" unique_id=531646707 instance=ExtResource("2")]
-position = Vector2(701, 166)
+[node name="Space30" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(29)
+position = Vector2(701, 166)
 
-[node name="Space31" parent="Board" unique_id=1098636216 instance=ExtResource("2")]
+[node name="Space31" parent="Board" instance=ExtResource("2")]
+links = PackedInt32Array(28)
 unique_name_in_owner = true
 position = Vector2(809, 82)
-links = PackedInt32Array(28)
 faction = "D"
 planet_name = "Haryl"
 
 [node name="Button" parent="Board/Space31" index="0"]
-anchors_preset = 8
-grow_horizontal = 2
-grow_vertical = 2
 texture_normal = ExtResource("13")
 texture_disabled = ExtResource("11")
 
 [node name="Label" parent="Board/Space31" index="1"]
 visible = true
-anchors_preset = 5
-offset_top = 0.0
-offset_bottom = 14.0
-grow_horizontal = 2
 text = "[img]res://images/patrol-d-icon.png[/img][valign px=2] Haryl[/valign]"
 
 [node name="Contact1" parent="Board/Space31" index="2"]
 visible = true
-anchors_preset = 8
-offset_top = -9.5
-offset_bottom = 9.5
 icon = ExtResource("48")
 
 [node name="Contact2" parent="Board/Space31" index="3"]
 visible = true
 icon = ExtResource("40")
 
-[node name="Space32" parent="Board" unique_id=362620136 instance=ExtResource("2")]
-position = Vector2(841, 173)
+[node name="Space32" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(31)
+position = Vector2(841, 173)
 
-[node name="Space33" parent="Board" unique_id=389775783 instance=ExtResource("2")]
-position = Vector2(879, 244)
+[node name="Space33" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(32)
+position = Vector2(879, 244)
 
-[node name="Space34" parent="Board" unique_id=1700776912 instance=ExtResource("2")]
-position = Vector2(920, 263)
+[node name="Space34" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(33)
+position = Vector2(920, 263)
 
-[node name="Space35" parent="Board" unique_id=1883243242 instance=ExtResource("2")]
-position = Vector2(739, 171)
+[node name="Space35" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(30)
+position = Vector2(739, 171)
 
-[node name="Space36" parent="Board" unique_id=1683229452 instance=ExtResource("2")]
-position = Vector2(792, 171)
+[node name="Space36" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(32, 35)
+position = Vector2(792, 171)
 
-[node name="Space37" parent="Board" unique_id=530130568 instance=ExtResource("2")]
-position = Vector2(829, 237)
+[node name="Space37" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(36)
+position = Vector2(829, 237)
 
-[node name="Space38" parent="Board" unique_id=822341831 instance=ExtResource("2")]
+[node name="Space38" parent="Board" instance=ExtResource("2")]
+links = PackedInt32Array(37)
 unique_name_in_owner = true
 position = Vector2(853, 298)
-links = PackedInt32Array(37)
 faction = "C"
 planet_name = "Inab"
 
 [node name="Button" parent="Board/Space38" index="0"]
-anchors_preset = 8
-grow_horizontal = 2
-grow_vertical = 2
 texture_normal = ExtResource("19")
 texture_disabled = ExtResource("14")
 
 [node name="Label" parent="Board/Space38" index="1"]
 visible = true
-anchors_preset = 5
 offset_left = -21.0
-offset_top = 0.0
 offset_right = 22.0
-offset_bottom = 14.0
-grow_horizontal = 2
 text = "[img]res://images/patrol-c-icon.png[/img][valign px=2] Inab[/valign]"
 
 [node name="Contact1" parent="Board/Space38" index="2"]
 visible = true
-anchors_preset = 8
-offset_top = -9.5
-offset_bottom = 9.5
 
 [node name="Contact2" parent="Board/Space38" index="3"]
 visible = true
 icon = ExtResource("48")
 
-[node name="Space39" parent="Board" unique_id=1089155346 instance=ExtResource("2")]
+[node name="Space39" parent="Board" instance=ExtResource("2")]
+links = PackedInt32Array(34)
 unique_name_in_owner = true
 position = Vector2(980, 336)
-links = PackedInt32Array(34)
 planet_name = "Jakaf"
 
 [node name="Button" parent="Board/Space39" index="0"]
-anchors_preset = 8
-grow_horizontal = 2
-grow_vertical = 2
 texture_normal = ExtResource("20")
 texture_disabled = ExtResource("25")
 
 [node name="Label" parent="Board/Space39" index="1"]
 visible = true
-anchors_preset = 5
 offset_left = -19.0
-offset_top = 0.0
 offset_right = 20.0
-offset_bottom = 14.0
-grow_horizontal = 2
+text = "Jakaf"
 text = "Jakaf"
 
 [node name="Contact1" parent="Board/Space39" index="2"]
 visible = true
-anchors_preset = 8
-offset_top = -9.5
-offset_bottom = 9.5
 
 [node name="Contact2" parent="Board/Space39" index="3"]
 visible = true
 icon = ExtResource("48")
 
-[node name="Space40" parent="Board" unique_id=588860019 instance=ExtResource("2")]
-position = Vector2(920, 346)
+[node name="Space40" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(38)
+position = Vector2(920, 346)
 
-[node name="Space41" parent="Board" unique_id=1186075391 instance=ExtResource("2")]
-position = Vector2(939, 424)
+[node name="Space41" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(39, 40)
+position = Vector2(939, 424)
 
-[node name="Space42" parent="Board" unique_id=1981474372 instance=ExtResource("2")]
+[node name="Space42" parent="Board" instance=ExtResource("2")]
+links = PackedInt32Array(41)
 unique_name_in_owner = true
 position = Vector2(926, 501)
-links = PackedInt32Array(41)
 planet_name = "Katak"
 
 [node name="Button" parent="Board/Space42" index="0"]
-anchors_preset = 8
-grow_horizontal = 2
-grow_vertical = 2
 texture_normal = ExtResource("18")
 texture_disabled = ExtResource("26")
 
 [node name="Label" parent="Board/Space42" index="1"]
 visible = true
-anchors_preset = 5
 offset_left = -18.0
-offset_top = 0.0
 offset_right = 19.0
-offset_bottom = 14.0
-grow_horizontal = 2
+text = "Katak"
 text = "Katak"
 
 [node name="Contact1" parent="Board/Space42" index="2"]
 visible = true
-anchors_preset = 8
-offset_top = -9.5
-offset_bottom = 9.5
 icon = ExtResource("48")
 
 [node name="Contact2" parent="Board/Space42" index="3"]
 visible = true
 icon = ExtResource("40")
 
-[node name="Space43" parent="Board" unique_id=1135684834 instance=ExtResource("2")]
-position = Vector2(968, 463)
+[node name="Space43" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(41)
+position = Vector2(968, 463)
 
-[node name="Space44" parent="Board" unique_id=953667175 instance=ExtResource("2")]
-position = Vector2(966, 521)
+[node name="Space44" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(43)
+position = Vector2(966, 521)
 
-[node name="Space45" parent="Board" unique_id=1930461836 instance=ExtResource("2")]
-position = Vector2(1004, 469)
+[node name="Space45" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(39)
+position = Vector2(1004, 469)
 
-[node name="Space46" parent="Board" unique_id=1606275666 instance=ExtResource("2")]
-position = Vector2(1004, 517)
+[node name="Space46" parent="Board" instance=ExtResource("2")]
 links = PackedInt32Array(45)
+position = Vector2(1004, 517)
 
-[node name="PatrolA" type="Sprite2D" parent="." unique_id=1700265394]
+[node name="PatrolA" type="Sprite2D" parent="."]
 unique_name_in_owner = true
 position = Vector2(511.25, 288.25)
 texture = ExtResource("42")
 hframes = 2
 script = ExtResource("44")
+faction = "A"
 home = NodePath("Space46")
 
-[node name="PatrolB" type="Sprite2D" parent="." unique_id=58374843]
+[node name="PatrolB" type="Sprite2D" parent="."]
 unique_name_in_owner = true
 position = Vector2(511.25, 288.25)
 texture = ExtResource("46")
@@ -643,7 +523,7 @@ script = ExtResource("44")
 faction = "B"
 home = NodePath("Space2")
 
-[node name="PatrolC" type="Sprite2D" parent="." unique_id=2006008581]
+[node name="PatrolC" type="Sprite2D" parent="."]
 unique_name_in_owner = true
 position = Vector2(511.25, 288.25)
 texture = ExtResource("47")
@@ -652,7 +532,7 @@ script = ExtResource("44")
 faction = "C"
 home = NodePath("Space44")
 
-[node name="PatrolD" type="Sprite2D" parent="." unique_id=1002321586]
+[node name="PatrolD" type="Sprite2D" parent="."]
 unique_name_in_owner = true
 position = Vector2(511.25, 288.25)
 texture = ExtResource("43")
@@ -661,23 +541,23 @@ script = ExtResource("44")
 faction = "D"
 home = NodePath("Space1")
 
-[node name="Player" type="Sprite2D" parent="." unique_id=1564378853]
+[node name="Player" type="Sprite2D" parent="."]
 unique_name_in_owner = true
 position = Vector2(511.25, 288.25)
 texture = ExtResource("1")
 
-[node name="Dialogs" type="CanvasLayer" parent="." unique_id=916713180]
+[node name="Dialogs" type="CanvasLayer" parent="."]
 unique_name_in_owner = true
 script = ExtResource("dialogs")
 
-[node name="TurnIndicator" type="TextureRect" parent="Dialogs" unique_id=1412054004]
+[node name="TurnIndicator" type="Panel" parent="Dialogs"]
 offset_right = 320.0
 offset_bottom = 64.0
-texture = ExtResource("32")
+custom_minimum_size = Vector2(320, 64)
+theme_type_variation = &"HudPanel"
 
-[node name="TurnIndicator" type="Label" parent="Dialogs/TurnIndicator" unique_id=791225049]
+[node name="TurnIndicator" type="Label" parent="Dialogs/TurnIndicator"]
 unique_name_in_owner = true
-layout_mode = 0
 offset_left = 4.0
 offset_top = 4.0
 offset_right = 354.0
@@ -686,8 +566,7 @@ theme_override_font_sizes/font_size = 12
 text = "Turn 1, Planning Step
 Move to a highlighted space or planet or Gain 2K!"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Dialogs/TurnIndicator" unique_id=1917167123]
-layout_mode = 0
+[node name="HBoxContainer" type="HBoxContainer" parent="Dialogs/TurnIndicator"]
 anchor_top = 1.0
 anchor_bottom = 1.0
 offset_left = 4.0
@@ -695,56 +574,78 @@ offset_top = -23.0
 offset_right = 154.0
 offset_bottom = -4.0
 
-[node name="Gain2K" type="Button" parent="Dialogs/TurnIndicator/HBoxContainer" unique_id=1806323422]
+[node name="Gain2K" type="Button" parent="Dialogs/TurnIndicator/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_right = 51.0
+offset_bottom = 19.0
 theme_override_font_sizes/font_size = 10
 text = "Gain 2K"
+theme_type_variation = &"BuyButton"
+tooltip_text = "Gain 2K instead of moving (G)"
 
-[node name="Recover" type="Button" parent="Dialogs/TurnIndicator/HBoxContainer" unique_id=823737950]
+[node name="Recover" type="Button" parent="Dialogs/TurnIndicator/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 55.0
+offset_right = 108.0
+offset_bottom = 19.0
 theme_override_font_sizes/font_size = 10
 disabled = true
 text = "Recover"
+tooltip_text = "Heal yourself and your ship (R)"
 
-[node name="Finish" type="Button" parent="Dialogs/TurnIndicator/HBoxContainer" unique_id=2074150093]
+[node name="Finish" type="Button" parent="Dialogs/TurnIndicator/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 112.0
+offset_right = 153.0
+offset_bottom = 19.0
 theme_override_font_sizes/font_size = 10
 disabled = true
 text = "Finish"
+theme_type_variation = &"ActionButton"
+tooltip_text = "End the action step (Space)"
 
-[node name="Explore" type="Button" parent="Dialogs/TurnIndicator/HBoxContainer" unique_id=1251432992]
+[node name="Explore" type="Button" parent="Dialogs/TurnIndicator/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 157.0
+offset_right = 191.0
+offset_bottom = 19.0
 theme_override_font_sizes/font_size = 10
 disabled = true
 text = "Skip"
+theme_type_variation = &"ActionButton"
+tooltip_text = "Skip the encounter (S)"
 
-[node name="Job" type="Button" parent="Dialogs/TurnIndicator/HBoxContainer" unique_id=858794139]
+[node name="Job" type="Button" parent="Dialogs/TurnIndicator/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 195.0
+offset_right = 226.0
+offset_bottom = 19.0
 theme_override_font_sizes/font_size = 10
 disabled = true
 text = "Job"
+theme_type_variation = &"ActionButton"
+tooltip_text = "Attempt your job here (J)"
 
-[node name="Attack" type="Button" parent="Dialogs/TurnIndicator/HBoxContainer" unique_id=1551336795]
+[node name="Attack" type="Button" parent="Dialogs/TurnIndicator/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 230.0
+offset_right = 275.0
+offset_bottom = 19.0
 theme_override_font_sizes/font_size = 10
 disabled = true
 text = "Attack"
+theme_type_variation = &"DangerButton"
+tooltip_text = "Start a fight (A)"
 
-[node name="Patrol" type="TextureRect" parent="Dialogs" unique_id=453589029]
+[node name="Patrol" type="Panel" parent="Dialogs"]
 offset_top = 64.0
 offset_right = 128.0
 offset_bottom = 160.0
-texture = ExtResource("45")
+custom_minimum_size = Vector2(128, 96)
+theme_type_variation = &"HudPanel"
 
-[node name="Patrols" type="Label" parent="Dialogs/Patrol" unique_id=1292148103]
+[node name="Patrols" type="Label" parent="Dialogs/Patrol"]
 unique_name_in_owner = true
-layout_mode = 0
 anchor_top = 0.5
 anchor_bottom = 0.5
 offset_left = 4.0
@@ -759,15 +660,15 @@ Basyn: 3S 5K -1BR
 Cimp: 3S 5K -1CR
 Dreb: 3S 5K -1DR"
 
-[node name="Reputations" type="TextureRect" parent="Dialogs" unique_id=575693093]
+[node name="Reputations" type="Panel" parent="Dialogs"]
 offset_top = 160.0
 offset_right = 96.0
 offset_bottom = 256.0
-texture = ExtResource("31")
+custom_minimum_size = Vector2(96, 96)
+theme_type_variation = &"HudPanel"
 
-[node name="Reputations" type="Label" parent="Dialogs/Reputations" unique_id=364480044]
+[node name="Reputations" type="Label" parent="Dialogs/Reputations"]
 unique_name_in_owner = true
-layout_mode = 0
 anchor_top = 0.5
 anchor_bottom = 0.5
 offset_left = 4.0
@@ -782,8 +683,7 @@ Basyn: 0BR
 Cimp: 0CR
 Dreb: 0DR"
 
-[node name="Fame" type="TextureRect" parent="Dialogs" unique_id=1298038283]
-anchors_preset = 8
+[node name="Fame" type="Panel" parent="Dialogs"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -791,11 +691,11 @@ anchor_bottom = 0.5
 offset_left = -96.0
 offset_top = -128.0
 offset_bottom = -96.0
-texture = ExtResource("33")
+custom_minimum_size = Vector2(96, 32)
+theme_type_variation = &"HudPanel"
 
-[node name="Fame" type="Label" parent="Dialogs/Fame" unique_id=1371424189]
+[node name="Fame" type="Label" parent="Dialogs/Fame"]
 unique_name_in_owner = true
-layout_mode = 0
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -809,8 +709,7 @@ grow_vertical = 2
 theme_override_font_sizes/font_size = 14
 text = "Fame: 0F"
 
-[node name="Money" type="TextureRect" parent="Dialogs" unique_id=1773608127]
-anchors_preset = 8
+[node name="Money" type="Panel" parent="Dialogs"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -818,11 +717,11 @@ anchor_bottom = 0.5
 offset_top = -128.0
 offset_right = 96.0
 offset_bottom = -96.0
-texture = ExtResource("33")
+custom_minimum_size = Vector2(96, 32)
+theme_type_variation = &"HudPanel"
 
-[node name="Money" type="Label" parent="Dialogs/Money" unique_id=2126841084]
+[node name="Money" type="Label" parent="Dialogs/Money"]
 unique_name_in_owner = true
-layout_mode = 0
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -836,10 +735,9 @@ grow_vertical = 2
 theme_override_font_sizes/font_size = 14
 text = "Money: 0K"
 
-[node name="Market" type="HBoxContainer" parent="Dialogs" unique_id=114172504]
+[node name="Market" type="HBoxContainer" parent="Dialogs"]
 unique_name_in_owner = true
 modulate = Color(0.501961, 0.501961, 0.501961, 1)
-anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -850,33 +748,36 @@ offset_right = 288.0
 offset_bottom = 32.0
 theme_override_constants/separation = 0
 
-[node name="BountyDeck" parent="Dialogs/Market" unique_id=899057096 instance=ExtResource("49")]
-layout_mode = 2
+[node name="BountyDeck" parent="Dialogs/Market" instance=ExtResource("49")]
 texture = ExtResource("79")
 
-[node name="CargoDeck" parent="Dialogs/Market" unique_id=1150214666 instance=ExtResource("52")]
-layout_mode = 2
+[node name="CargoDeck" parent="Dialogs/Market" instance=ExtResource("52")]
+offset_left = 96.0
+offset_right = 192.0
 texture = ExtResource("79")
 
-[node name="GearModDeck" parent="Dialogs/Market" unique_id=1861782178 instance=ExtResource("50")]
-layout_mode = 2
+[node name="GearModDeck" parent="Dialogs/Market" instance=ExtResource("50")]
+offset_left = 192.0
+offset_right = 288.0
 texture = ExtResource("79")
 
-[node name="JobDeck" parent="Dialogs/Market" unique_id=1005966592 instance=ExtResource("72")]
-layout_mode = 2
+[node name="JobDeck" parent="Dialogs/Market" instance=ExtResource("72")]
+offset_left = 288.0
+offset_right = 384.0
 texture = ExtResource("79")
 
-[node name="LuxuryDeck" parent="Dialogs/Market" unique_id=147115181 instance=ExtResource("36")]
-layout_mode = 2
+[node name="LuxuryDeck" parent="Dialogs/Market" instance=ExtResource("36")]
+offset_left = 384.0
+offset_right = 480.0
 
-[node name="ShipDeck" parent="Dialogs/Market" unique_id=1152624491 instance=ExtResource("59")]
-layout_mode = 2
+[node name="ShipDeck" parent="Dialogs/Market" instance=ExtResource("59")]
+offset_left = 480.0
+offset_right = 576.0
 texture = ExtResource("79")
 
-[node name="UsedShipMarket" type="HBoxContainer" parent="Dialogs" unique_id=595307499]
+[node name="UsedShipMarket" type="HBoxContainer" parent="Dialogs"]
 unique_name_in_owner = true
 visible = false
-anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -889,34 +790,39 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 0
 
-[node name="UsedShip" parent="Dialogs/UsedShipMarket" unique_id=1504213322 instance=ExtResource("4")]
-layout_mode = 2
+[node name="UsedShip" parent="Dialogs/UsedShipMarket" instance=ExtResource("4")]
 
-[node name="UsedShip2" parent="Dialogs/UsedShipMarket" unique_id=1165311723 instance=ExtResource("4")]
-layout_mode = 2
+[node name="UsedShip2" parent="Dialogs/UsedShipMarket" instance=ExtResource("4")]
+offset_left = 96.0
+offset_right = 192.0
 
-[node name="UsedShip3" parent="Dialogs/UsedShipMarket" unique_id=1399647888 instance=ExtResource("4")]
-layout_mode = 2
+[node name="UsedShip3" parent="Dialogs/UsedShipMarket" instance=ExtResource("4")]
+offset_left = 192.0
+offset_right = 288.0
 
-[node name="UsedShip4" parent="Dialogs/UsedShipMarket" unique_id=308767637 instance=ExtResource("4")]
-layout_mode = 2
+[node name="UsedShip4" parent="Dialogs/UsedShipMarket" instance=ExtResource("4")]
+offset_left = 288.0
+offset_right = 384.0
 
-[node name="UsedShip5" parent="Dialogs/UsedShipMarket" unique_id=993483897 instance=ExtResource("4")]
-layout_mode = 2
+[node name="UsedShip5" parent="Dialogs/UsedShipMarket" instance=ExtResource("4")]
+offset_left = 384.0
+offset_right = 480.0
 
-[node name="UsedShip6" parent="Dialogs/UsedShipMarket" unique_id=590883583 instance=ExtResource("4")]
-layout_mode = 2
+[node name="UsedShip6" parent="Dialogs/UsedShipMarket" instance=ExtResource("4")]
+offset_left = 480.0
+offset_right = 576.0
 
-[node name="UsedShip7" parent="Dialogs/UsedShipMarket" unique_id=281894294 instance=ExtResource("4")]
-layout_mode = 2
+[node name="UsedShip7" parent="Dialogs/UsedShipMarket" instance=ExtResource("4")]
+offset_left = 576.0
+offset_right = 672.0
 
-[node name="UsedShip8" parent="Dialogs/UsedShipMarket" unique_id=377569579 instance=ExtResource("4")]
-layout_mode = 2
+[node name="UsedShip8" parent="Dialogs/UsedShipMarket" instance=ExtResource("4")]
+offset_left = 672.0
+offset_right = 768.0
 
-[node name="CharacterSlots" type="HBoxContainer" parent="Dialogs" unique_id=114918732]
+[node name="CharacterSlots" type="HBoxContainer" parent="Dialogs"]
 unique_name_in_owner = true
 modulate = Color(0.501961, 0.501961, 0.501961, 1)
-anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -929,25 +835,27 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 0
 
-[node name="Character" parent="Dialogs/CharacterSlots" unique_id=1196160806 instance=ExtResource("30")]
-layout_mode = 2
+[node name="Character" parent="Dialogs/CharacterSlots" instance=ExtResource("30")]
 
-[node name="GearSlot" parent="Dialogs/CharacterSlots" unique_id=1795492720 instance=ExtResource("55")]
-layout_mode = 2
+[node name="GearSlot" parent="Dialogs/CharacterSlots" instance=ExtResource("55")]
+offset_left = 96.0
+offset_right = 192.0
 
-[node name="GearSlot2" parent="Dialogs/CharacterSlots" unique_id=922259818 instance=ExtResource("55")]
-layout_mode = 2
+[node name="GearSlot2" parent="Dialogs/CharacterSlots" instance=ExtResource("55")]
+offset_left = 192.0
+offset_right = 288.0
 
-[node name="BountyJobSlot" parent="Dialogs/CharacterSlots" unique_id=865914755 instance=ExtResource("60")]
-layout_mode = 2
+[node name="BountyJobSlot" parent="Dialogs/CharacterSlots" instance=ExtResource("60")]
+offset_left = 288.0
+offset_right = 384.0
 
-[node name="BountyJobSlot2" parent="Dialogs/CharacterSlots" unique_id=132911831 instance=ExtResource("60")]
-layout_mode = 2
+[node name="BountyJobSlot2" parent="Dialogs/CharacterSlots" instance=ExtResource("60")]
+offset_left = 384.0
+offset_right = 480.0
 
-[node name="ShipSlots" type="HBoxContainer" parent="Dialogs" unique_id=332234379]
+[node name="ShipSlots" type="HBoxContainer" parent="Dialogs"]
 unique_name_in_owner = true
 modulate = Color(0.501961, 0.501961, 0.501961, 1)
-anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -960,298 +868,51 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 0
 
-[node name="Ship" parent="Dialogs/ShipSlots" unique_id=1098262325 instance=ExtResource("57")]
-layout_mode = 2
+[node name="Ship" parent="Dialogs/ShipSlots" instance=ExtResource("57")]
 
-[node name="CargoSlot" parent="Dialogs/ShipSlots" unique_id=1632222633 instance=ExtResource("53")]
-layout_mode = 2
+[node name="CargoSlot" parent="Dialogs/ShipSlots" instance=ExtResource("53")]
+offset_left = 96.0
+offset_right = 192.0
 
-[node name="CargoSlot2" parent="Dialogs/ShipSlots" unique_id=557043728 instance=ExtResource("53")]
+[node name="CargoSlot2" parent="Dialogs/ShipSlots" instance=ExtResource("53")]
 visible = false
-layout_mode = 2
+offset_left = 192.0
+offset_right = 288.0
 
-[node name="CargoSlot3" parent="Dialogs/ShipSlots" unique_id=469848800 instance=ExtResource("53")]
+[node name="CargoSlot3" parent="Dialogs/ShipSlots" instance=ExtResource("53")]
 visible = false
-layout_mode = 2
-
-[node name="Bg" parent="Dialogs/ShipSlots/CargoSlot3" index="0"]
-layout_mode = 0
-anchor_left = 0.0
-anchor_top = 0.0
-anchor_right = 0.0
-anchor_bottom = 0.0
-offset_left = 0.0
-offset_top = 0.0
-offset_right = 96.0
-offset_bottom = 96.0
+offset_left = 288.0
+offset_right = 384.0
 
 [node name="DeckType" parent="Dialogs/ShipSlots/CargoSlot3" index="1"]
-layout_mode = 0
-offset_left = 0.0
-offset_top = 0.0
-offset_right = 12.0
-offset_bottom = 12.0
 texture = ExtResource("54")
 
-[node name="MarginContainer" parent="Dialogs/ShipSlots/CargoSlot3" index="2"]
-layout_mode = 0
-anchor_right = 0.0
-anchor_bottom = 0.0
-
-[node name="VBoxContainer" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer" index="0"]
-layout_mode = 2
-
-[node name="CargoCard" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer" index="0"]
-layout_mode = 2
-
-[node name="Top" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard" index="0"]
-layout_mode = 2
-
-[node name="Type" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Top" index="0"]
-layout_mode = 2
-
-[node name="Type" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Top/Type" index="0"]
-layout_mode = 2
-
-[node name="Cargo" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Top/Type/Type" index="0"]
-layout_mode = 2
-
-[node name="CargoMod" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Top/Type/Type" index="1"]
-layout_mode = 2
-
-[node name="Cargo" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Top/Type/Type/CargoMod" index="0"]
-layout_mode = 2
-
-[node name="Label" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Top/Type/Type/CargoMod" index="1"]
-layout_mode = 2
-
-[node name="Mod" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Top/Type/Type/CargoMod" index="2"]
-layout_mode = 2
-
-[node name="Trait" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Top/Type/Type" index="2"]
-layout_mode = 2
-
-[node name="Help" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Top" index="1"]
-layout_mode = 2
-
-[node name="Help" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Top/Help" index="0"]
-layout_mode = 2
-
-[node name="Card" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard" index="1"]
-layout_mode = 2
-
-[node name="VBoxContainer" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card" index="0"]
-layout_mode = 2
-
-[node name="Buy" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer" index="0"]
-layout_mode = 2
-
-[node name="BuyIcon" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/Buy" index="0"]
-layout_mode = 2
-
-[node name="Label" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/Buy" index="1"]
-layout_mode = 2
-
-[node name="BuyLabel" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/Buy" index="2"]
-layout_mode = 2
-
-[node name="ToContainer" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer" index="1"]
-layout_mode = 2
-
-[node name="ToIcon" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/ToContainer" index="0"]
-layout_mode = 2
-
-[node name="Label" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/ToContainer" index="1"]
-layout_mode = 2
-
-[node name="To" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/ToContainer" index="2"]
-layout_mode = 2
-
-[node name="RollContainer" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer" index="2"]
-layout_mode = 2
-
-[node name="RollIcon" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/RollContainer" index="0"]
-layout_mode = 2
-
-[node name="Label" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/RollContainer" index="1"]
-layout_mode = 2
-
-[node name="HBoxContainer" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/RollContainer" index="2"]
-layout_mode = 2
-
-[node name="Label" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/RollContainer/HBoxContainer" index="0"]
-layout_mode = 2
-
-[node name="Hit" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/RollContainer/HBoxContainer" index="1"]
-layout_mode = 2
-
-[node name="SuccessContainer" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer" index="3"]
-layout_mode = 2
-
-[node name="Success" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/SuccessContainer" index="0"]
-layout_mode = 2
-
-[node name="Label" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/SuccessContainer" index="1"]
-layout_mode = 2
-
-[node name="Sell" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/SuccessContainer" index="2"]
-layout_mode = 2
-
-[node name="Rep" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/SuccessContainer" index="3"]
-layout_mode = 2
-
-[node name="Rep" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/SuccessContainer/Rep" index="0"]
-layout_mode = 2
-
-[node name="A" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/SuccessContainer/Rep" index="1"]
-layout_mode = 2
-
-[node name="B" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/SuccessContainer/Rep" index="2"]
-layout_mode = 2
-
-[node name="C" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/SuccessContainer/Rep" index="3"]
-layout_mode = 2
-
-[node name="D" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/SuccessContainer/Rep" index="4"]
-layout_mode = 2
-
-[node name="Fame" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/SuccessContainer" index="4"]
-layout_mode = 2
-
-[node name="FameLabel" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/SuccessContainer/Fame" index="0"]
-layout_mode = 2
-
-[node name="FameIcon" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/SuccessContainer/Fame" index="1"]
-layout_mode = 2
-
-[node name="FailContainer" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer" index="4"]
-layout_mode = 2
-
-[node name="Fail" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/FailContainer" index="0"]
-layout_mode = 2
-
-[node name="Label" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/FailContainer" index="1"]
-layout_mode = 2
-
-[node name="Encounter" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/FailContainer" index="2"]
-layout_mode = 2
-
-[node name="BuffContainer" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer" index="5"]
-layout_mode = 2
-
-[node name="BuffIcon" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/BuffContainer" index="0"]
-layout_mode = 2
-
-[node name="Label" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/BuffContainer" index="1"]
-layout_mode = 2
-
-[node name="VBoxContainer" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/BuffContainer" index="2"]
-layout_mode = 2
-
-[node name="HBoxContainer2" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/BuffContainer/VBoxContainer" index="0"]
-layout_mode = 2
-
-[node name="Hit" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/BuffContainer/VBoxContainer/HBoxContainer2" index="0"]
-layout_mode = 2
-
-[node name="HitIcon" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/BuffContainer/VBoxContainer/HBoxContainer2" index="1"]
-layout_mode = 2
-
-[node name="BuffContainer2" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer" index="6"]
-layout_mode = 2
-
-[node name="HBoxContainer2" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/BuffContainer2" index="0"]
-layout_mode = 2
-
-[node name="Illegal" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/BuffContainer2/HBoxContainer2" index="0"]
-layout_mode = 2
-
-[node name="Roll" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/BuffContainer2/HBoxContainer2" index="1"]
-layout_mode = 2
-
-[node name="Label" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/BuffContainer2" index="1"]
-layout_mode = 2
-
-[node name="HBoxContainer3" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/BuffContainer2" index="2"]
-layout_mode = 2
-
-[node name="Blank" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/BuffContainer2/HBoxContainer3" index="0"]
-layout_mode = 2
-
-[node name="Convert" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/BuffContainer2/HBoxContainer3" index="1"]
-layout_mode = 2
-
-[node name="Hit" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/BuffContainer2/HBoxContainer3" index="2"]
-layout_mode = 2
-
-[node name="Holotable" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer" index="7"]
-layout_mode = 2
-
-[node name="HBoxContainer2" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/Holotable" index="0"]
-layout_mode = 2
-
-[node name="Label2" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/Holotable/HBoxContainer2" index="0"]
-layout_mode = 2
-
-[node name="Illegal" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/Holotable/HBoxContainer2" index="1"]
-layout_mode = 2
-
-[node name="Label" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/Holotable" index="1"]
-layout_mode = 2
-
-[node name="HBoxContainer3" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/Holotable" index="2"]
-layout_mode = 2
-
-[node name="Label3" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/Holotable/HBoxContainer3" index="0"]
-layout_mode = 2
-
-[node name="Blank" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/CargoCard/Card/VBoxContainer/Holotable/HBoxContainer3" index="1"]
-layout_mode = 2
-
-[node name="Buttons" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer" index="1"]
-layout_mode = 2
-
-[node name="MarginContainer" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/Buttons" index="0"]
-layout_mode = 2
-
-[node name="Deliver" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/Buttons/MarginContainer" index="0"]
-layout_mode = 2
-
-[node name="MarginContainer2" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/Buttons" index="1"]
-layout_mode = 2
-
-[node name="Barter" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/Buttons/MarginContainer2" index="0"]
-layout_mode = 2
-
-[node name="MarginContainer4" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/Buttons" index="2"]
-layout_mode = 2
-
-[node name="Move" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer/VBoxContainer/Buttons/MarginContainer4" index="0"]
-layout_mode = 2
-
-[node name="CargoModSlot" parent="Dialogs/ShipSlots" unique_id=1359502544 instance=ExtResource("51")]
+[node name="CargoModSlot" parent="Dialogs/ShipSlots" instance=ExtResource("51")]
 visible = false
-layout_mode = 2
+offset_left = 192.0
+offset_right = 288.0
 
-[node name="ModSlot" parent="Dialogs/ShipSlots" unique_id=2058621262 instance=ExtResource("56")]
-layout_mode = 2
+[node name="ModSlot" parent="Dialogs/ShipSlots" instance=ExtResource("56")]
+offset_left = 192.0
+offset_right = 288.0
 
-[node name="CrewSlot" parent="Dialogs/ShipSlots" unique_id=150786076 instance=ExtResource("77")]
-layout_mode = 2
+[node name="CrewSlot" parent="Dialogs/ShipSlots" instance=ExtResource("77")]
+offset_left = 288.0
+offset_right = 384.0
 
-[node name="CrewSlot2" parent="Dialogs/ShipSlots" unique_id=1907306327 instance=ExtResource("77")]
+[node name="CrewSlot2" parent="Dialogs/ShipSlots" instance=ExtResource("77")]
 visible = false
-layout_mode = 2
+offset_left = 384.0
+offset_right = 480.0
 
-[node name="CrewSlot3" parent="Dialogs/ShipSlots" unique_id=2092992895 instance=ExtResource("77")]
+[node name="CrewSlot3" parent="Dialogs/ShipSlots" instance=ExtResource("77")]
 visible = false
-layout_mode = 2
+offset_left = 384.0
+offset_right = 480.0
 
-[node name="Prompt" type="TextureRect" parent="Dialogs" unique_id=221475091]
+[node name="Prompt" type="Panel" parent="Dialogs"]
 unique_name_in_owner = true
 visible = false
-self_modulate = Color(1, 1, 1, 0.784314)
-anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1260,10 +921,9 @@ offset_left = -512.0
 offset_top = -288.0
 offset_right = 512.0
 offset_bottom = 288.0
-texture = SubResource("11")
+theme_type_variation = &"Backdrop"
 
-[node name="Window" type="TextureRect" parent="Dialogs/Prompt" unique_id=113160334]
-layout_mode = 0
+[node name="Window" type="Panel" parent="Dialogs/Prompt"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1272,10 +932,10 @@ offset_left = -144.0
 offset_top = -64.0
 offset_right = 144.0
 offset_bottom = 64.0
-texture = ExtResource("34")
+custom_minimum_size = Vector2(288, 128)
+theme_type_variation = &"DialogWindow"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prompt/Window" unique_id=1024503698]
-layout_mode = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Prompt/Window"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1287,22 +947,24 @@ offset_bottom = 40.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="FailedLabel" type="Label" parent="Dialogs/Prompt/Window/VBoxContainer" unique_id=328491017]
+[node name="FailedLabel" type="Label" parent="Dialogs/Prompt/Window/VBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_right = 183.0
+offset_bottom = 35.0
 theme_override_font_sizes/font_size = 12
 text = "Smuggling failed!
 Encounter step will be skipped!"
 horizontal_alignment = 1
 
-[node name="FailedSell" type="Button" parent="Dialogs/Prompt/Window/VBoxContainer" unique_id=810328299]
+[node name="FailedSell" type="Button" parent="Dialogs/Prompt/Window/VBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_top = 39.0
+offset_right = 183.0
+offset_bottom = 58.0
 theme_override_font_sizes/font_size = 10
 
-[node name="Deliver-1AR" type="RichTextLabel" parent="Dialogs/Prompt/Window/VBoxContainer/FailedSell" unique_id=886842740]
+[node name="Deliver-1AR" type="RichTextLabel" parent="Dialogs/Prompt/Window/VBoxContainer/FailedSell"]
 visible = false
-layout_mode = 0
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1318,14 +980,15 @@ fit_content = true
 scroll_active = false
 custom_effects = [SubResource("12")]
 
-[node name="FailedSell2" type="Button" parent="Dialogs/Prompt/Window/VBoxContainer" unique_id=2107150345]
+[node name="FailedSell2" type="Button" parent="Dialogs/Prompt/Window/VBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_top = 62.0
+offset_right = 183.0
+offset_bottom = 81.0
 theme_override_font_sizes/font_size = 10
 
-[node name="KeepCargo" type="RichTextLabel" parent="Dialogs/Prompt/Window/VBoxContainer/FailedSell2" unique_id=1944421282]
+[node name="KeepCargo" type="RichTextLabel" parent="Dialogs/Prompt/Window/VBoxContainer/FailedSell2"]
 visible = false
-layout_mode = 0
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1341,11 +1004,9 @@ fit_content = true
 scroll_active = false
 custom_effects = [SubResource("12")]
 
-[node name="Alert" type="TextureRect" parent="Dialogs" unique_id=1186685265]
+[node name="Alert" type="Panel" parent="Dialogs"]
 unique_name_in_owner = true
 visible = false
-self_modulate = Color(1, 1, 1, 0.784314)
-anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1354,10 +1015,9 @@ offset_left = -512.0
 offset_top = -288.0
 offset_right = 512.0
 offset_bottom = 288.0
-texture = SubResource("11")
+theme_type_variation = &"Backdrop"
 
-[node name="Window" type="TextureRect" parent="Dialogs/Alert" unique_id=859353471]
-layout_mode = 0
+[node name="Window" type="Panel" parent="Dialogs/Alert"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1366,10 +1026,10 @@ offset_left = -144.0
 offset_top = -64.0
 offset_right = 144.0
 offset_bottom = 64.0
-texture = ExtResource("34")
+custom_minimum_size = Vector2(288, 128)
+theme_type_variation = &"DialogWindow"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Alert/Window" unique_id=1562388611]
-layout_mode = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Alert/Window"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1381,24 +1041,25 @@ offset_bottom = 29.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="AlertSummary" type="Label" parent="Dialogs/Alert/Window/VBoxContainer" unique_id=538682751]
+[node name="AlertSummary" type="Label" parent="Dialogs/Alert/Window/VBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_right = 207.0
+offset_bottom = 35.0
 theme_override_font_sizes/font_size = 12
 text = "Smuggling failed!
 Encounter step will be skipped!"
 horizontal_alignment = 1
 
-[node name="AlertButton" type="Button" parent="Dialogs/Alert/Window/VBoxContainer" unique_id=389624766]
-layout_mode = 2
+[node name="AlertButton" type="Button" parent="Dialogs/Alert/Window/VBoxContainer"]
+offset_top = 39.0
+offset_right = 207.0
+offset_bottom = 58.0
 theme_override_font_sizes/font_size = 10
 text = "Ok"
 
-[node name="Intro" type="TextureRect" parent="Dialogs" unique_id=1089927703]
+[node name="Intro" type="Panel" parent="Dialogs"]
 unique_name_in_owner = true
 visible = false
-self_modulate = Color(1, 1, 1, 0.784314)
-anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1407,10 +1068,9 @@ offset_left = -512.0
 offset_top = -288.0
 offset_right = 512.0
 offset_bottom = 288.0
-texture = SubResource("11")
+theme_type_variation = &"Backdrop"
 
-[node name="Window" type="TextureRect" parent="Dialogs/Intro" unique_id=307326156]
-layout_mode = 0
+[node name="Window" type="Panel" parent="Dialogs/Intro"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1419,18 +1079,20 @@ offset_left = -144.0
 offset_top = -64.0
 offset_right = 144.0
 offset_bottom = 64.0
-texture = ExtResource("34")
+custom_minimum_size = Vector2(288, 128)
+theme_type_variation = &"DialogWindow"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Intro/Window" unique_id=1284803707]
-layout_mode = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Intro/Window"]
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_bottom = -6.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="AlertSummary" type="Label" parent="Dialogs/Intro/Window/VBoxContainer" unique_id=1771935150]
-layout_mode = 2
+[node name="AlertSummary" type="Label" parent="Dialogs/Intro/Window/VBoxContainer"]
+offset_top = 3.0
+offset_right = 288.0
+offset_bottom = 95.0
 size_flags_vertical = 6
 theme_override_font_sizes/font_size = 12
 text = "Become the most famous pilot within the 20 parsecs perimeter of the galaxy, from Acan to Katak, by capturing fugitives, smuggling goods,
@@ -1439,19 +1101,20 @@ Gain 10 fame to win the game!"
 horizontal_alignment = 1
 autowrap_mode = 3
 
-[node name="IntoOk" type="Button" parent="Dialogs/Intro/Window/VBoxContainer" unique_id=337803667]
+[node name="IntoOk" type="Button" parent="Dialogs/Intro/Window/VBoxContainer"]
+offset_left = 112.0
+offset_top = 103.0
+offset_right = 176.0
+offset_bottom = 122.0
 custom_minimum_size = Vector2(64, 0)
-layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 0
 theme_override_font_sizes/font_size = 10
 text = "Ok"
 
-[node name="End" type="TextureRect" parent="Dialogs" unique_id=1443359800]
+[node name="End" type="Panel" parent="Dialogs"]
 unique_name_in_owner = true
 visible = false
-self_modulate = Color(1, 1, 1, 0.784314)
-anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1460,10 +1123,9 @@ offset_left = -512.0
 offset_top = -288.0
 offset_right = 512.0
 offset_bottom = 288.0
-texture = SubResource("11")
+theme_type_variation = &"Backdrop"
 
-[node name="Window" type="TextureRect" parent="Dialogs/End" unique_id=1950358016]
-layout_mode = 0
+[node name="Window" type="Panel" parent="Dialogs/End"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1472,10 +1134,10 @@ offset_left = -144.0
 offset_top = -64.0
 offset_right = 144.0
 offset_bottom = 64.0
-texture = ExtResource("34")
+custom_minimum_size = Vector2(288, 128)
+theme_type_variation = &"DialogWindow"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/End/Window" unique_id=910230101]
-layout_mode = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/End/Window"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1487,35 +1149,40 @@ offset_bottom = 39.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="AlertSummary" type="Label" parent="Dialogs/End/Window/VBoxContainer" unique_id=1399965405]
-layout_mode = 2
+[node name="AlertSummary" type="Label" parent="Dialogs/End/Window/VBoxContainer"]
+offset_right = 146.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "You won in"
 horizontal_alignment = 1
 
-[node name="WonTurns" type="Label" parent="Dialogs/End/Window/VBoxContainer" unique_id=1147219561]
+[node name="WonTurns" type="Label" parent="Dialogs/End/Window/VBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_top = 20.0
+offset_right = 146.0
+offset_bottom = 36.0
 theme_override_font_sizes/font_size = 12
 text = "1"
 horizontal_alignment = 1
 
-[node name="AlertSummary2" type="Label" parent="Dialogs/End/Window/VBoxContainer" unique_id=1235336030]
-layout_mode = 2
+[node name="AlertSummary2" type="Label" parent="Dialogs/End/Window/VBoxContainer"]
+offset_top = 40.0
+offset_right = 146.0
+offset_bottom = 56.0
 theme_override_font_sizes/font_size = 12
 text = "turns!"
 horizontal_alignment = 1
 
-[node name="Restart" type="Button" parent="Dialogs/End/Window/VBoxContainer" unique_id=539539047]
-layout_mode = 2
+[node name="Restart" type="Button" parent="Dialogs/End/Window/VBoxContainer"]
+offset_top = 60.0
+offset_right = 146.0
+offset_bottom = 79.0
 theme_override_font_sizes/font_size = 10
 text = "Restart"
 
-[node name="Help" type="TextureRect" parent="Dialogs" unique_id=1594236094]
+[node name="Help" type="Panel" parent="Dialogs"]
 unique_name_in_owner = true
 visible = false
-self_modulate = Color(1, 1, 1, 0.784314)
-anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1524,10 +1191,9 @@ offset_left = -512.0
 offset_top = -288.0
 offset_right = 512.0
 offset_bottom = 288.0
-texture = SubResource("11")
+theme_type_variation = &"Backdrop"
 
-[node name="Window" type="TextureRect" parent="Dialogs/Help" unique_id=1804652829]
-layout_mode = 0
+[node name="Window" type="Panel" parent="Dialogs/Help"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1536,10 +1202,10 @@ offset_left = -96.0
 offset_top = -128.0
 offset_right = 96.0
 offset_bottom = 128.0
-texture = ExtResource("37")
+custom_minimum_size = Vector2(192, 256)
+theme_type_variation = &"DialogWindow"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Help/Window" unique_id=1074802231]
-layout_mode = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/Help/Window"]
 anchor_right = 1.0
 anchor_bottom = 1.0
 offset_left = 4.0
@@ -1549,9 +1215,10 @@ offset_bottom = -4.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="HelpLabel" type="Label" parent="Dialogs/Help/Window/VBoxContainer" unique_id=1882948781]
+[node name="HelpLabel" type="Label" parent="Dialogs/Help/Window/VBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_right = 184.0
+offset_bottom = 168.0
 size_flags_vertical = 2
 theme_override_font_sizes/font_size = 12
 text = "Bounty
@@ -1559,18 +1226,19 @@ Find Nad! He is a level 1 contact. He has 3 ground attack. Eliminate him and gai
 horizontal_alignment = 1
 autowrap_mode = 3
 
-[node name="HelpOk" type="Button" parent="Dialogs/Help/Window/VBoxContainer" unique_id=2020052249]
+[node name="HelpOk" type="Button" parent="Dialogs/Help/Window/VBoxContainer"]
+offset_left = 60.0
+offset_top = 229.0
+offset_right = 124.0
+offset_bottom = 248.0
 custom_minimum_size = Vector2(64, 0)
-layout_mode = 2
 size_flags_horizontal = 4
 theme_override_font_sizes/font_size = 10
 text = "Ok"
 
-[node name="ContactPrompt" type="TextureRect" parent="Dialogs" unique_id=1559205143]
+[node name="ContactPrompt" type="Panel" parent="Dialogs"]
 unique_name_in_owner = true
 visible = false
-self_modulate = Color(1, 1, 1, 0.784314)
-anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1579,10 +1247,9 @@ offset_left = -512.0
 offset_top = -288.0
 offset_right = 512.0
 offset_bottom = 288.0
-texture = SubResource("11")
+theme_type_variation = &"Backdrop"
 
-[node name="Window" type="TextureRect" parent="Dialogs/ContactPrompt" unique_id=297785351]
-layout_mode = 0
+[node name="Window" type="Panel" parent="Dialogs/ContactPrompt"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1591,10 +1258,10 @@ offset_left = -144.0
 offset_top = -64.0
 offset_right = 144.0
 offset_bottom = 64.0
-texture = ExtResource("34")
+custom_minimum_size = Vector2(288, 128)
+theme_type_variation = &"DialogWindow"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/ContactPrompt/Window" unique_id=1707372198]
-layout_mode = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/ContactPrompt/Window"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1606,39 +1273,51 @@ offset_bottom = 40.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="Dialogs/ContactPrompt/Window/VBoxContainer" unique_id=411238942]
-layout_mode = 2
+[node name="HBoxContainer2" type="HBoxContainer" parent="Dialogs/ContactPrompt/Window/VBoxContainer"]
+offset_right = 250.0
+offset_bottom = 16.0
 alignment = 1
 
-[node name="Label" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/HBoxContainer2" unique_id=1874852016]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/HBoxContainer2"]
+offset_left = 68.0
+offset_right = 128.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "You found"
 horizontal_alignment = 1
 
-[node name="BountyLevel" type="TextureRect" parent="Dialogs/ContactPrompt/Window/VBoxContainer/HBoxContainer2" unique_id=454517634]
+[node name="BountyLevel" type="TextureRect" parent="Dialogs/ContactPrompt/Window/VBoxContainer/HBoxContainer2"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 132.0
+offset_right = 144.0
+offset_bottom = 16.0
 texture = ExtResource("65")
 
-[node name="BountyNameLabel" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/HBoxContainer2" unique_id=363674619]
+[node name="BountyNameLabel" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/HBoxContainer2"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 148.0
+offset_right = 173.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "Nad"
 
-[node name="Label2" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/HBoxContainer2" unique_id=1343985484]
-layout_mode = 2
+[node name="Label2" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/HBoxContainer2"]
+offset_left = 177.0
+offset_right = 181.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "!"
 horizontal_alignment = 1
 
-[node name="Attack" type="Button" parent="Dialogs/ContactPrompt/Window/VBoxContainer" unique_id=899731648]
-layout_mode = 2
+[node name="Attack" type="Button" parent="Dialogs/ContactPrompt/Window/VBoxContainer"]
+offset_top = 20.0
+offset_right = 250.0
+offset_bottom = 39.0
 theme_override_font_sizes/font_size = 10
+theme_type_variation = &"DangerButton"
+tooltip_text = "Start a fight (A)"
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Attack" unique_id=1848627166]
-layout_mode = 0
+[node name="HBoxContainer" type="HBoxContainer" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Attack"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1648,47 +1327,65 @@ offset_top = -9.5
 offset_right = 99.5
 offset_bottom = 9.5
 
-[node name="CombatTexture" type="TextureRect" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Attack/HBoxContainer" unique_id=2034840223]
+[node name="CombatTexture" type="TextureRect" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Attack/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_top = 3.0
+offset_right = 12.0
+offset_bottom = 15.0
 size_flags_vertical = 4
 texture = ExtResource("63")
 
-[node name="CombatLabel" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Attack/HBoxContainer" unique_id=20199380]
+[node name="CombatLabel" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Attack/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 16.0
+offset_top = 3.0
+offset_right = 93.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 10
 text = "Ground Combat"
 
-[node name="Label" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Attack/HBoxContainer" unique_id=290120661]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Attack/HBoxContainer"]
+offset_left = 97.0
+offset_top = 3.0
+offset_right = 108.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 10
 text = "vs"
 
-[node name="AttackValue" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Attack/HBoxContainer" unique_id=1073020546]
+[node name="AttackValue" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Attack/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 112.0
+offset_top = 3.0
+offset_right = 117.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 10
 text = "1"
 
-[node name="AttackTexture" type="TextureRect" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Attack/HBoxContainer" unique_id=303446028]
+[node name="AttackTexture" type="TextureRect" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Attack/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 121.0
+offset_top = 3.0
+offset_right = 133.0
+offset_bottom = 15.0
 size_flags_vertical = 4
 texture = ExtResource("62")
 
-[node name="AttackLabel" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Attack/HBoxContainer" unique_id=208747227]
+[node name="AttackLabel" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Attack/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 137.0
+offset_top = 3.0
+offset_right = 209.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 10
 text = "Ground Attack"
 
-[node name="Encounter" type="Button" parent="Dialogs/ContactPrompt/Window/VBoxContainer" unique_id=2039413818]
-layout_mode = 2
+[node name="Encounter" type="Button" parent="Dialogs/ContactPrompt/Window/VBoxContainer"]
+offset_top = 43.0
+offset_right = 250.0
+offset_bottom = 62.0
 theme_override_font_sizes/font_size = 10
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Encounter" unique_id=1866765243]
-layout_mode = 0
+[node name="HBoxContainer" type="HBoxContainer" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Encounter"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1698,20 +1395,21 @@ offset_top = -6.5
 offset_right = 33.5
 offset_bottom = 6.5
 
-[node name="TextureRect" type="TextureRect" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Encounter/HBoxContainer" unique_id=1665336545]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Encounter/HBoxContainer"]
+offset_right = 12.0
+offset_bottom = 13.0
 texture = ExtResource("64")
 
-[node name="Label" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Encounter/HBoxContainer" unique_id=285416264]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/ContactPrompt/Window/VBoxContainer/Encounter/HBoxContainer"]
+offset_left = 16.0
+offset_right = 67.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "Encounter"
 
-[node name="ContactPrompt2" type="TextureRect" parent="Dialogs" unique_id=2110778278]
+[node name="ContactPrompt2" type="Panel" parent="Dialogs"]
 unique_name_in_owner = true
 visible = false
-self_modulate = Color(1, 1, 1, 0.784314)
-anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1720,10 +1418,9 @@ offset_left = -512.0
 offset_top = -288.0
 offset_right = 512.0
 offset_bottom = 288.0
-texture = SubResource("11")
+theme_type_variation = &"Backdrop"
 
-[node name="Window" type="TextureRect" parent="Dialogs/ContactPrompt2" unique_id=576230372]
-layout_mode = 0
+[node name="Window" type="Panel" parent="Dialogs/ContactPrompt2"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1732,10 +1429,10 @@ offset_left = -144.0
 offset_top = -64.0
 offset_right = 144.0
 offset_bottom = 64.0
-texture = ExtResource("34")
+custom_minimum_size = Vector2(288, 128)
+theme_type_variation = &"DialogWindow"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/ContactPrompt2/Window" unique_id=1667165718]
-layout_mode = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/ContactPrompt2/Window"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1747,86 +1444,116 @@ offset_bottom = 57.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer" unique_id=72346107]
-layout_mode = 2
+[node name="HBoxContainer2" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer"]
+offset_right = 277.0
+offset_bottom = 16.0
 theme_override_constants/separation = 0
 alignment = 1
 
-[node name="Label" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer2" unique_id=658395652]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer2"]
+offset_left = 60.0
+offset_right = 176.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "You have defeated "
 horizontal_alignment = 1
 
-[node name="DefeatedBountyLevel" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer2" unique_id=475752720]
+[node name="DefeatedBountyLevel" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer2"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 176.0
+offset_right = 188.0
+offset_bottom = 16.0
 texture = ExtResource("65")
 
-[node name="DefeatedBountyNameLabel" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer2" unique_id=372748347]
+[node name="DefeatedBountyNameLabel" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer2"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 188.0
+offset_right = 213.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "Nad"
 
-[node name="Label2" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer2" unique_id=1648401081]
-layout_mode = 2
+[node name="Label2" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer2"]
+offset_left = 213.0
+offset_right = 217.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "!"
 horizontal_alignment = 1
 
-[node name="HBoxContainer3" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer" unique_id=131234669]
-layout_mode = 2
+[node name="HBoxContainer3" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer"]
+offset_top = 20.0
+offset_right = 277.0
+offset_bottom = 36.0
 theme_override_constants/separation = 0
 alignment = 1
 
-[node name="Label" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer3" unique_id=553150107]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer3"]
+offset_left = 107.0
+offset_right = 111.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "("
 horizontal_alignment = 1
 
-[node name="ContactDefenderDamage" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer3" unique_id=732592692]
+[node name="ContactDefenderDamage" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer3"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 111.0
+offset_right = 117.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "1"
 horizontal_alignment = 1
 
-[node name="TextureRect" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer3" unique_id=657269262]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer3"]
+offset_left = 117.0
+offset_top = 2.0
+offset_right = 129.0
+offset_bottom = 14.0
 size_flags_vertical = 4
 texture = ExtResource("71")
 
-[node name="Label3" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer3" unique_id=1100299231]
-layout_mode = 2
+[node name="Label3" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer3"]
+offset_left = 129.0
+offset_right = 148.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = " vs "
 
-[node name="ContactAttackerDamage" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer3" unique_id=1097969861]
+[node name="ContactAttackerDamage" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer3"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 148.0
+offset_right = 154.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "1"
 horizontal_alignment = 1
 
-[node name="TextureRect2" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer3" unique_id=910402010]
-layout_mode = 2
+[node name="TextureRect2" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer3"]
+offset_left = 154.0
+offset_top = 2.0
+offset_right = 166.0
+offset_bottom = 14.0
 size_flags_vertical = 4
 texture = ExtResource("71")
 
-[node name="Label4" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer3" unique_id=688509800]
-layout_mode = 2
+[node name="Label4" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/HBoxContainer3"]
+offset_left = 166.0
+offset_right = 170.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = ")"
 
-[node name="KillBounty" type="Button" parent="Dialogs/ContactPrompt2/Window/VBoxContainer" unique_id=1387882349]
-layout_mode = 2
+[node name="KillBounty" type="Button" parent="Dialogs/ContactPrompt2/Window/VBoxContainer"]
+offset_top = 40.0
+offset_right = 277.0
+offset_bottom = 75.0
+grow_horizontal = 2
+grow_vertical = 2
 size_flags_vertical = 3
 theme_override_font_sizes/font_size = 10
 
-[node name="VBoxContainer2" type="VBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty" unique_id=1745986466]
-layout_mode = 0
+[node name="VBoxContainer2" type="VBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1838,89 +1565,118 @@ offset_bottom = 6.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2" unique_id=1600477455]
-layout_mode = 2
+[node name="HBoxContainer" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2"]
+offset_right = 160.0
+offset_bottom = 13.0
 theme_override_constants/separation = 0
 alignment = 1
 
-[node name="Texture2D" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/HBoxContainer" unique_id=76467900]
-layout_mode = 2
+[node name="Texture2D" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/HBoxContainer"]
+offset_right = 12.0
+offset_bottom = 12.0
 size_flags_vertical = 4
 texture = ExtResource("67")
 
-[node name="Label" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/HBoxContainer" unique_id=458461556]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/HBoxContainer"]
+offset_left = 12.0
+offset_right = 78.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "Eliminate for "
 
-[node name="BountyKillReward" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/HBoxContainer" unique_id=1650364513]
+[node name="BountyKillReward" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 78.0
+offset_right = 83.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "1"
 
-[node name="Label3" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/HBoxContainer" unique_id=30175621]
-layout_mode = 2
+[node name="Label3" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/HBoxContainer"]
+offset_left = 83.0
+offset_right = 112.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "K and "
 
-[node name="BountyKillFame" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/HBoxContainer" unique_id=1481815741]
+[node name="BountyKillFame" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 112.0
+offset_right = 117.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "1"
 
-[node name="Texture2" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/HBoxContainer" unique_id=756721690]
-layout_mode = 2
+[node name="Texture2" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/HBoxContainer"]
+offset_left = 117.0
+offset_right = 129.0
+offset_bottom = 12.0
 size_flags_vertical = 4
 texture = ExtResource("68")
 
-[node name="Label2" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/HBoxContainer" unique_id=953963696]
-layout_mode = 2
+[node name="Label2" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/HBoxContainer"]
+offset_left = 129.0
+offset_right = 160.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = " Fame "
 
-[node name="NegativeRepContainer" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2" unique_id=477768004]
+[node name="NegativeRepContainer" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 2
+offset_top = 17.0
+offset_right = 160.0
+offset_bottom = 30.0
 theme_override_constants/separation = 0
 alignment = 1
 
-[node name="Label4" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/NegativeRepContainer" unique_id=1468184987]
-layout_mode = 2
+[node name="Label4" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/NegativeRepContainer"]
+offset_left = 18.0
+offset_right = 48.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "and -1"
 
-[node name="NegativeRepTexture" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/NegativeRepContainer" unique_id=1920420653]
+[node name="NegativeRepTexture" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/NegativeRepContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 48.0
+offset_right = 60.0
+offset_bottom = 12.0
 size_flags_vertical = 4
 texture = ExtResource("66")
 
-[node name="Label6" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/NegativeRepContainer" unique_id=1401190910]
-layout_mode = 2
+[node name="Label6" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/NegativeRepContainer"]
+offset_left = 60.0
+offset_right = 62.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = " "
 
-[node name="NegativeRepLabel" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/NegativeRepContainer" unique_id=1035000185]
+[node name="NegativeRepLabel" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/NegativeRepContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 62.0
+offset_right = 86.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "Ahut"
 
-[node name="Label5" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/NegativeRepContainer" unique_id=1609183679]
-layout_mode = 2
+[node name="Label5" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/KillBounty/VBoxContainer2/NegativeRepContainer"]
+offset_left = 86.0
+offset_right = 142.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = " Reputation"
 
-[node name="CaptureBounty" type="Button" parent="Dialogs/ContactPrompt2/Window/VBoxContainer" unique_id=806926920]
-layout_mode = 2
+[node name="CaptureBounty" type="Button" parent="Dialogs/ContactPrompt2/Window/VBoxContainer"]
+offset_top = 79.0
+offset_right = 277.0
+offset_bottom = 115.0
+grow_horizontal = 2
+grow_vertical = 2
 size_flags_vertical = 3
 theme_override_font_sizes/font_size = 10
 
-[node name="VBoxContainer2" type="VBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty" unique_id=805256292]
-layout_mode = 0
+[node name="VBoxContainer2" type="VBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -1933,146 +1689,190 @@ grow_horizontal = 2
 grow_vertical = 2
 alignment = 1
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2" unique_id=500403312]
-layout_mode = 2
+[node name="HBoxContainer" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2"]
+offset_right = 270.0
+offset_bottom = 13.0
 theme_override_constants/separation = 0
 alignment = 1
 
-[node name="Label" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer" unique_id=550018916]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer"]
+offset_right = 62.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "Capture and "
 
-[node name="Texture3" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer" unique_id=406337891]
-layout_mode = 2
+[node name="Texture3" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer"]
+offset_left = 62.0
+offset_right = 74.0
+offset_bottom = 12.0
 size_flags_vertical = 4
 texture = ExtResource("70")
 
-[node name="Label4" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer" unique_id=73393142]
-layout_mode = 2
+[node name="Label4" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer"]
+offset_left = 74.0
+offset_right = 125.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "Deliver to "
 
-[node name="Texture4" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer" unique_id=160701573]
-layout_mode = 2
+[node name="Texture4" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer"]
+offset_left = 125.0
+offset_right = 137.0
+offset_bottom = 12.0
 size_flags_vertical = 4
 texture = ExtResource("69")
 
-[node name="BountyDeliverTo" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer" unique_id=955167742]
+[node name="BountyDeliverTo" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 137.0
+offset_right = 161.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "Ekes"
 
-[node name="Label6" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer" unique_id=1450610717]
-layout_mode = 2
+[node name="Label6" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer"]
+offset_left = 161.0
+offset_right = 180.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = " for "
 
-[node name="BountyDeliverReward" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer" unique_id=629802568]
+[node name="BountyDeliverReward" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 180.0
+offset_right = 191.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "17"
 
-[node name="Label3" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer" unique_id=999754997]
-layout_mode = 2
+[node name="Label3" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer"]
+offset_left = 191.0
+offset_right = 220.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "K and "
 
-[node name="BountyDeliverFame" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer" unique_id=2141958436]
+[node name="BountyDeliverFame" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 220.0
+offset_right = 227.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "2"
 
-[node name="Texture2" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer" unique_id=1861427084]
-layout_mode = 2
+[node name="Texture2" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer"]
+offset_left = 227.0
+offset_right = 239.0
+offset_bottom = 12.0
 size_flags_vertical = 4
 texture = ExtResource("68")
 
-[node name="Label2" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer" unique_id=751823544]
-layout_mode = 2
+[node name="Label2" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/HBoxContainer"]
+offset_left = 239.0
+offset_right = 270.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = " Fame "
 
-[node name="DeliverRepContainer" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2" unique_id=449328189]
+[node name="DeliverRepContainer" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 2
+offset_top = 17.0
+offset_right = 270.0
+offset_bottom = 30.0
 alignment = 1
 
-[node name="PositiveRepContainer" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer" unique_id=1186774869]
+[node name="PositiveRepContainer" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 11.0
+offset_right = 130.0
+offset_bottom = 13.0
 theme_override_constants/separation = 0
 alignment = 1
 
-[node name="Label4" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/PositiveRepContainer" unique_id=70227085]
-layout_mode = 2
+[node name="Label4" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/PositiveRepContainer"]
+offset_right = 25.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "and 1"
 
-[node name="PositiveRepTexture" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/PositiveRepContainer" unique_id=1245121287]
+[node name="PositiveRepTexture" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/PositiveRepContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 25.0
+offset_right = 37.0
+offset_bottom = 12.0
 size_flags_vertical = 4
 texture = ExtResource("66")
 
-[node name="Label6" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/PositiveRepContainer" unique_id=1137909275]
-layout_mode = 2
+[node name="Label6" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/PositiveRepContainer"]
+offset_left = 37.0
+offset_right = 39.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = " "
 
-[node name="PositiveRepLabel" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/PositiveRepContainer" unique_id=1250917598]
+[node name="PositiveRepLabel" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/PositiveRepContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 39.0
+offset_right = 63.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "Ahut"
 
-[node name="Label5" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/PositiveRepContainer" unique_id=947891697]
-layout_mode = 2
+[node name="Label5" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/PositiveRepContainer"]
+offset_left = 63.0
+offset_right = 119.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = " Reputation"
 
-[node name="NegativeRepContainer2" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer" unique_id=860397651]
+[node name="NegativeRepContainer2" type="HBoxContainer" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 134.0
+offset_right = 258.0
+offset_bottom = 13.0
 theme_override_constants/separation = 0
 alignment = 1
 
-[node name="Label4" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/NegativeRepContainer2" unique_id=2069863856]
-layout_mode = 2
+[node name="Label4" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/NegativeRepContainer2"]
+offset_right = 30.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "and -1"
 
-[node name="NegativeRepTexture2" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/NegativeRepContainer2" unique_id=2065078214]
+[node name="NegativeRepTexture2" type="TextureRect" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/NegativeRepContainer2"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 30.0
+offset_right = 42.0
+offset_bottom = 12.0
 size_flags_vertical = 4
 texture = ExtResource("66")
 
-[node name="Label6" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/NegativeRepContainer2" unique_id=452929255]
-layout_mode = 2
+[node name="Label6" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/NegativeRepContainer2"]
+offset_left = 42.0
+offset_right = 44.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = " "
 
-[node name="NegativeRepLabel2" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/NegativeRepContainer2" unique_id=283095722]
+[node name="NegativeRepLabel2" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/NegativeRepContainer2"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 44.0
+offset_right = 68.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "Ahut"
 
-[node name="Label5" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/NegativeRepContainer2" unique_id=339772989]
-layout_mode = 2
+[node name="Label5" type="Label" parent="Dialogs/ContactPrompt2/Window/VBoxContainer/CaptureBounty/VBoxContainer2/DeliverRepContainer/NegativeRepContainer2"]
+offset_left = 68.0
+offset_right = 124.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = " Reputation"
 
-[node name="ContactAlert" type="TextureRect" parent="Dialogs" unique_id=1561607308]
+[node name="ContactAlert" type="Panel" parent="Dialogs"]
 unique_name_in_owner = true
 visible = false
-self_modulate = Color(1, 1, 1, 0.784314)
-anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2081,10 +1881,9 @@ offset_left = -512.0
 offset_top = -288.0
 offset_right = 512.0
 offset_bottom = 288.0
-texture = SubResource("11")
+theme_type_variation = &"Backdrop"
 
-[node name="Window" type="TextureRect" parent="Dialogs/ContactAlert" unique_id=383682393]
-layout_mode = 0
+[node name="Window" type="Panel" parent="Dialogs/ContactAlert"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2093,10 +1892,10 @@ offset_left = -144.0
 offset_top = -64.0
 offset_right = 144.0
 offset_bottom = 64.0
-texture = ExtResource("34")
+custom_minimum_size = Vector2(288, 128)
+theme_type_variation = &"DialogWindow"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/ContactAlert/Window" unique_id=907907984]
-layout_mode = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/ContactAlert/Window"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2108,67 +1907,86 @@ offset_bottom = 29.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="ContactAlertSummary" type="Label" parent="Dialogs/ContactAlert/Window/VBoxContainer" unique_id=333021773]
-layout_mode = 2
+[node name="ContactAlertSummary" type="Label" parent="Dialogs/ContactAlert/Window/VBoxContainer"]
+offset_right = 207.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "Attack failed!"
 horizontal_alignment = 1
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Dialogs/ContactAlert/Window/VBoxContainer" unique_id=2008864688]
-layout_mode = 2
+[node name="HBoxContainer" type="HBoxContainer" parent="Dialogs/ContactAlert/Window/VBoxContainer"]
+offset_top = 20.0
+offset_right = 207.0
+offset_bottom = 36.0
 theme_override_constants/separation = 0
 alignment = 1
 
-[node name="Label" type="Label" parent="Dialogs/ContactAlert/Window/VBoxContainer/HBoxContainer" unique_id=439596374]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/ContactAlert/Window/VBoxContainer/HBoxContainer"]
+offset_left = 72.0
+offset_right = 76.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "("
 horizontal_alignment = 1
 
-[node name="ContactAlertDefenderDamage" type="Label" parent="Dialogs/ContactAlert/Window/VBoxContainer/HBoxContainer" unique_id=1448356402]
+[node name="ContactAlertDefenderDamage" type="Label" parent="Dialogs/ContactAlert/Window/VBoxContainer/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 76.0
+offset_right = 82.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "1"
 horizontal_alignment = 1
 
-[node name="TextureRect" type="TextureRect" parent="Dialogs/ContactAlert/Window/VBoxContainer/HBoxContainer" unique_id=1359235128]
-layout_mode = 2
+[node name="TextureRect" type="TextureRect" parent="Dialogs/ContactAlert/Window/VBoxContainer/HBoxContainer"]
+offset_left = 82.0
+offset_top = 2.0
+offset_right = 94.0
+offset_bottom = 14.0
 size_flags_vertical = 4
 texture = ExtResource("71")
 
-[node name="Label3" type="Label" parent="Dialogs/ContactAlert/Window/VBoxContainer/HBoxContainer" unique_id=898156832]
-layout_mode = 2
+[node name="Label3" type="Label" parent="Dialogs/ContactAlert/Window/VBoxContainer/HBoxContainer"]
+offset_left = 94.0
+offset_right = 113.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = " vs "
 
-[node name="ContactAlertAttackerDamage" type="Label" parent="Dialogs/ContactAlert/Window/VBoxContainer/HBoxContainer" unique_id=1448052551]
+[node name="ContactAlertAttackerDamage" type="Label" parent="Dialogs/ContactAlert/Window/VBoxContainer/HBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 113.0
+offset_right = 119.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "1"
 horizontal_alignment = 1
 
-[node name="TextureRect2" type="TextureRect" parent="Dialogs/ContactAlert/Window/VBoxContainer/HBoxContainer" unique_id=858874853]
-layout_mode = 2
+[node name="TextureRect2" type="TextureRect" parent="Dialogs/ContactAlert/Window/VBoxContainer/HBoxContainer"]
+offset_left = 119.0
+offset_top = 2.0
+offset_right = 131.0
+offset_bottom = 14.0
 size_flags_vertical = 4
 texture = ExtResource("71")
 
-[node name="Label4" type="Label" parent="Dialogs/ContactAlert/Window/VBoxContainer/HBoxContainer" unique_id=839814319]
-layout_mode = 2
+[node name="Label4" type="Label" parent="Dialogs/ContactAlert/Window/VBoxContainer/HBoxContainer"]
+offset_left = 131.0
+offset_right = 135.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = ")"
 
-[node name="ContactAlertButton" type="Button" parent="Dialogs/ContactAlert/Window/VBoxContainer" unique_id=1433354202]
-layout_mode = 2
+[node name="ContactAlertButton" type="Button" parent="Dialogs/ContactAlert/Window/VBoxContainer"]
+offset_top = 40.0
+offset_right = 207.0
+offset_bottom = 59.0
 theme_override_font_sizes/font_size = 10
 text = "End Turn"
 
-[node name="JobAlert" type="TextureRect" parent="Dialogs" unique_id=1611084791]
+[node name="JobAlert" type="Panel" parent="Dialogs"]
 unique_name_in_owner = true
 visible = false
-self_modulate = Color(1, 1, 1, 0.784314)
-anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2177,10 +1995,9 @@ offset_left = -512.0
 offset_top = -288.0
 offset_right = 512.0
 offset_bottom = 288.0
-texture = SubResource("11")
+theme_type_variation = &"Backdrop"
 
-[node name="Window" type="TextureRect" parent="Dialogs/JobAlert" unique_id=422602127]
-layout_mode = 0
+[node name="Window" type="Panel" parent="Dialogs/JobAlert"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2189,10 +2006,10 @@ offset_left = -144.0
 offset_top = -64.0
 offset_right = 144.0
 offset_bottom = 64.0
-texture = ExtResource("34")
+custom_minimum_size = Vector2(288, 128)
+theme_type_variation = &"DialogWindow"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/JobAlert/Window" unique_id=1330577261]
-layout_mode = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/JobAlert/Window"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2204,95 +2021,115 @@ offset_bottom = 29.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="JobCompleted" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer" unique_id=1468998302]
+[node name="JobCompleted" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_right = 207.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "You completed the job!"
 horizontal_alignment = 1
 
-[node name="JobFailed" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer" unique_id=528319866]
+[node name="JobFailed" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 2
+offset_top = 20.0
+offset_right = 207.0
+offset_bottom = 36.0
 theme_override_font_sizes/font_size = 12
 text = "You failed the job!"
 horizontal_alignment = 1
 
-[node name="JobInfluencePassed" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer" unique_id=1791675515]
+[node name="JobInfluencePassed" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 2
+offset_top = 20.0
+offset_right = 261.0
+offset_bottom = 36.0
 theme_override_font_sizes/font_size = 12
 text = "But your Influence saved your reputation!"
 horizontal_alignment = 1
 
-[node name="JobInfluenceFailed" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer" unique_id=1954088516]
+[node name="JobInfluenceFailed" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 2
+offset_top = 20.0
+offset_right = 207.0
+offset_bottom = 55.0
 theme_override_font_sizes/font_size = 12
 text = "And failed your Influence test too,
 so you lose your reputation!"
 horizontal_alignment = 1
 
-[node name="JobInfluenceFailed2" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer" unique_id=632957567]
+[node name="JobInfluenceFailed2" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 2
+offset_top = 20.0
+offset_right = 207.0
+offset_bottom = 55.0
 theme_override_font_sizes/font_size = 12
 text = "Because you lack enough Influence."
 horizontal_alignment = 1
 
-[node name="JobDiscard" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer" unique_id=452774653]
+[node name="JobDiscard" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 2
+offset_top = 20.0
+offset_right = 207.0
+offset_bottom = 55.0
 theme_override_font_sizes/font_size = 12
 text = "And you can't try again due to your
 reputation with the enemy."
 horizontal_alignment = 1
 
-[node name="JobDamage" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer" unique_id=406600902]
+[node name="JobDamage" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 2
+offset_top = 20.0
+offset_right = 207.0
+offset_bottom = 36.0
 theme_override_font_sizes/font_size = 12
 text = "But suffered some damage."
 horizontal_alignment = 1
 
-[node name="JobMoney" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer" unique_id=1334604070]
+[node name="JobMoney" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 2
+offset_top = 20.0
+offset_right = 207.0
+offset_bottom = 36.0
 theme_override_font_sizes/font_size = 12
 text = "You lost 3K because you lack enough Tactics."
 horizontal_alignment = 1
 
-[node name="JobDefeated" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer" unique_id=1119687281]
+[node name="JobDefeated" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 2
+offset_top = 20.0
+offset_right = 260.0
+offset_bottom = 55.0
 theme_override_font_sizes/font_size = 12
 text = "Because you lack enough Tech and Strength 
 and got defeated in a Ground Combat."
 horizontal_alignment = 1
 
-[node name="JobDefeatedSkill" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer" unique_id=1934168603]
+[node name="JobDefeatedSkill" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 2
+offset_top = 20.0
+offset_right = 260.0
+offset_bottom = 55.0
 theme_override_font_sizes/font_size = 12
 text = "You got defeated, because
 you lack enough Piloting skill."
 horizontal_alignment = 1
 
-[node name="JobAlertButton" type="Button" parent="Dialogs/JobAlert/Window/VBoxContainer" unique_id=847740468]
-layout_mode = 2
+[node name="JobAlertButton" type="Button" parent="Dialogs/JobAlert/Window/VBoxContainer"]
+offset_top = 20.0
+offset_right = 207.0
+offset_bottom = 39.0
 theme_override_font_sizes/font_size = 10
 
-[node name="HBoxContainer2" type="HBoxContainer" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton" unique_id=1561503901]
-layout_mode = 0
+[node name="HBoxContainer2" type="HBoxContainer" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2304,81 +2141,103 @@ offset_bottom = 8.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="Label2" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2" unique_id=143724491]
-layout_mode = 2
+[node name="Label2" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2"]
+offset_right = 53.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "End Turn"
 horizontal_alignment = 1
 
-[node name="JobNegativeRepButton" type="HBoxContainer" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2" unique_id=1368935973]
+[node name="JobNegativeRepButton" type="HBoxContainer" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 2
+offset_left = 57.0
+offset_right = 186.0
+offset_bottom = 16.0
 theme_override_constants/separation = 0
 alignment = 1
 
-[node name="Label" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobNegativeRepButton" unique_id=2061473671]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobNegativeRepButton"]
+offset_right = 16.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "(-1"
 horizontal_alignment = 1
 
-[node name="JobRepTexture" type="TextureRect" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobNegativeRepButton" unique_id=547493183]
+[node name="JobRepTexture" type="TextureRect" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobNegativeRepButton"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 16.0
+offset_top = 2.0
+offset_right = 28.0
+offset_bottom = 14.0
 size_flags_vertical = 4
 texture = ExtResource("71")
 
-[node name="JobRepLabel" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobNegativeRepButton" unique_id=1523302942]
+[node name="JobRepLabel" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobNegativeRepButton"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 28.0
+offset_right = 56.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "Ahut"
 
-[node name="Label2" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobNegativeRepButton" unique_id=1328690263]
-layout_mode = 2
+[node name="Label2" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobNegativeRepButton"]
+offset_left = 56.0
+offset_right = 129.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = " Reputation)"
 horizontal_alignment = 1
 
-[node name="JobDiscardButton" type="HBoxContainer" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2" unique_id=602479908]
+[node name="JobDiscardButton" type="HBoxContainer" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 57.0
+offset_right = 168.0
+offset_bottom = 16.0
 theme_override_constants/separation = 0
 alignment = 1
 
-[node name="Label" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobDiscardButton" unique_id=2036649872]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobDiscardButton"]
+offset_right = 4.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "("
 horizontal_alignment = 1
 
-[node name="Texture2D" type="TextureRect" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobDiscardButton" unique_id=650312115]
-layout_mode = 2
+[node name="Texture2D" type="TextureRect" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobDiscardButton"]
+offset_left = 4.0
+offset_top = 2.0
+offset_right = 16.0
+offset_bottom = 14.0
 size_flags_vertical = 4
 texture = ExtResource("74")
 
-[node name="Label3" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobDiscardButton" unique_id=1364982853]
-layout_mode = 2
+[node name="Label3" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobDiscardButton"]
+offset_left = 16.0
+offset_right = 68.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = " Discard "
 
-[node name="Texture2" type="TextureRect" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobDiscardButton" unique_id=709940164]
-layout_mode = 2
+[node name="Texture2" type="TextureRect" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobDiscardButton"]
+offset_left = 68.0
+offset_top = 2.0
+offset_right = 80.0
+offset_bottom = 14.0
 size_flags_vertical = 4
 texture = ExtResource("73")
 
-[node name="Label2" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobDiscardButton" unique_id=1873408591]
-layout_mode = 2
+[node name="Label2" type="Label" parent="Dialogs/JobAlert/Window/VBoxContainer/JobAlertButton/HBoxContainer2/JobDiscardButton"]
+offset_left = 80.0
+offset_right = 111.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = " Job)"
 horizontal_alignment = 1
 
-[node name="CrewPrompt" type="TextureRect" parent="Dialogs" unique_id=1910371222]
+[node name="CrewPrompt" type="Panel" parent="Dialogs"]
 unique_name_in_owner = true
 visible = false
-self_modulate = Color(1, 1, 1, 0.784314)
-anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2387,10 +2246,9 @@ offset_left = -512.0
 offset_top = -288.0
 offset_right = 512.0
 offset_bottom = 288.0
-texture = SubResource("11")
+theme_type_variation = &"Backdrop"
 
-[node name="Window" type="TextureRect" parent="Dialogs/CrewPrompt" unique_id=1142563637]
-layout_mode = 0
+[node name="Window" type="Panel" parent="Dialogs/CrewPrompt"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2399,10 +2257,10 @@ offset_left = -144.0
 offset_top = -64.0
 offset_right = 144.0
 offset_bottom = 64.0
-texture = ExtResource("34")
+custom_minimum_size = Vector2(288, 128)
+theme_type_variation = &"DialogWindow"
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/CrewPrompt/Window" unique_id=1669816623]
-layout_mode = 0
+[node name="VBoxContainer" type="VBoxContainer" parent="Dialogs/CrewPrompt/Window"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2414,22 +2272,24 @@ offset_bottom = 40.5
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="CrewSummary" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer" unique_id=355010515]
+[node name="CrewSummary" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_right = 183.0
+offset_bottom = 16.0
 theme_override_font_sizes/font_size = 12
 text = "Hire?"
 horizontal_alignment = 1
 
-[node name="Hire" type="Button" parent="Dialogs/CrewPrompt/Window/VBoxContainer" unique_id=707931244]
+[node name="Hire" type="Button" parent="Dialogs/CrewPrompt/Window/VBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_top = 20.0
+offset_right = 183.0
+offset_bottom = 39.0
 theme_override_font_sizes/font_size = 10
 
-[node name="HireAnu" type="HBoxContainer" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire" unique_id=245747679]
+[node name="HireAnu" type="HBoxContainer" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 0
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2442,48 +2302,23 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 2
 
-[node name="Texture2D" type="TextureRect" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireAnu" unique_id=1441443163]
-layout_mode = 2
+[node name="Texture2D" type="TextureRect" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireAnu"]
+offset_right = 12.0
+offset_bottom = 12.0
 size_flags_vertical = 4
 texture = ExtResource("76")
 
-[node name="Label" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireAnu" unique_id=1633508159]
-layout_mode = 2
-theme_override_font_sizes/font_size = 10
-text = "2K"
-horizontal_alignment = 1
-
-[node name="HireAll" type="HBoxContainer" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire" unique_id=1848017605]
-unique_name_in_owner = true
-visible = false
-layout_mode = 0
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -14.0
-offset_top = -6.5
-offset_right = 14.0
-offset_bottom = 6.5
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_constants/separation = 2
-
-[node name="Texture2D" type="TextureRect" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireAll" unique_id=1660401618]
-layout_mode = 2
-size_flags_vertical = 4
-texture = ExtResource("76")
-
-[node name="Label" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireAll" unique_id=1644203464]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireAnu"]
+offset_left = 14.0
+offset_right = 28.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "2K"
 horizontal_alignment = 1
 
-[node name="HireNad" type="HBoxContainer" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire" unique_id=1494423166]
+[node name="HireAll" type="HBoxContainer" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 0
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2496,21 +2331,52 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 2
 
-[node name="Texture2D" type="TextureRect" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireNad" unique_id=802886140]
-layout_mode = 2
+[node name="Texture2D" type="TextureRect" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireAll"]
+offset_right = 12.0
+offset_bottom = 12.0
 size_flags_vertical = 4
 texture = ExtResource("76")
 
-[node name="Label" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireNad" unique_id=1476965019]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireAll"]
+offset_left = 14.0
+offset_right = 28.0
+offset_bottom = 13.0
+theme_override_font_sizes/font_size = 10
+text = "2K"
+horizontal_alignment = 1
+
+[node name="HireNad" type="HBoxContainer" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire"]
+unique_name_in_owner = true
+visible = false
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -14.0
+offset_top = -6.5
+offset_right = 14.0
+offset_bottom = 6.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 2
+
+[node name="Texture2D" type="TextureRect" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireNad"]
+offset_right = 12.0
+offset_bottom = 12.0
+size_flags_vertical = 4
+texture = ExtResource("76")
+
+[node name="Label" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireNad"]
+offset_left = 14.0
+offset_right = 28.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "Attack Cimp Patrol"
 horizontal_alignment = 1
 
-[node name="HireNwa" type="HBoxContainer" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire" unique_id=232127321]
+[node name="HireNwa" type="HBoxContainer" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 0
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2523,21 +2389,23 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 2
 
-[node name="Texture2D" type="TextureRect" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireNwa" unique_id=157334075]
-layout_mode = 2
+[node name="Texture2D" type="TextureRect" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireNwa"]
+offset_right = 12.0
+offset_bottom = 12.0
 size_flags_vertical = 4
 texture = ExtResource("76")
 
-[node name="Label" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireNwa" unique_id=1390426218]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireNwa"]
+offset_left = 14.0
+offset_right = 28.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "Take Job"
 horizontal_alignment = 1
 
-[node name="HireAna" type="HBoxContainer" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire" unique_id=1963756012]
+[node name="HireAna" type="HBoxContainer" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 0
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2550,21 +2418,23 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 2
 
-[node name="Texture2D" type="TextureRect" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireAna" unique_id=1687442862]
-layout_mode = 2
+[node name="Texture2D" type="TextureRect" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireAna"]
+offset_right = 12.0
+offset_bottom = 12.0
 size_flags_vertical = 4
 texture = ExtResource("76")
 
-[node name="Label" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireAna" unique_id=295076592]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireAna"]
+offset_left = 14.0
+offset_right = 28.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "Take Job"
 horizontal_alignment = 1
 
-[node name="HireJom" type="HBoxContainer" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire" unique_id=996553302]
+[node name="HireJom" type="HBoxContainer" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire"]
 unique_name_in_owner = true
 visible = false
-layout_mode = 0
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2577,24 +2447,28 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 2
 
-[node name="Label" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireJom" unique_id=1312929133]
-layout_mode = 2
+[node name="Label" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireJom"]
+offset_left = 14.0
+offset_right = 59.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "-1"
 horizontal_alignment = 1
 
-[node name="Texture2D" type="TextureRect" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireJom" unique_id=436268156]
-layout_mode = 2
+[node name="Texture2D" type="TextureRect" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Hire/HireJom"]
+offset_right = 12.0
+offset_bottom = 12.0
 size_flags_vertical = 4
 texture = ExtResource("78")
 
-[node name="Join" type="Button" parent="Dialogs/CrewPrompt/Window/VBoxContainer" unique_id=488462108]
+[node name="Join" type="Button" parent="Dialogs/CrewPrompt/Window/VBoxContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_top = 43.0
+offset_right = 183.0
+offset_bottom = 62.0
 theme_override_font_sizes/font_size = 10
 
-[node name="JoinContainer" type="HBoxContainer" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Join" unique_id=291708113]
-layout_mode = 0
+[node name="JoinContainer" type="HBoxContainer" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Join"]
 anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
@@ -2607,20 +2481,25 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/separation = 2
 
-[node name="Texture2D" type="TextureRect" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Join/JoinContainer" unique_id=635834779]
-layout_mode = 2
+[node name="Texture2D" type="TextureRect" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Join/JoinContainer"]
+offset_right = 12.0
+offset_bottom = 12.0
 size_flags_vertical = 4
 texture = ExtResource("76")
 
-[node name="JoinLabel" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Join/JoinContainer" unique_id=2120080113]
+[node name="JoinLabel" type="Label" parent="Dialogs/CrewPrompt/Window/VBoxContainer/Join/JoinContainer"]
 unique_name_in_owner = true
-layout_mode = 2
+offset_left = 14.0
+offset_right = 26.0
+offset_bottom = 13.0
 theme_override_font_sizes/font_size = 10
 text = "1K"
 horizontal_alignment = 1
 
-[node name="Dismiss" type="Button" parent="Dialogs/CrewPrompt/Window/VBoxContainer" unique_id=850291469]
-layout_mode = 2
+[node name="Dismiss" type="Button" parent="Dialogs/CrewPrompt/Window/VBoxContainer"]
+offset_top = 66.0
+offset_right = 183.0
+offset_bottom = 85.0
 theme_override_font_sizes/font_size = 10
 text = "Dismiss"
 

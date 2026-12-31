@@ -54,6 +54,7 @@ size_flags_horizontal = 0
 size_flags_vertical = 0
 theme_override_font_sizes/font_size = 10
 text = "?"
+tooltip_text = "What does this do?"
 
 [node name="Card" type="MarginContainer" parent="."]
 offset_top = 19.0

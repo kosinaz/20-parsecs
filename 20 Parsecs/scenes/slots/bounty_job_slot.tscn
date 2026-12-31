@@ -10,13 +10,14 @@
 [ext_resource type="PackedScene" path="res://scenes/cards/job_card.tscn" id="9"]
 [ext_resource type="Texture2D" path="res://images/cargo-bg.png" id="11"]
 
-[node name="BountyJobSlot" type="TextureRect"]
+[node name="BountyJobSlot" type="Panel"]
 unique_name_in_owner = true
 offset_right = 96.0
 offset_bottom = 128.0
-texture = ExtResource("5")
 script = ExtResource("2")
 kind = 5
+custom_minimum_size = Vector2(96, 128)
+theme_type_variation = &"CardPanel"
 
 [node name="Bg" type="TextureRect" parent="."]
 visible = false
@@ -30,6 +31,7 @@ offset_top = -48.0
 offset_right = 48.0
 offset_bottom = 48.0
 texture = ExtResource("11")
+self_modulate = Color(1, 1, 1, 0)
 
 [node name="DeckType" type="TextureRect" parent="."]
 offset_left = 8.0
@@ -93,6 +95,8 @@ size_flags_vertical = 0
 theme_override_font_sizes/font_size = 10
 disabled = true
 icon = ExtResource("6")
+theme_type_variation = &"ActionButton"
+tooltip_text = "Deliver here"
 
 [node name="MarginContainer3" type="MarginContainer" parent="MarginContainer/VBoxContainer/Buttons"]
 offset_right = 55.0
@@ -109,6 +113,8 @@ size_flags_vertical = 0
 theme_override_font_sizes/font_size = 10
 disabled = true
 icon = ExtResource("8")
+theme_type_variation = &"DangerButton"
+tooltip_text = "Claim the kill reward"
 
 [node name="MarginContainer2" type="MarginContainer" parent="MarginContainer/VBoxContainer/Buttons"]
 offset_left = 61.0
@@ -123,3 +129,4 @@ size_flags_horizontal = 0
 size_flags_vertical = 0
 theme_override_font_sizes/font_size = 10
 icon = ExtResource("3")
+tooltip_text = "Discard this card"

@@ -1,6 +1,6 @@
 ## One of the six face-up market decks, with Buy (or Take) and Skip buttons.
 class_name MarketDeck
-extends TextureRect
+extends Panel
 
 signal buy_pressed(market: MarketDeck)
 signal skip_pressed(market: MarketDeck)

@@ -1,6 +1,6 @@
 ## The character or the ship: a card with a health bar.
 class_name VitalSlot
-extends TextureRect
+extends Panel
 
 var card: CardData
 var damage := 0

@@ -10,14 +10,15 @@
 [ext_resource type="Texture2D" path="res://images/cargo-bg.png" id="11"]
 [ext_resource type="Resource" path="res://data/gear_mods.tres" id="list"]
 
-[node name="GearModDeck" type="TextureRect"]
+[node name="GearModDeck" type="Panel"]
 unique_name_in_owner = true
 offset_right = 96.0
 offset_bottom = 128.0
-texture = ExtResource("5")
 script = ExtResource("2")
 card_list = ExtResource("list")
 deck_id = &"gear"
+custom_minimum_size = Vector2(96, 128)
+theme_type_variation = &"CardPanel"
 
 [node name="Bg" type="TextureRect" parent="."]
 visible = false
@@ -31,6 +32,7 @@ offset_top = -48.0
 offset_right = 48.0
 offset_bottom = 48.0
 texture = ExtResource("11")
+self_modulate = Color(1, 1, 1, 0)
 
 [node name="DeckType" type="TextureRect" parent="."]
 offset_left = 8.0
@@ -89,6 +91,7 @@ theme_override_font_sizes/font_size = 10
 disabled = true
 text = "1K"
 icon = ExtResource("6")
+theme_type_variation = &"BuyButton"
 
 [node name="MarginContainer2" type="MarginContainer" parent="MarginContainer/VBoxContainer/Bottom"]
 offset_left = 61.0
@@ -104,3 +107,4 @@ size_flags_vertical = 0
 theme_override_font_sizes/font_size = 10
 disabled = true
 icon = ExtResource("7")
+tooltip_text = "Skip this card (once per turn)"

@@ -43,9 +43,9 @@ func _ready() -> void:
 	_setup_cards()
 	_connect_signals()
 	player.add_money(STARTING_MONEY)
-	var skin := UiSkin.new()
-	add_child(skin)
-	skin.setup(self)
+	var shortcuts := Shortcuts.new()
+	add_child(shortcuts)
+	shortcuts.setup(self)
 	_start_planning()
 
 

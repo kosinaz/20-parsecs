@@ -1,7 +1,7 @@
 ## A place on the player board that holds one card. Its buttons are whatever
 ## subset of Deliver, Repair, Barter, Move, Drop and Kill the scene contains.
 class_name CardSlot
-extends TextureRect
+extends Panel
 
 signal action_pressed(slot: CardSlot, action: StringName)
 

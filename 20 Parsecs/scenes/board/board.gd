@@ -1,3 +1,4 @@
+@tool
 ## The star map: links between spaces, plus where the player and patrols are.
 class_name Board
 extends Node2D
@@ -19,6 +20,11 @@ var _stars := PackedVector2Array()
 
 
 func _ready() -> void:
+	_scatter_stars()
+	# The editor only previews the map; there is no game to set up.
+	if Engine.is_editor_hint():
+		queue_redraw()
+		return
 	for space: Space in get_children():
 		_spaces[space.id] = space
 		_astar.add_point(space.id, space.position, space.path_weight)
@@ -31,21 +37,25 @@ func _ready() -> void:
 		var patrol: Patrol = get_node("%Patrol" + faction)
 		patrols[faction] = patrol
 		patrol.place(_home(patrol))
-	var random := RandomNumberGenerator.new()
-	random.seed = 20
-	for i in 160:
-		_stars.append(Vector2(random.randf() * 1024.0, random.randf() * 576.0))
 	move_player(_spaces[3])
 	queue_redraw()
+
+
+func _scatter_stars() -> void:
+	var random := RandomNumberGenerator.new()
+	random.seed = 20
+	_stars.clear()
+	for i in 160:
+		_stars.append(Vector2(random.randf() * 1024.0, random.randf() * 576.0))
 
 
 func _draw() -> void:
 	for i in _stars.size():
 		draw_circle(to_local(_stars[i]), 0.9 if i % 7 == 0 else 0.5, Color(Palette.TEXT, 0.45), true, -1.0, true)
-	for id in _astar.get_point_ids():
-		for other in _astar.get_point_connections(id):
-			if other < id:
-				draw_line(_spaces[id].position, _spaces[other].position, LINK_COLOR, 2, true)
+	# Drawn from the spaces' "links" so that it also works in the editor.
+	for space: Node2D in get_children():
+		for other: int in space.get("links"):
+			draw_line(space.position, (get_node("Space%d" % other) as Node2D).position, LINK_COLOR, 2, true)
 	for space in _reachable:
 		var radius := 24.0 if space.is_planet() else 7.0
 		draw_circle(space.position, radius, Color(Palette.SIGNAL, 0.18), true, -1.0, true)

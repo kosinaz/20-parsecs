@@ -1,6 +1,6 @@
 ## One offer in the used ship yard.
 class_name UsedShip
-extends TextureRect
+extends Panel
 
 signal buy_pressed(ship: ShipData)
 

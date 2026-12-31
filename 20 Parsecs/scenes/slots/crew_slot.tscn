@@ -7,13 +7,14 @@
 [ext_resource type="PackedScene" path="res://scenes/cards/crew_card.tscn" id="6"]
 [ext_resource type="Texture2D" path="res://images/cargo-bg.png" id="11"]
 
-[node name="CrewSlot" type="TextureRect"]
+[node name="CrewSlot" type="Panel"]
 unique_name_in_owner = true
 offset_right = 96.0
 offset_bottom = 128.0
-texture = ExtResource("5")
 script = ExtResource("2")
 kind = 4
+custom_minimum_size = Vector2(96, 128)
+theme_type_variation = &"CardPanel"
 
 [node name="Bg" type="TextureRect" parent="."]
 visible = false
@@ -27,6 +28,7 @@ offset_top = -48.0
 offset_right = 48.0
 offset_bottom = 48.0
 texture = ExtResource("11")
+self_modulate = Color(1, 1, 1, 0)
 
 [node name="DeckType" type="TextureRect" parent="."]
 offset_left = 8.0
@@ -75,3 +77,4 @@ size_flags_horizontal = 0
 size_flags_vertical = 0
 theme_override_font_sizes/font_size = 10
 icon = ExtResource("4")
+tooltip_text = "Discard this card"

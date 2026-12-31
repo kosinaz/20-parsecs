@@ -10,13 +10,14 @@
 [ext_resource type="PackedScene" path="res://scenes/cards/cargo_card.tscn" id="9"]
 [ext_resource type="Texture2D" path="res://images/cargo-bg.png" id="11"]
 
-[node name="ModSlot" type="TextureRect"]
+[node name="ModSlot" type="Panel"]
 unique_name_in_owner = true
 offset_right = 96.0
 offset_bottom = 128.0
-texture = ExtResource("5")
 script = ExtResource("2")
 kind = 3
+custom_minimum_size = Vector2(96, 128)
+theme_type_variation = &"CardPanel"
 
 [node name="Bg" type="TextureRect" parent="."]
 visible = false
@@ -30,6 +31,7 @@ offset_top = -48.0
 offset_right = 48.0
 offset_bottom = 48.0
 texture = ExtResource("11")
+self_modulate = Color(1, 1, 1, 0)
 
 [node name="DeckType" type="TextureRect" parent="."]
 offset_left = 8.0
@@ -99,6 +101,7 @@ size_flags_vertical = 0
 theme_override_font_sizes/font_size = 10
 disabled = true
 icon = ExtResource("8")
+tooltip_text = "Repair 1 ship damage"
 
 [node name="MarginContainer2" type="MarginContainer" parent="MarginContainer/VBoxContainer/Buttons"]
 offset_left = 31.0
@@ -115,6 +118,7 @@ theme_override_font_sizes/font_size = 10
 disabled = true
 toggle_mode = true
 icon = ExtResource("3")
+tooltip_text = "Trade in for a discount on your next buy"
 
 [node name="MarginContainer4" type="MarginContainer" parent="MarginContainer/VBoxContainer/Buttons"]
 offset_left = 61.0
@@ -130,5 +134,6 @@ size_flags_vertical = 0
 theme_override_font_sizes/font_size = 10
 disabled = true
 icon = ExtResource("7")
+tooltip_text = "Move to another slot"
 
 [editable path="MarginContainer/VBoxContainer/CargoCard"]
