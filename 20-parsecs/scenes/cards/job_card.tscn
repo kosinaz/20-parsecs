@@ -94,6 +94,7 @@ offset_bottom = 26.0
 theme_override_constants/separation = 4
 
 [node name="Success" type="TextureRect" parent="Card/VBoxContainer/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -116,6 +117,7 @@ offset_bottom = 12.0
 theme_override_constants/separation = 0
 
 [node name="Influence" type="TextureRect" parent="Card/VBoxContainer/Skills/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_right = 12.0
@@ -123,6 +125,7 @@ offset_bottom = 12.0
 texture = ExtResource("3")
 
 [node name="Knowledge" type="TextureRect" parent="Card/VBoxContainer/Skills/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_left = 12.0
@@ -131,6 +134,7 @@ offset_bottom = 12.0
 texture = ExtResource("5")
 
 [node name="Piloting" type="TextureRect" parent="Card/VBoxContainer/Skills/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_left = 24.0
@@ -139,6 +143,7 @@ offset_bottom = 12.0
 texture = ExtResource("6")
 
 [node name="Stealth" type="TextureRect" parent="Card/VBoxContainer/Skills/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 visible = false
@@ -148,6 +153,7 @@ offset_bottom = 12.0
 texture = ExtResource("12")
 
 [node name="Strength" type="TextureRect" parent="Card/VBoxContainer/Skills/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 visible = false
@@ -157,6 +163,7 @@ offset_bottom = 12.0
 texture = ExtResource("11")
 
 [node name="Tactics" type="TextureRect" parent="Card/VBoxContainer/Skills/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 visible = false
@@ -166,6 +173,7 @@ offset_bottom = 12.0
 texture = ExtResource("13")
 
 [node name="Tech" type="TextureRect" parent="Card/VBoxContainer/Skills/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_left = 36.0
@@ -179,6 +187,7 @@ offset_right = 87.0
 offset_bottom = 40.0
 
 [node name="ToIcon" type="TextureRect" parent="Card/VBoxContainer/To"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -209,6 +218,7 @@ offset_right = 87.0
 offset_bottom = 54.0
 
 [node name="Success" type="TextureRect" parent="Card/VBoxContainer/Deliver"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -270,6 +280,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "2"
 
 [node name="FameTexture" type="TextureRect" parent="Card/VBoxContainer/Deliver/HBoxContainer/Fame"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 7.0
 offset_right = 19.0
@@ -293,6 +304,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="PositiveRepTexture" type="TextureRect" parent="Card/VBoxContainer/Deliver/HBoxContainer/PositiveRep"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_left = 5.0
@@ -316,6 +328,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "-1"
 
 [node name="NegativeRepTexture" type="TextureRect" parent="Card/VBoxContainer/Deliver/HBoxContainer/NegativeRep"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_left = 10.0
@@ -330,6 +343,7 @@ offset_right = 87.0
 offset_bottom = 68.0
 
 [node name="OCPositiveRepTexture" type="TextureRect" parent="Card/VBoxContainer/Overclock"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_right = 12.0
@@ -365,6 +379,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="OCFameTexture" type="TextureRect" parent="Card/VBoxContainer/Overclock/HBoxContainer/OCFame"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 5.0
 offset_right = 17.0
@@ -386,6 +401,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "-1"
 
 [node name="OCNegativeRepTexture" type="TextureRect" parent="Card/VBoxContainer/Overclock/HBoxContainer/OCNegativeRep"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_left = 10.0

@@ -128,6 +128,7 @@ offset_right = 85.0
 offset_bottom = 12.0
 
 [node name="BuyIcon" type="TextureRect" parent="Card/VBoxContainer/Buy"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -160,6 +161,7 @@ offset_right = 85.0
 offset_bottom = 26.0
 
 [node name="ToIcon" type="TextureRect" parent="Card/VBoxContainer/ToContainer"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -192,6 +194,7 @@ offset_right = 85.0
 offset_bottom = 26.0
 
 [node name="RollIcon" type="TextureRect" parent="Card/VBoxContainer/RollContainer"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -221,6 +224,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Hit" type="TextureRect" parent="Card/VBoxContainer/RollContainer/HBoxContainer"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 5.0
 offset_right = 17.0
@@ -234,6 +238,7 @@ offset_right = 85.0
 offset_bottom = 26.0
 
 [node name="Success" type="TextureRect" parent="Card/VBoxContainer/SuccessContainer"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -275,6 +280,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="A" type="TextureRect" parent="Card/VBoxContainer/SuccessContainer/Rep"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 visible = false
@@ -284,6 +290,7 @@ offset_bottom = 12.0
 texture = ExtResource("13")
 
 [node name="B" type="TextureRect" parent="Card/VBoxContainer/SuccessContainer/Rep"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 visible = false
@@ -293,6 +300,7 @@ offset_bottom = 12.0
 texture = ExtResource("20")
 
 [node name="C" type="TextureRect" parent="Card/VBoxContainer/SuccessContainer/Rep"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 visible = false
@@ -302,6 +310,7 @@ offset_bottom = 12.0
 texture = ExtResource("9")
 
 [node name="D" type="TextureRect" parent="Card/VBoxContainer/SuccessContainer/Rep"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 visible = false
@@ -327,6 +336,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="FameIcon" type="TextureRect" parent="Card/VBoxContainer/SuccessContainer/Fame"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 5.0
 offset_right = 17.0
@@ -341,6 +351,7 @@ offset_right = 85.0
 offset_bottom = 68.0
 
 [node name="Fail" type="TextureRect" parent="Card/VBoxContainer/FailContainer"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -356,6 +367,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = ":"
 
 [node name="Encounter" type="TextureRect" parent="Card/VBoxContainer/FailContainer"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 23.0
 offset_right = 35.0
@@ -369,6 +381,7 @@ offset_right = 85.0
 offset_bottom = 40.0
 
 [node name="BuffIcon" type="TextureRect" parent="Card/VBoxContainer/BuffContainer"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -402,6 +415,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1 "
 
 [node name="HitIcon" type="TextureRect" parent="Card/VBoxContainer/BuffContainer/VBoxContainer/HBoxContainer2"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 7.0
 offset_right = 19.0
@@ -419,12 +433,14 @@ offset_right = 28.0
 offset_bottom = 12.0
 
 [node name="Illegal" type="TextureRect" parent="Card/VBoxContainer/BuffContainer2/HBoxContainer2"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
 texture = ExtResource("11")
 
 [node name="Roll" type="TextureRect" parent="Card/VBoxContainer/BuffContainer2/HBoxContainer2"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 16.0
 offset_right = 28.0
@@ -447,12 +463,14 @@ offset_bottom = 12.0
 theme_override_constants/separation = 0
 
 [node name="Blank" type="TextureRect" parent="Card/VBoxContainer/BuffContainer2/HBoxContainer3"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
 texture = ExtResource("4")
 
 [node name="Convert" type="TextureRect" parent="Card/VBoxContainer/BuffContainer2/HBoxContainer3"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 12.0
 offset_right = 24.0
@@ -460,6 +478,7 @@ offset_bottom = 12.0
 texture = ExtResource("2")
 
 [node name="Hit" type="TextureRect" parent="Card/VBoxContainer/BuffContainer2/HBoxContainer3"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 24.0
 offset_right = 36.0
@@ -486,6 +505,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "2"
 
 [node name="Illegal" type="TextureRect" parent="Card/VBoxContainer/Holotable/HBoxContainer2"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 7.0
 offset_right = 19.0
@@ -516,6 +536,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Blank" type="TextureRect" parent="Card/VBoxContainer/Holotable/HBoxContainer3"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 5.0
 offset_right = 17.0

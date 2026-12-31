@@ -32,6 +32,10 @@ var _job_slot: CardSlot
 var _contact := ""
 var _offer: Contacts.Offer
 var _won := false
+var juice := Juice.new()
+var _markers := Markers.new()
+var _last_money := -1
+var _last_fame := 0
 
 @onready var board: Board = %Board
 @onready var dialogs: Dialogs = %Dialogs
@@ -46,6 +50,10 @@ func _ready() -> void:
 	var shortcuts := Shortcuts.new()
 	add_child(shortcuts)
 	shortcuts.setup(self)
+	add_child(_markers)
+	_setup_hud()
+	add_child(juice)
+	juice.setup(self)
 	_start_planning()
 
 
@@ -81,6 +89,51 @@ func _setup_cards() -> void:
 		_used_ships[i].put(yard[i])
 
 
+func _setup_hud() -> void:
+	# Patrol stats now live under the patrols themselves.
+	var patrol_panel: Control = %Patrols.get_parent()
+	var reputation_panel: Control = %Reputations.get_parent()
+	patrol_panel.hide()
+	reputation_panel.hide()
+
+
+## Contact ids wanted by revealed bounties; true when you hold the card.
+func _bounty_targets() -> Dictionary:
+	var targets := {}
+	for market: MarketDeck in _markets:
+		if market.deck.front() is BountyData:
+			targets[String(market.deck.front().id)] = false
+	for slot in loadout.contracts:
+		if slot.card is BountyData and not slot.captured:
+			targets[String(slot.card.id)] = true
+	return targets
+
+
+## Points at whatever can be done right now.
+func _guide() -> void:
+	var ready := loadout.all_slots().filter(func(s: CardSlot) -> bool: return s.visible and s.can_deliver())
+	var drawer: LoadoutDrawer = %LoadoutToggle
+	drawer.set_ready(not ready.is_empty() and not drawer.is_open)
+	for button: Button in [drawer, %Job]:
+		var wanted: bool = not button.disabled and (button == %Job or (not ready.is_empty() and not drawer.is_open))
+		if wanted:
+			button.add_to_group(Juice.ATTENTION)
+		else:
+			juice.calm(button)
+
+
+func _process(_delta: float) -> void:
+	# Patrols move on their own tweens, so their badges and flags follow here.
+	var seen := {}
+	for patrol: Patrol in board.patrols.values():
+		var stacked: int = seen.get(patrol.space, 0)
+		seen[patrol.space] = stacked + 1
+		patrol.update_badge(patrol.space.is_planet(), stacked)
+	_markers.refresh(self)
+	board.mark_targets(_bounty_targets())
+	_guide()
+
+
 func _load_cards(list: String) -> Array[CardData]:
 	return (load("res://data/%s.tres" % list) as CardList).cards
 
@@ -110,6 +163,8 @@ func _connect_signals() -> void:
 	dialogs.bounty_kill_chosen.connect(_on_bounty_killed)
 	dialogs.bounty_capture_chosen.connect(_on_bounty_captured)
 	dialogs.join_chosen.connect(_on_join_chosen)
+	dialogs.replacement_chosen.connect(_join_crew)
+	dialogs.replacement_cancelled.connect(_show_offer)
 	dialogs.service_chosen.connect(_on_service_chosen)
 	dialogs.offer_dismissed.connect(_end_encounter)
 	dialogs.smuggling_resolved.connect(_start_encounter)
@@ -156,6 +211,9 @@ func _start_action() -> void:
 	repaired = false
 	_announce("Action", "Perform any number or no actions, then press Finish!")
 	refresh()
+	# Arrived with something to hand over: show it.
+	if loadout.all_slots().any(func(s: CardSlot) -> bool: return s.visible and s.can_deliver()):
+		%LoadoutToggle.set_open(true)
 
 
 func _start_encounter() -> void:
@@ -205,6 +263,12 @@ func _end_encounter() -> void:
 
 
 func _announce(step: String, message: String) -> void:
+	if juice.is_inside_tree() and not dialogs.get_node("%Intro").visible:
+		var colors := {"Planning": Palette.SIGNAL, "Action": Palette.CREDIT, "Encounter": Palette.DANGER}
+		if step == "Planning":
+			juice.announce("TURN %d" % turn, "Planning step", colors[step])
+		else:
+			juice.announce("%s STEP" % step.to_upper(), "", colors[step])
 	%TurnIndicator.text = "Turn %d, %s Step\n%s" % [turn, step, message]
 
 
@@ -229,13 +293,15 @@ func _update_hud() -> void:
 	%Money.text = "Money: %dK" % player.money
 	var fame := total_fame()
 	%Fame.text = "Fame: %d/%d" % [fame, FAME_TO_WIN]
-	var reputations: PackedStringArray = ["Reputations:"]
-	var patrol_lines: PackedStringArray = ["Patrols:"]
-	for faction in Factions.ALL:
-		reputations.append("%s: %d%sR" % [Factions.NAMES[faction], player.rep(faction), faction])
-		patrol_lines.append(board.patrols[faction].description())
-	%Reputations.text = "\n".join(reputations)
-	%Patrols.text = "\n".join(patrol_lines)
+	%LoadoutToggle.update_reputation(player)
+	if _last_money >= 0:
+		if player.money != _last_money:
+			juice.float_text(%Money.global_position + Vector2(20, 14), "%+dK" % (player.money - _last_money),
+				Palette.CREDIT if player.money > _last_money else Palette.DANGER)
+		if fame != _last_fame:
+			juice.float_text(%Fame.global_position + Vector2(20, 14), "%+d Fame" % (fame - _last_fame), Palette.SIGNAL)
+	_last_money = player.money
+	_last_fame = fame
 	if fame >= FAME_TO_WIN and not _won:
 		_won = true
 		dialogs.show_victory(turn)
@@ -350,6 +416,9 @@ func _on_buy_pressed(market: MarketDeck) -> void:
 	var contract := card is BountyData or card is JobData
 	var cost := 0 if contract else price(card)
 	var slot: CardSlot = null if card is ShipData else loadout.find_slot(card)
+	var from: Vector2 = market.global_position
+	var into: Control = slot if slot and slot.is_visible_in_tree() else %LoadoutToggle
+	juice.fly(from, into.global_position + into.size / 2)
 	market.deck.draw()
 	player.add_money(-cost)
 	loadout.discard_bartered()
@@ -404,6 +473,7 @@ func _on_used_ship_pressed(ship: ShipData) -> void:
 func _on_slot_action(slot: CardSlot, action: StringName) -> void:
 	match action:
 		&"Deliver":
+			%LoadoutToggle.set_open(false)
 			if slot.card is CargoData:
 				_deliver_cargo(slot)
 			else:
@@ -424,6 +494,13 @@ func _on_slot_action(slot: CardSlot, action: StringName) -> void:
 		&"Repair":
 			loadout.ship.heal(1)
 			repaired = true
+	# Dropping a contract can remove the job or target the buttons were offering.
+	if phase == Phase.ENCOUNTER:
+		var hostile := board.patrols.values().any(func(p: Patrol) -> bool:
+			return p.space == board.player_space and player.rep(p.faction) == -1)
+		_job_slot = _job_here(not hostile)
+		%Job.disabled = _job_slot == null
+		%Attack.disabled = _patrol_here() == null and _crewed_bounty() == null
 	refresh()
 
 
@@ -571,17 +648,45 @@ func _on_contact_pressed(space: Space, index: int) -> void:
 func _meet_contact() -> void:
 	_offer = Contacts.meet(_contact, self)
 	refresh()
+	var crew := _occupied_crew()
+	if _offer.join_cost >= 0 and loadout.free_crew_slot() == null and not crew.is_empty():
+		_offer.text += "\nCrew full: joining replaces %s." % (
+			crew[0].card.title if crew.size() == 1 else "one of your crew")
+	_show_offer()
+
+
+func _show_offer() -> void:
 	var can_join := _offer.join_allowed and player.money >= _offer.join_cost \
-		and loadout.free_crew_slot() != null
+		and (loadout.free_crew_slot() != null or not _occupied_crew().is_empty())
 	var can_use := player.money >= _offer.service_cost
 	if _offer.service in ["Nwa", "Ana"]:
 		can_use = can_use and loadout.free_contract_slot() != null
 	dialogs.show_offer(_offer, can_join, can_use)
 
 
+func _occupied_crew() -> Array[CardSlot]:
+	var slots: Array[CardSlot] = []
+	slots.assign(loadout.crew.filter(func(s: CardSlot) -> bool: return s.visible and s.card != null))
+	return slots
+
+
 func _on_join_chosen() -> void:
+	var free := loadout.free_crew_slot()
+	if free:
+		_join_crew(free)
+		return
+	var crew := _occupied_crew()
+	if crew.size() == 1:
+		_join_crew(crew[0])
+	else:
+		dialogs.show_replacement(_contact, crew)
+
+
+## Puts the contact in the slot; anyone already there leaves the game.
+func _join_crew(slot: CardSlot) -> void:
 	player.add_money(-_offer.join_cost)
-	loadout.free_crew_slot().put(_crew_cards[_contact.to_lower()])
+	slot.take()
+	slot.put(_crew_cards[_contact.to_lower()])
 	board.remove_contact(_contact)
 	loadout.refresh()
 	_end_encounter()
@@ -596,7 +701,7 @@ func _on_service_chosen(service: String) -> void:
 			player.change_rep("D", 1)
 		"Nad":
 			var patrol := board.patrols["C"]
-			patrol.place(board.player_space)
+			board.bring(patrol)
 			_fight_patrol(patrol)
 			return
 		"Nwa":

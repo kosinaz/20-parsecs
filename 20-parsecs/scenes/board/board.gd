@@ -14,6 +14,7 @@ var patrols: Dictionary[String, Patrol] = {}
 var _spaces: Dictionary[int, Space] = {}
 var _astar := AStar2D.new()
 var _reachable: Array[Space] = []
+var _time := 0.0
 var _stars := PackedVector2Array()
 
 @onready var _player_token: Sprite2D = %Player
@@ -56,15 +57,66 @@ func _draw() -> void:
 	for space: Node2D in get_children():
 		for other: int in space.get("links"):
 			draw_line(space.position, (get_node("Space%d" % other) as Node2D).position, LINK_COLOR, 2, true)
-	for space in _reachable:
-		var radius := 24.0 if space.is_planet() else 7.0
-		draw_circle(space.position, radius, Color(Palette.SIGNAL, 0.18), true, -1.0, true)
-		draw_circle(space.position, radius, Palette.SIGNAL, false, 1.5, true)
+	# A wave: each space swells in turn, nearest first, then it starts over.
+	var period := _reachable.size() * 0.09 + 0.8
+	for i in _reachable.size():
+		var space := _reachable[i]
+		var local := fmod(_time, period) - i * 0.09
+		var swell := sin(local / 0.45 * PI) if local > 0.0 and local < 0.45 else 0.0
+		var radius := (24.0 if space.is_planet() else 7.0) * (1.0 + 0.22 * swell)
+		draw_circle(space.position, radius, Color(Palette.SIGNAL, 0.16 + 0.22 * swell), true, -1.0, true)
+		draw_circle(space.position, radius, Palette.SIGNAL.lerp(Color.WHITE, swell * 0.5), false, 1.5 + 0.75 * swell, true)
 
+
+func _process(delta: float) -> void:
+	if not _reachable.is_empty():
+		_time += delta * 0.5
+		queue_redraw()
 
 func move_player(space: Space) -> void:
+	var from := player_space
 	player_space = space
-	_player_token.position = space.position
+	_travel(_player_token, from, space)
+
+
+## Slides a ship along the links instead of jumping.
+func _travel(token: Node2D, from: Space, to: Space) -> void:
+	var previous: Tween = token.get_meta(&"travel") if token.has_meta(&"travel") else null
+	if previous:
+		previous.kill()
+	if from == null or from == to:
+		token.position = to.position
+		return
+	var path := _astar.get_point_path(from.id, to.id)
+	if path.size() < 2:
+		path = PackedVector2Array([from.position, to.position])
+	var tween := token.create_tween()
+	token.set_meta(&"travel", tween)
+	var step := clampf(0.7 / (path.size() - 1), 0.09, 0.2)
+	for i in range(1, path.size()):
+		tween.tween_property(token, "position", path[i], step)
+
+
+func _send(patrol: Patrol, to: Space) -> void:
+	var from := patrol.space
+	patrol.space = to
+	_travel(patrol, from, to)
+
+
+## Where a card's destination is on the map, or null.
+func find_destination(destination: String) -> Space:
+	if destination == "Cimp Patrol":
+		return patrols["C"].space
+	for space: Space in _spaces.values():
+		if space.planet_name == destination:
+			return space
+	return null
+
+
+## Travels to a space if it is reachable right now.
+func press(space: Space) -> void:
+	if space in _reachable:
+		space_pressed.emit(space)
 
 
 func maelstrom() -> Space:
@@ -93,6 +145,7 @@ func reachable(steps: int, blockers: Array) -> Array[Space]:
 
 func show_moves(spaces: Array[Space]) -> void:
 	_reachable = spaces
+	_time = 0.0
 	queue_redraw()
 	for space: Space in _spaces.values():
 		space.set_reachable(space in spaces)
@@ -108,18 +161,28 @@ func hide_moves() -> void:
 func chase(faction: String, steps: int) -> void:
 	var patrol := patrols[faction]
 	var path := _astar.get_id_path(patrol.space.id, player_space.id)
-	patrol.place(_spaces[path[steps]] if path.size() > steps + 1 else player_space)
+	_send(patrol, _spaces[path[steps]] if path.size() > steps + 1 else player_space)
 
 
 ## Pushes a patrol to a random space next to the player.
 func retreat(patrol: Patrol) -> void:
 	var neighbours := _astar.get_point_connections(player_space.id)
-	patrol.place(_spaces[neighbours[randi() % neighbours.size()]])
+	_send(patrol, _spaces[neighbours[randi() % neighbours.size()]])
 
 
 func promote(patrol: Patrol) -> void:
 	patrol.level = mini(patrol.level + 1, Patrol.LEVELS.size() - 1)
-	patrol.place(_home(patrol))
+	_send(patrol, _home(patrol))
+
+
+func bring(patrol: Patrol) -> void:
+	_send(patrol, player_space)
+
+
+## [param targets] maps a contact id to true when you hold its bounty card.
+func mark_targets(targets: Dictionary) -> void:
+	for space: Space in _spaces.values():
+		space.mark_targets(targets)
 
 
 func set_contacts_enabled(enabled: bool) -> void:

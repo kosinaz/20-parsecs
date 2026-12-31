@@ -110,6 +110,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer/Mol"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
@@ -132,6 +133,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer/Acc"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
@@ -148,6 +150,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "2"
 
 [node name="Icon2" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer/Acc"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 27.0
 offset_right = 39.0
@@ -171,6 +174,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "2"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer/Dio"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 8.0
 offset_right = 20.0
@@ -184,6 +188,7 @@ offset_bottom = 28.0
 theme_override_constants/separation = 4
 
 [node name="Success" type="TextureRect" parent="Card/Data/VBoxContainer/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -206,6 +211,7 @@ offset_bottom = 12.0
 theme_override_constants/separation = 0
 
 [node name="Influence" type="TextureRect" parent="Card/Data/VBoxContainer/Skills/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_right = 12.0
@@ -213,6 +219,7 @@ offset_bottom = 12.0
 texture = ExtResource("9")
 
 [node name="Knowledge" type="TextureRect" parent="Card/Data/VBoxContainer/Skills/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_left = 12.0
@@ -221,6 +228,7 @@ offset_bottom = 12.0
 texture = ExtResource("8")
 
 [node name="Piloting" type="TextureRect" parent="Card/Data/VBoxContainer/Skills/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_left = 24.0
@@ -229,6 +237,7 @@ offset_bottom = 12.0
 texture = ExtResource("4")
 
 [node name="Stealth" type="TextureRect" parent="Card/Data/VBoxContainer/Skills/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 visible = false
@@ -238,6 +247,7 @@ offset_bottom = 12.0
 texture = ExtResource("10")
 
 [node name="Strength" type="TextureRect" parent="Card/Data/VBoxContainer/Skills/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 visible = false
@@ -247,6 +257,7 @@ offset_bottom = 12.0
 texture = ExtResource("11")
 
 [node name="Tactics" type="TextureRect" parent="Card/Data/VBoxContainer/Skills/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 visible = false
@@ -256,6 +267,7 @@ offset_bottom = 12.0
 texture = ExtResource("14")
 
 [node name="Tech" type="TextureRect" parent="Card/Data/VBoxContainer/Skills/Skills"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_left = 36.0

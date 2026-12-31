@@ -4,9 +4,9 @@
 [ext_resource type="Script" path="res://scenes/slots/vital_slot.gd" id="2"]
 [ext_resource type="PackedScene" path="res://scenes/cards/character_card.tscn" id="3"]
 [ext_resource type="Texture2D" path="res://images/card.png" id="5"]
-[ext_resource type="Texture2D" path="res://images/bar-under.png" id="10"]
+[ext_resource type="Texture2D" path="res://images/bar-under.svg" id="10"]
 [ext_resource type="Texture2D" path="res://images/cargo-bg.png" id="11"]
-[ext_resource type="Texture2D" path="res://images/bar-progress.png" id="12"]
+[ext_resource type="Texture2D" path="res://images/bar-progress.svg" id="12"]
 
 [node name="CharacterSlot" type="Panel"]
 unique_name_in_owner = true
@@ -69,6 +69,7 @@ offset_bottom = 98.0
 size_flags_vertical = 3
 
 [node name="CharacterDamage" type="TextureProgressBar" parent="MarginContainer/VBoxContainer"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_top = 102.0
 offset_right = 85.0

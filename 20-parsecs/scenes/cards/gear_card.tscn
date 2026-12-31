@@ -96,6 +96,7 @@ offset_right = 85.0
 offset_bottom = 12.0
 
 [node name="BuyIcon" type="TextureRect" parent="Card/VBoxContainer/Buy"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -127,6 +128,7 @@ offset_right = 85.0
 offset_bottom = 26.0
 
 [node name="BuffIcon" type="TextureRect" parent="Card/VBoxContainer/Buff"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -158,6 +160,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/VBoxContainer/Buff/Attack"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 5.0
 offset_right = 17.0
@@ -181,6 +184,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "2"
 
 [node name="Icon" type="TextureRect" parent="Card/VBoxContainer/Buff/Armor"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 7.0
 offset_right = 19.0
@@ -195,6 +199,7 @@ offset_right = 85.0
 offset_bottom = 84.0
 
 [node name="Icon" type="TextureRect" parent="Card/VBoxContainer/KnifeSkill"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -216,6 +221,7 @@ offset_bottom = 12.0
 theme_override_constants/separation = 0
 
 [node name="Icon" type="TextureRect" parent="Card/VBoxContainer/KnifeSkill/HBoxContainer2"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -231,6 +237,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "/"
 
 [node name="Icon2" type="TextureRect" parent="Card/VBoxContainer/KnifeSkill/HBoxContainer2"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 17.0
 offset_right = 29.0
@@ -261,6 +268,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon3" type="TextureRect" parent="Card/VBoxContainer/KnifeSkill/HBoxContainer"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 5.0
 offset_right = 17.0
@@ -274,6 +282,7 @@ offset_right = 85.0
 offset_bottom = 40.0
 
 [node name="Icon" type="TextureRect" parent="Card/VBoxContainer/Info"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -303,6 +312,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "Max 1"
 
 [node name="Icon" type="TextureRect" parent="Card/VBoxContainer/Info/ArmorInfo"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 31.0
 offset_right = 43.0
@@ -310,6 +320,7 @@ offset_bottom = 12.0
 texture = ExtResource("3")
 
 [node name="Icon2" type="TextureRect" parent="Card/VBoxContainer/Info/ArmorInfo"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 47.0
 offset_right = 59.0
@@ -323,6 +334,7 @@ offset_right = 85.0
 offset_bottom = 54.0
 
 [node name="Icon" type="TextureRect" parent="Card/VBoxContainer/Combat"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -357,6 +369,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/VBoxContainer/Combat/Knife/HBoxContainer2"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 5.0
 offset_right = 17.0
@@ -364,6 +377,7 @@ offset_bottom = 12.0
 texture = ExtResource("8")
 
 [node name="Icon2" type="TextureRect" parent="Card/VBoxContainer/Combat/Knife"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 21.0
 offset_right = 33.0
@@ -371,6 +385,7 @@ offset_bottom = 12.0
 texture = ExtResource("9")
 
 [node name="Icon3" type="TextureRect" parent="Card/VBoxContainer/Combat/Knife"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 37.0
 offset_right = 49.0
@@ -386,6 +401,7 @@ offset_bottom = 12.0
 theme_override_constants/separation = 0
 
 [node name="Icon" type="TextureRect" parent="Card/VBoxContainer/Combat/Rifle"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -401,6 +417,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "= Max 2"
 
 [node name="Icon2" type="TextureRect" parent="Card/VBoxContainer/Combat/Rifle"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 48.0
 offset_right = 60.0
@@ -416,6 +433,7 @@ offset_bottom = 12.0
 theme_override_constants/separation = 0
 
 [node name="Icon2" type="TextureRect" parent="Card/VBoxContainer/Combat/Ax"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -431,6 +449,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "= 1"
 
 [node name="Icon3" type="TextureRect" parent="Card/VBoxContainer/Combat/Ax"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 24.0
 offset_right = 36.0
@@ -438,6 +457,7 @@ offset_bottom = 12.0
 texture = ExtResource("8")
 
 [node name="Icon4" type="TextureRect" parent="Card/VBoxContainer/Combat/Ax"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 36.0
 offset_right = 48.0
@@ -445,6 +465,7 @@ offset_bottom = 12.0
 texture = ExtResource("9")
 
 [node name="Icon5" type="TextureRect" parent="Card/VBoxContainer/Combat/Ax"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 48.0
 offset_right = 60.0
@@ -477,6 +498,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "-1"
 
 [node name="Icon5" type="TextureRect" parent="Card/VBoxContainer/Combat/Jet/VBoxContainer/HBoxContainer"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 10.0
 offset_right = 22.0
@@ -499,6 +521,7 @@ offset_bottom = 28.0
 theme_override_constants/separation = 0
 
 [node name="Icon2" type="TextureRect" parent="Card/VBoxContainer/Combat/Jet/VBoxContainer/HBoxContainer2"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -514,6 +537,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "= -1"
 
 [node name="Icon4" type="TextureRect" parent="Card/VBoxContainer/Combat/Jet/VBoxContainer/HBoxContainer2"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 29.0
 offset_right = 41.0
@@ -529,6 +553,7 @@ offset_bottom = 12.0
 theme_override_constants/separation = 0
 
 [node name="Icon2" type="TextureRect" parent="Card/VBoxContainer/Combat/Plast"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -544,6 +569,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "= -1"
 
 [node name="Icon3" type="TextureRect" parent="Card/VBoxContainer/Combat/Plast"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 29.0
 offset_right = 41.0
@@ -575,6 +601,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "2"
 
 [node name="Icon" type="TextureRect" parent="Card/VBoxContainer/Robe/Robe2/Robe"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 7.0
 offset_right = 19.0
@@ -605,6 +632,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/VBoxContainer/Robe/Robe2/HBoxContainer2"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 5.0
 offset_right = 17.0
@@ -639,6 +667,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "4"
 
 [node name="Icon" type="TextureRect" parent="Card/VBoxContainer/Robe/Robe3/Robe"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 7.0
 offset_right = 19.0
@@ -669,6 +698,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "3"
 
 [node name="Icon" type="TextureRect" parent="Card/VBoxContainer/Robe/Robe3/HBoxContainer2"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 7.0
 offset_right = 19.0

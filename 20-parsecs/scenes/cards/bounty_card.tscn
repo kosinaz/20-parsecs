@@ -77,6 +77,7 @@ offset_right = 85.0
 offset_bottom = 12.0
 
 [node name="Level" type="TextureRect" parent="Card/VBoxContainer/Contact"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_right = 12.0
@@ -109,6 +110,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="GroundAttack" type="TextureRect" parent="Card/VBoxContainer/Contact/Combat"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_left = 6.0
@@ -117,6 +119,7 @@ offset_bottom = 12.0
 texture = ExtResource("3")
 
 [node name="ShipAttack" type="TextureRect" parent="Card/VBoxContainer/Contact/Combat"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 visible = false
@@ -132,6 +135,7 @@ offset_bottom = 26.0
 theme_override_constants/separation = 4
 
 [node name="Success" type="TextureRect" parent="Card/VBoxContainer/Kill"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -177,6 +181,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="FameIcon" type="TextureRect" parent="Card/VBoxContainer/Kill/HBoxContainer/Fame"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 5.0
 offset_right = 17.0
@@ -199,6 +204,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "-1"
 
 [node name="KillRepIcon" type="TextureRect" parent="Card/VBoxContainer/Kill/HBoxContainer/KillRep"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_left = 10.0
@@ -212,6 +218,7 @@ offset_right = 85.0
 offset_bottom = 40.0
 
 [node name="ToIcon" type="TextureRect" parent="Card/VBoxContainer/To"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -242,6 +249,7 @@ offset_right = 85.0
 offset_bottom = 70.0
 
 [node name="Success" type="TextureRect" parent="Card/VBoxContainer/Deliver"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 28.0
@@ -295,6 +303,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="FameIcon" type="TextureRect" parent="Card/VBoxContainer/Deliver/VBoxContainer/Deliver/HBoxContainer/Fame"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 5.0
 offset_right = 17.0
@@ -317,6 +326,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="DeliverRep1Icon" type="TextureRect" parent="Card/VBoxContainer/Deliver/VBoxContainer/Deliver/HBoxContainer/DeliverRep1"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_left = 5.0
@@ -340,6 +350,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "-1"
 
 [node name="DeliverRep2Icon" type="TextureRect" parent="Card/VBoxContainer/Deliver/VBoxContainer/DeliverRep2"]
+size_flags_vertical = 4
 texture_filter = 2
 unique_name_in_owner = true
 offset_left = 10.0

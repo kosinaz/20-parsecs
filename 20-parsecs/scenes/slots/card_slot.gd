@@ -75,6 +75,7 @@ func capture() -> void:
 ## Enables the buttons. [param active] is true during the action step on a planet.
 func refresh(active: bool, game: Game) -> void:
 	if card == null:
+		theme_type_variation = &"CardPanel"
 		return
 	var cargo := card as CargoData
 	var bounty := card as BountyData
@@ -87,6 +88,7 @@ func refresh(active: bool, game: Game) -> void:
 			destination = bounty.destination
 		deliver.visible = destination != ""
 		deliver.disabled = not (active and destination == game.board.player_space.planet_name)
+		_highlight(deliver, game)
 	var kill := _button(&"Kill")
 	if kill:
 		kill.visible = captured
@@ -101,6 +103,23 @@ func refresh(active: bool, game: Game) -> void:
 	var move := _button(&"Move")
 	if move:
 		move.disabled = not active or game.loadout.move_target(self) == null
+	# The whole card turns green when its delivery is ready.
+	theme_type_variation = &"ReadyCard" if can_deliver() else &"CardPanel"
+
+
+func _highlight(button: Button, game: Game) -> void:
+	if button.visible and not button.disabled:
+		button.theme_type_variation = &"ReadyButton"
+		button.add_to_group(Juice.ATTENTION)
+	else:
+		button.theme_type_variation = &"ActionButton"
+		game.juice.calm(button)
+
+
+## True when this card can be delivered here and now.
+func can_deliver() -> bool:
+	var button := _button(&"Deliver")
+	return card != null and button != null and button.visible and not button.disabled
 
 
 func _button(action: StringName) -> Button:

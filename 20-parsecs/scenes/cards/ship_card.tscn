@@ -96,6 +96,7 @@ offset_right = 85.0
 offset_bottom = 12.0
 
 [node name="BuyIcon" type="TextureRect" parent="Card/Data/Buy"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
@@ -144,6 +145,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer/Speed"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
@@ -166,6 +168,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer/Attack"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
@@ -188,6 +191,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer/Armor"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
@@ -214,6 +218,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer2/Cargo"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
@@ -237,6 +242,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer2/CargoModContainer"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
@@ -260,6 +266,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer2/ModContainer"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
@@ -286,6 +293,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer3/Crew"]
+size_flags_vertical = 4
 texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0

@@ -10,10 +10,22 @@ func handles(_card: CardData) -> bool:
 
 
 func show_card(value: CardData) -> void:
+	var changed := value != card
 	card = value
 	visible = card != null
 	if card:
 		_render()
+		if changed and is_inside_tree():
+			_flip_in()
+
+
+func _flip_in() -> void:
+	pivot_offset = size / 2
+	scale.x = 0.05
+	modulate = Color(1.8, 1.8, 2.0)
+	var tween := create_tween().set_parallel()
+	tween.tween_property(self, "scale:x", 1.0, 0.25).set_trans(Tween.TRANS_BACK).set_ease(Tween.EASE_OUT)
+	tween.tween_property(self, "modulate", Color.WHITE, 0.35)
 
 
 func _render() -> void:

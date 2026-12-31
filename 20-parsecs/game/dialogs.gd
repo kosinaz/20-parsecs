@@ -9,6 +9,8 @@ signal bounty_talk_chosen
 signal bounty_kill_chosen
 signal bounty_capture_chosen
 signal join_chosen
+signal replacement_chosen(slot: CardSlot)
+signal replacement_cancelled
 signal service_chosen(service: String)
 signal offer_dismissed
 signal smuggling_resolved
@@ -17,6 +19,8 @@ const SERVICES: Array[String] = ["Anu", "All", "Nad", "Nwa", "Ana", "Jom"]
 
 var _choices: Array[Dictionary] = []
 var _offered_service := ""
+var _replace := Panel.new()
+var _replace_list := VBoxContainer.new()
 
 
 func _ready() -> void:
@@ -36,6 +40,7 @@ func _ready() -> void:
 	%Hire.pressed.connect(_on_service_pressed)
 	%FailedSell.pressed.connect(_on_smuggling_choice.bind(0))
 	%FailedSell2.pressed.connect(_on_smuggling_choice.bind(1))
+	_build_replace_popup()
 	%Intro.show()
 
 
@@ -111,6 +116,53 @@ func show_offer(offer: Contacts.Offer, can_join: bool, can_use_service: bool) ->
 	for service in SERVICES:
 		(get_node("%Hire" + service) as CanvasItem).visible = service == offer.service
 	%CrewPrompt.show()
+
+
+## Asks which crew member makes room for [param newcomer].
+func show_replacement(newcomer: String, slots: Array[CardSlot]) -> void:
+	for child in _replace_list.get_children():
+		_replace_list.remove_child(child)
+		child.queue_free()
+	var title := Label.new()
+	title.text = "Your crew is full.\nWho leaves so %s can join?" % newcomer
+	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_replace_list.add_child(title)
+	for slot in slots:
+		var member := slot.card as CrewData
+		var button := Button.new()
+		button.text = "%s (%s)" % [member.title, ", ".join(member.skills)]
+		button.tooltip_text = "%s leaves your crew for good" % member.title
+		button.pressed.connect(func() -> void:
+			_replace.hide()
+			replacement_chosen.emit(slot))
+		_replace_list.add_child(button)
+	var cancel := Button.new()
+	cancel.text = "Cancel"
+	cancel.pressed.connect(func() -> void:
+		_replace.hide()
+		replacement_cancelled.emit())
+	_replace_list.add_child(cancel)
+	_replace.show()
+
+
+func _build_replace_popup() -> void:
+	_replace.name = "ReplaceCrew"
+	_replace.theme_type_variation = &"Backdrop"
+	_replace.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+	_replace.visible = false
+	var window := PanelContainer.new()
+	window.name = "Window"
+	var style := Palette.box(Palette.HULL, Palette.SIGNAL, 8)
+	style.set_content_margin_all(14)
+	window.add_theme_stylebox_override(&"panel", style)
+	window.set_anchors_preset(Control.PRESET_CENTER)
+	window.grow_horizontal = Control.GROW_DIRECTION_BOTH
+	window.grow_vertical = Control.GROW_DIRECTION_BOTH
+	window.custom_minimum_size.x = 260
+	_replace_list.add_theme_constant_override(&"separation", 6)
+	window.add_child(_replace_list)
+	_replace.add_child(window)
+	add_child(_replace)
 
 
 func show_smuggling(encounter: Smuggling.Encounter) -> void:
