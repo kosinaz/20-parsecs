@@ -43,6 +43,9 @@ func _ready() -> void:
 	_setup_cards()
 	_connect_signals()
 	player.add_money(STARTING_MONEY)
+	var skin := UiSkin.new()
+	add_child(skin)
+	skin.setup(self)
 	_start_planning()
 
 
@@ -213,7 +216,7 @@ func refresh() -> void:
 	for offer: UsedShip in _used_ships:
 		offer.visible = offer.ship.buy > loadout.ship_data().buy
 		offer.refresh(self)
-	var dim := Color.WHITE if phase == Phase.ACTION else Color.DIM_GRAY
+	var dim := Color.WHITE if phase == Phase.ACTION else Color(0.72, 0.72, 0.78)
 	for row: CanvasItem in [%Market, %CharacterSlots, %ShipSlots]:
 		row.modulate = dim
 	_update_hud()
@@ -222,7 +225,7 @@ func refresh() -> void:
 func _update_hud() -> void:
 	%Money.text = "Money: %dK" % player.money
 	var fame := total_fame()
-	%Fame.text = "Fame: %dF" % fame
+	%Fame.text = "Fame: %d/%d" % [fame, FAME_TO_WIN]
 	var reputations: PackedStringArray = ["Reputations:"]
 	var patrol_lines: PackedStringArray = ["Patrols:"]
 	for faction in Factions.ALL:
@@ -298,6 +301,25 @@ func price(card: CardData) -> int:
 			return USED_YARD_FEE
 		return maxi(card.buy - loadout.ship_data().buy - loadout.discount(), 0)
 	return maxi(card.buy - loadout.discount(), 0)
+
+
+## Why the card cannot be bought right now, for the button's tooltip.
+func block_reason(card: CardData) -> String:
+	if phase != Phase.ACTION:
+		return "Available during the action step"
+	if not board.player_space.is_planet():
+		return "Land on a planet to trade"
+	if acted:
+		return "Already bought a card this turn"
+	if can_acquire(card):
+		return ""
+	if (card is JobData or card is CargoData) and card.destination == board.player_space.planet_name:
+		return "This is already its destination"
+	if not card is BountyData and not card is JobData and player.money < price(card):
+		return "Not enough money"
+	if card is ShipData and card.used_yard:
+		return "No affordable used ship"
+	return "No free slot"
 
 
 func can_acquire(card: CardData) -> bool:

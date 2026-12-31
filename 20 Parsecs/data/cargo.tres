@@ -1,8 +1,8 @@
-[gd_resource type="Resource" script_class="CardList" format=3]
+[gd_resource type="Resource" script_class="CardList" format=3 uid="uid://bs4tj55pxoavh"]
 
-[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_04gwi"]
-[ext_resource type="Script" path="res://game/data/cargo_data.gd" id="2_n2qxa"]
-[ext_resource type="Script" path="res://game/data/card_list.gd" id="3_24kd7"]
+[ext_resource type="Script" uid="uid://br0wj8gks3u1f" path="res://game/data/card_data.gd" id="1_04gwi"]
+[ext_resource type="Script" uid="uid://cbph7m6flp6hg" path="res://game/data/cargo_data.gd" id="2_n2qxa"]
+[ext_resource type="Script" uid="uid://cqgk170fekt7i" path="res://game/data/card_list.gd" id="3_24kd7"]
 
 [sub_resource type="Resource" id="Resource_rfq33"]
 script = ExtResource("2_n2qxa")
@@ -89,8 +89,8 @@ patrol_move = 3
 [sub_resource type="Resource" id="Resource_7mrp4"]
 script = ExtResource("2_n2qxa")
 special = 3
-title = "smuggling compartment"
 id = &"smuggling_compartment"
+title = "smuggling compartment"
 buy = 2
 
 [resource]

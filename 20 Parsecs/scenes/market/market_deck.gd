@@ -33,6 +33,9 @@ func refresh(active: bool, game: Game) -> void:
 	var card := deck.front()
 	_skip.disabled = not active or card == null or game.acted or game.skipped
 	_buy.disabled = not active or card == null or game.acted or not game.can_acquire(card)
+	if card:
+		var reason := game.block_reason(card)
+		_buy.tooltip_text = reason if reason else "Buy this card"
 	# Contracts are free and their button shows only an icon.
 	if card == null or card is BountyData or card is JobData:
 		return

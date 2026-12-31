@@ -1,8 +1,8 @@
-[gd_resource type="Resource" script_class="CardList" format=3]
+[gd_resource type="Resource" script_class="CardList" format=3 uid="uid://dow6135nbbpct"]
 
-[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_qirwa"]
-[ext_resource type="Script" path="res://game/data/bounty_data.gd" id="2_byqpf"]
-[ext_resource type="Script" path="res://game/data/card_list.gd" id="3_imc80"]
+[ext_resource type="Script" uid="uid://br0wj8gks3u1f" path="res://game/data/card_data.gd" id="1_qirwa"]
+[ext_resource type="Script" uid="uid://bd6g2oqpswbf3" path="res://game/data/bounty_data.gd" id="2_byqpf"]
+[ext_resource type="Script" uid="uid://cqgk170fekt7i" path="res://game/data/card_list.gd" id="3_imc80"]
 
 [sub_resource type="Resource" id="Resource_48ukd"]
 script = ExtResource("2_byqpf")
@@ -14,8 +14,8 @@ deliver_reward = 8
 deliver_fame = 2
 rep_gained = "D"
 rep_lost = "C"
-title = "Nad"
 id = &"nad"
+title = "Nad"
 patrol = "C"
 patrol_move = 4
 
@@ -29,8 +29,8 @@ kill_fame = 1
 destination = "Ganal"
 deliver_reward = 8
 deliver_fame = 2
-title = "Keh"
 id = &"keh"
+title = "Keh"
 
 [sub_resource type="Resource" id="Resource_01ktb"]
 script = ExtResource("2_byqpf")
@@ -43,8 +43,8 @@ deliver_reward = 9
 deliver_fame = 2
 rep_gained = "B"
 rep_lost = "A"
-title = "Ode"
 id = &"ode"
+title = "Ode"
 patrol = "A"
 patrol_move = 4
 
@@ -57,8 +57,8 @@ kill_fame = 1
 destination = "Fatat"
 deliver_reward = 10
 deliver_fame = 2
-title = "Mol"
 id = &"mol"
+title = "Mol"
 patrol = "C"
 patrol_move = 3
 
@@ -71,8 +71,8 @@ kill_fame = 2
 destination = "Inab"
 deliver_reward = 15
 deliver_fame = 2
-title = "Ata"
 id = &"ata"
+title = "Ata"
 
 [sub_resource type="Resource" id="Resource_gy0e2"]
 script = ExtResource("2_byqpf")
@@ -86,8 +86,8 @@ deliver_reward = 15
 deliver_fame = 2
 rep_gained = "C"
 rep_lost = "D"
-title = "All"
 id = &"all"
+title = "All"
 patrol = "C"
 patrol_move = 3
 
@@ -101,8 +101,8 @@ destination = "Jakaf"
 deliver_reward = 16
 deliver_fame = 2
 rep_lost = "B"
-title = "Jom"
 id = &"jom"
+title = "Jom"
 patrol = "B"
 patrol_move = 4
 
@@ -115,8 +115,8 @@ kill_fame = 2
 destination = "Jakaf"
 deliver_reward = 18
 deliver_fame = 2
-title = "Acc"
 id = &"acc"
+title = "Acc"
 
 [sub_resource type="Resource" id="Resource_ljrwy"]
 script = ExtResource("2_byqpf")
@@ -128,8 +128,8 @@ destination = "Clot"
 deliver_reward = 17
 deliver_fame = 2
 rep_gained = "C"
-title = "Are"
 id = &"are"
+title = "Are"
 patrol = "D"
 patrol_move = 4
 

@@ -1,13 +1,13 @@
-[gd_resource type="Resource" script_class="CardList" format=3]
+[gd_resource type="Resource" script_class="CardList" format=3 uid="uid://dmv1toekn0jr5"]
 
-[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_ow42d"]
-[ext_resource type="Script" path="res://game/data/item_data.gd" id="2_bl6ia"]
-[ext_resource type="Script" path="res://game/data/card_list.gd" id="3_f0ikw"]
+[ext_resource type="Script" uid="uid://br0wj8gks3u1f" path="res://game/data/card_data.gd" id="1_ow42d"]
+[ext_resource type="Script" uid="uid://mpxl02d6wdxu" path="res://game/data/item_data.gd" id="2_bl6ia"]
+[ext_resource type="Script" uid="uid://cqgk170fekt7i" path="res://game/data/card_list.gd" id="3_f0ikw"]
 
 [sub_resource type="Resource" id="Resource_1qw0b"]
 script = ExtResource("2_bl6ia")
-title = "targeting computer"
 id = &"targeting_computer"
+title = "targeting computer"
 buy = 2
 patrol = "D"
 patrol_move = 3
@@ -17,8 +17,8 @@ Once per ship combat, reroll your blanks."
 [sub_resource type="Resource" id="Resource_otgjq"]
 script = ExtResource("2_bl6ia")
 attack = 1
-title = "quad laser"
 id = &"quad_laser"
+title = "quad laser"
 buy = 2
 patrol = "C"
 patrol_move = 3
@@ -28,8 +28,8 @@ Gain 1 ship attack."
 [sub_resource type="Resource" id="Resource_dcly1"]
 script = ExtResource("2_bl6ia")
 speed = 1
-title = "nav computer"
 id = &"nav_computer"
+title = "nav computer"
 buy = 3
 help = "Mod
 Gain 1 speed."
@@ -37,8 +37,8 @@ Gain 1 speed."
 [sub_resource type="Resource" id="Resource_5g052"]
 script = ExtResource("2_bl6ia")
 armor = 1
-title = "shield upgrade"
 id = &"shield_upgrade"
+title = "shield upgrade"
 buy = 3
 help = "Mod
 Gain 1 ship armor. Recover 1 ship damage during the action step."
@@ -46,16 +46,16 @@ Gain 1 ship armor. Recover 1 ship damage during the action step."
 [sub_resource type="Resource" id="Resource_gdc12"]
 script = ExtResource("2_bl6ia")
 armor = 1
-title = "maneuvering thrusters"
 id = &"maneuvering_thrusters"
+title = "maneuvering thrusters"
 buy = 5
 help = "Mod
 Gain 1 ship armor. In ship combat, if you have tactics, your enemy will have -1 ship attack."
 
 [sub_resource type="Resource" id="Resource_mo2s7"]
 script = ExtResource("2_bl6ia")
-title = "ion cannon"
 id = &"ion_cannon"
+title = "ion cannon"
 buy = 5
 patrol = "A"
 patrol_move = 3
@@ -64,8 +64,8 @@ In ship combat, cancel an enemy hit. If you have tactics, cancel an enemy crit i
 
 [sub_resource type="Resource" id="Resource_a4hdb"]
 script = ExtResource("2_bl6ia")
-title = "autoblaster"
 id = &"autoblaster"
+title = "autoblaster"
 buy = 7
 patrol = "B"
 patrol_move = 3
@@ -76,8 +76,8 @@ In ship combat, turn 2 focus to hit. If you have tactics, turn 1 focus to crit i
 script = ExtResource("2_bl6ia")
 is_gear = true
 attack = 1
-title = "blaster pistol"
 id = &"blaster_pistol"
+title = "blaster pistol"
 buy = 3
 patrol = "B"
 patrol_move = 3
@@ -89,8 +89,8 @@ script = ExtResource("2_bl6ia")
 is_gear = true
 is_armor = true
 armor = 2
-title = "armored vest"
 id = &"armored_vest"
+title = "armored vest"
 buy = 3
 patrol = "C"
 patrol_move = 3
@@ -100,8 +100,8 @@ Gain 2 ground armor. You can wear only 1 armor item."
 [sub_resource type="Resource" id="Resource_408uq"]
 script = ExtResource("2_bl6ia")
 is_gear = true
-title = "vibroknife"
 id = &"vibroknife"
+title = "vibroknife"
 buy = 4
 patrol = "B"
 patrol_move = 4
@@ -112,8 +112,8 @@ In ground combat, turn 1 focus to hit. If you have stealth or strength, gain 1 g
 script = ExtResource("2_bl6ia")
 is_gear = true
 attack = 1
-title = "blaster rifle"
 id = &"blaster_rifle"
+title = "blaster rifle"
 buy = 5
 patrol = "D"
 patrol_move = 4
@@ -124,8 +124,8 @@ Gain 1 ground attack. If you win a ground combat, suffer at most 2 damage."
 script = ExtResource("2_bl6ia")
 is_gear = true
 attack = 1
-title = "vibroax"
 id = &"vibroax"
+title = "vibroax"
 buy = 6
 patrol = "A"
 patrol_move = 3
@@ -135,8 +135,8 @@ Gain 1 ground attack. In ground combat, if you have strength, turn 1 focus to cr
 [sub_resource type="Resource" id="Resource_eh8b8"]
 script = ExtResource("2_bl6ia")
 is_gear = true
-title = "jetpack"
 id = &"jetpack"
+title = "jetpack"
 buy = 6
 patrol = "A"
 patrol_move = 4
@@ -147,8 +147,8 @@ In ground combat, cancel 1 enemy hit. If you have tactics, cancel 1 enemy crit i
 script = ExtResource("2_bl6ia")
 is_gear = true
 attack = 2
-title = "grenade"
 id = &"grenade"
+title = "grenade"
 buy = 8
 patrol = "D"
 patrol_move = 3
@@ -160,8 +160,8 @@ script = ExtResource("2_bl6ia")
 is_gear = true
 is_armor = true
 armor = 2
-title = "plastoid armor"
 id = &"plastoid_armor"
+title = "plastoid armor"
 buy = 8
 patrol = "C"
 patrol_move = 4

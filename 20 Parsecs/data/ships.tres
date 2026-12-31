@@ -1,8 +1,8 @@
-[gd_resource type="Resource" script_class="CardList" format=3]
+[gd_resource type="Resource" script_class="CardList" format=3 uid="uid://car18c2wl3lnn"]
 
-[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_n4st6"]
-[ext_resource type="Script" path="res://game/data/ship_data.gd" id="2_6d68s"]
-[ext_resource type="Script" path="res://game/data/card_list.gd" id="3_d5kam"]
+[ext_resource type="Script" uid="uid://br0wj8gks3u1f" path="res://game/data/card_data.gd" id="1_n4st6"]
+[ext_resource type="Script" uid="uid://clt1hvd2r35li" path="res://game/data/ship_data.gd" id="2_6d68s"]
+[ext_resource type="Script" uid="uid://cqgk170fekt7i" path="res://game/data/card_list.gd" id="3_d5kam"]
 
 [sub_resource type="Resource" id="Resource_p18d3"]
 script = ExtResource("2_6d68s")
@@ -11,8 +11,8 @@ attack = 3
 armor = 4
 mods = 1
 crew = 2
-title = "Freighter"
 id = &"freighter"
+title = "Freighter"
 buy = 5
 
 [sub_resource type="Resource" id="Resource_2q70o"]
@@ -22,8 +22,8 @@ attack = 2
 armor = 5
 cargo_mods = 1
 crew = 2
-title = "Hauler"
 id = &"hauler"
+title = "Hauler"
 buy = 5
 
 [sub_resource type="Resource" id="Resource_oinnb"]
@@ -33,8 +33,8 @@ attack = 3
 armor = 5
 cargo_mods = 1
 crew = 3
-title = "Lifter"
 id = &"lifter"
+title = "Lifter"
 buy = 10
 
 [sub_resource type="Resource" id="Resource_a82ys"]
@@ -44,8 +44,8 @@ attack = 4
 armor = 5
 mods = 1
 crew = 2
-title = "Pursuiter"
 id = &"pursuiter"
+title = "Pursuiter"
 buy = 10
 
 [sub_resource type="Resource" id="Resource_3rfyj"]
@@ -56,8 +56,8 @@ armor = 5
 cargo = 2
 cargo_mods = 1
 crew = 3
-title = "Freighter2"
 id = &"freighter2"
+title = "Freighter2"
 buy = 15
 
 [sub_resource type="Resource" id="Resource_ipjrm"]
@@ -68,8 +68,8 @@ armor = 5
 cargo_mods = 1
 mods = 1
 crew = 2
-title = "Fighter2"
 id = &"fighter2"
+title = "Fighter2"
 buy = 15
 
 [sub_resource type="Resource" id="Resource_44nmo"]
@@ -80,8 +80,8 @@ armor = 6
 cargo_mods = 1
 mods = 1
 crew = 2
-title = "Patroler"
 id = &"patroler"
+title = "Patroler"
 buy = 20
 
 [sub_resource type="Resource" id="Resource_rl4wt"]
@@ -92,8 +92,8 @@ armor = 5
 cargo_mods = 1
 mods = 1
 crew = 3
-title = "Freighter3"
 id = &"freighter3"
+title = "Freighter3"
 buy = 20
 
 [sub_resource type="Resource" id="Resource_srwjt"]

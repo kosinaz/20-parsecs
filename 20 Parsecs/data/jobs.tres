@@ -1,8 +1,8 @@
-[gd_resource type="Resource" script_class="CardList" format=3]
+[gd_resource type="Resource" script_class="CardList" format=3 uid="uid://dtqn2r0k5iv3v"]
 
-[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_iohyi"]
-[ext_resource type="Script" path="res://game/data/job_data.gd" id="2_3tjdm"]
-[ext_resource type="Script" path="res://game/data/card_list.gd" id="3_sj4dm"]
+[ext_resource type="Script" uid="uid://br0wj8gks3u1f" path="res://game/data/card_data.gd" id="1_iohyi"]
+[ext_resource type="Script" uid="uid://bjmv3uwyy6263" path="res://game/data/job_data.gd" id="2_3tjdm"]
+[ext_resource type="Script" uid="uid://cqgk170fekt7i" path="res://game/data/card_list.gd" id="3_sj4dm"]
 
 [sub_resource type="Resource" id="Resource_h1ids"]
 script = ExtResource("2_3tjdm")
@@ -12,8 +12,8 @@ reward = 5
 rep_gained = "A"
 overclock_rep_lost = "B"
 overclock_fame = 1
-title = "Ahut Favor"
 id = &"ahut_favor"
+title = "Ahut Favor"
 patrol = "A"
 patrol_move = 4
 
@@ -25,8 +25,8 @@ reward = 5
 rep_gained = "B"
 overclock_rep_lost = "A"
 overclock_fame = 1
-title = "Basyn Favor"
 id = &"basyn_favor"
+title = "Basyn Favor"
 patrol = "B"
 patrol_move = 4
 
@@ -38,8 +38,8 @@ reward = 5
 rep_gained = "C"
 overclock_rep_lost = "D"
 overclock_fame = 1
-title = "Cimp Favor"
 id = &"cimp_favor"
+title = "Cimp Favor"
 patrol = "C"
 patrol_move = 4
 
@@ -51,8 +51,8 @@ reward = 5
 rep_gained = "D"
 overclock_rep_lost = "C"
 overclock_fame = 1
-title = "Dreb Favor"
 id = &"dreb_favor"
+title = "Dreb Favor"
 patrol = "D"
 patrol_move = 4
 
@@ -62,8 +62,8 @@ skills = PackedStringArray("influence", "strength", "tactics", "knowledge", "pil
 destination = "Ekes"
 reward = 10
 fame = 2
-title = "Ekes Run"
 id = &"ekes_run"
+title = "Ekes Run"
 patrol = "D"
 patrol_move = 3
 
@@ -73,8 +73,8 @@ skills = PackedStringArray("knowledge", "tactics", "influence", "stealth", "stre
 destination = "Inab"
 reward = 15
 fame = 1
-title = "Jewel Heist"
 id = &"jewel_heist"
+title = "Jewel Heist"
 patrol = "C"
 patrol_move = 3
 
@@ -83,8 +83,8 @@ script = ExtResource("2_3tjdm")
 skills = PackedStringArray("influence", "tech", "strength")
 destination = "Acan"
 reward = 15
-title = "Casino Heist"
 id = &"casino_heist"
+title = "Casino Heist"
 patrol = "D"
 patrol_move = 3
 
@@ -95,8 +95,8 @@ destination = "Ekes"
 reward = 8
 fame = 1
 rep_lost = "B"
-title = "Mine Rescue"
 id = &"mine_rescue"
+title = "Mine Rescue"
 patrol = "B"
 patrol_move = 3
 
@@ -107,8 +107,8 @@ destination = "Jakaf"
 reward = 5
 fame = 2
 rep_gained = "A"
-title = "Freighter Hijack"
 id = &"freighter_hijack"
+title = "Freighter Hijack"
 patrol = "B"
 patrol_move = 3
 
@@ -118,8 +118,8 @@ skills = PackedStringArray("influence", "knowledge", "tactics")
 destination = "Katak"
 reward = 5
 fame = 1
-title = "Spy Hunt"
 id = &"spy_hunt"
+title = "Spy Hunt"
 patrol = "A"
 patrol_move = 3
 
@@ -129,8 +129,8 @@ skills = PackedStringArray("knowledge", "stealth", "tactics")
 destination = "Damon"
 reward = 5
 fame = 1
-title = "Temple Raid"
 id = &"temple_raid"
+title = "Temple Raid"
 patrol = "C"
 patrol_move = 3
 
@@ -141,8 +141,8 @@ destination = "Fatat"
 reward = 10
 fame = 1
 rep_lost = "A"
-title = "Stash Raid"
 id = &"stash_raid"
+title = "Stash Raid"
 patrol = "A"
 patrol_move = 3
 

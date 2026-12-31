@@ -5,13 +5,15 @@ extends Node2D
 signal space_pressed(space: Space)
 signal contact_pressed(space: Space, index: int)
 
-const LINK_COLOR := Color.DARK_SLATE_BLUE
+const LINK_COLOR := Palette.EDGE
 
 var player_space: Space
 var patrols: Dictionary[String, Patrol] = {}
 
 var _spaces: Dictionary[int, Space] = {}
 var _astar := AStar2D.new()
+var _reachable: Array[Space] = []
+var _stars := PackedVector2Array()
 
 @onready var _player_token: Sprite2D = %Player
 
@@ -29,15 +31,25 @@ func _ready() -> void:
 		var patrol: Patrol = get_node("%Patrol" + faction)
 		patrols[faction] = patrol
 		patrol.place(_home(patrol))
+	var random := RandomNumberGenerator.new()
+	random.seed = 20
+	for i in 160:
+		_stars.append(Vector2(random.randf() * 1024.0, random.randf() * 576.0))
 	move_player(_spaces[3])
 	queue_redraw()
 
 
 func _draw() -> void:
+	for i in _stars.size():
+		draw_circle(to_local(_stars[i]), 0.9 if i % 7 == 0 else 0.5, Color(Palette.TEXT, 0.45), true, -1.0, true)
 	for id in _astar.get_point_ids():
 		for other in _astar.get_point_connections(id):
 			if other < id:
-				draw_line(_spaces[id].position, _spaces[other].position, LINK_COLOR, 2)
+				draw_line(_spaces[id].position, _spaces[other].position, LINK_COLOR, 2, true)
+	for space in _reachable:
+		var radius := 24.0 if space.is_planet() else 7.0
+		draw_circle(space.position, radius, Color(Palette.SIGNAL, 0.18), true, -1.0, true)
+		draw_circle(space.position, radius, Palette.SIGNAL, false, 1.5, true)
 
 
 func move_player(space: Space) -> void:
@@ -70,6 +82,8 @@ func reachable(steps: int, blockers: Array) -> Array[Space]:
 
 
 func show_moves(spaces: Array[Space]) -> void:
+	_reachable = spaces
+	queue_redraw()
 	for space: Space in _spaces.values():
 		space.set_reachable(space in spaces)
 	for patrol: Patrol in patrols.values():
