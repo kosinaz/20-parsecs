@@ -111,6 +111,8 @@ planet_name = "Acan"
 
 [node name="Button" parent="Board/Space3" index="0"]
 anchors_preset = 8
+grow_horizontal = 2
+grow_vertical = 2
 texture_normal = ExtResource("15")
 texture_disabled = ExtResource("17")
 
@@ -118,12 +120,17 @@ texture_disabled = ExtResource("17")
 visible = true
 anchors_preset = 5
 offset_left = -16.0
+offset_top = 0.0
 offset_right = 15.0
+offset_bottom = 14.0
+grow_horizontal = 2
 text = "Acan"
 
 [node name="Contact1" parent="Board/Space3" index="2"]
 visible = true
 anchors_preset = 8
+offset_top = -9.5
+offset_bottom = 9.5
 icon = ExtResource("48")
 
 [node name="Contact2" parent="Board/Space3" index="3"]
@@ -143,16 +150,23 @@ planet_name = "Bord"
 
 [node name="Button" parent="Board/Space5" index="0"]
 anchors_preset = 8
+grow_horizontal = 2
+grow_vertical = 2
 texture_normal = ExtResource("7")
 texture_disabled = ExtResource("8")
 
 [node name="Label" parent="Board/Space5" index="1"]
 visible = true
 anchors_preset = 5
+offset_top = 0.0
+offset_bottom = 14.0
+grow_horizontal = 2
 
 [node name="Contact1" parent="Board/Space5" index="2"]
 visible = true
 anchors_preset = 8
+offset_top = -9.5
+offset_bottom = 9.5
 
 [node name="Contact2" parent="Board/Space5" index="3"]
 visible = true
@@ -179,6 +193,8 @@ planet_name = "Clot"
 
 [node name="Button" parent="Board/Space9" index="0"]
 anchors_preset = 8
+grow_horizontal = 2
+grow_vertical = 2
 texture_normal = ExtResource("6")
 texture_disabled = ExtResource("5")
 
@@ -186,11 +202,16 @@ texture_disabled = ExtResource("5")
 visible = true
 anchors_preset = 5
 offset_left = -19.0
+offset_top = 0.0
+offset_bottom = 14.0
+grow_horizontal = 2
 text = "[img]res://images/patrol-c-icon.png[/img][valign px=2] Clot[/valign]"
 
 [node name="Contact1" parent="Board/Space9" index="2"]
 visible = true
 anchors_preset = 8
+offset_top = -9.5
+offset_bottom = 9.5
 
 [node name="Contact2" parent="Board/Space9" index="3"]
 visible = true
@@ -205,6 +226,8 @@ planet_name = "Damon"
 
 [node name="Button" parent="Board/Space10" index="0"]
 anchors_preset = 8
+grow_horizontal = 2
+grow_vertical = 2
 texture_normal = ExtResource("16")
 texture_disabled = ExtResource("9")
 
@@ -212,12 +235,17 @@ texture_disabled = ExtResource("9")
 visible = true
 anchors_preset = 5
 offset_left = -29.0
+offset_top = 0.0
 offset_right = 28.0
+offset_bottom = 14.0
+grow_horizontal = 2
 text = "[img]res://images/patrol-d-icon.png[/img][valign px=2] Damon[/valign]"
 
 [node name="Contact1" parent="Board/Space10" index="2"]
 visible = true
 anchors_preset = 8
+offset_top = -9.5
+offset_bottom = 9.5
 icon = ExtResource("48")
 
 [node name="Contact2" parent="Board/Space10" index="3"]
@@ -239,14 +267,21 @@ hazard = true
 
 [node name="Button" parent="Board/Space13" index="0"]
 anchors_preset = 8
+grow_horizontal = 2
+grow_vertical = 2
 texture_normal = ExtResource("28")
 texture_disabled = ExtResource("27")
 
 [node name="Label" parent="Board/Space13" index="1"]
 anchors_preset = 5
+offset_top = 0.0
+offset_bottom = 14.0
+grow_horizontal = 2
 
 [node name="Contact1" parent="Board/Space13" index="2"]
 anchors_preset = 8
+offset_top = -9.5
+offset_bottom = 9.5
 
 [node name="Space14" parent="Board" unique_id=1384711403 instance=ExtResource("2")]
 unique_name_in_owner = true
@@ -257,6 +292,8 @@ planet_name = "Ekes"
 
 [node name="Button" parent="Board/Space14" index="0"]
 anchors_preset = 8
+grow_horizontal = 2
+grow_vertical = 2
 texture_normal = ExtResource("12")
 texture_disabled = ExtResource("10")
 
@@ -264,12 +301,17 @@ texture_disabled = ExtResource("10")
 visible = true
 anchors_preset = 5
 offset_left = -22.0
+offset_top = 0.0
 offset_right = 23.0
+offset_bottom = 14.0
+grow_horizontal = 2
 text = "[img]res://images/patrol-b-icon.png[/img][valign px=2] Ekes[/valign]"
 
 [node name="Contact1" parent="Board/Space14" index="2"]
 visible = true
 anchors_preset = 8
+offset_top = -9.5
+offset_bottom = 9.5
 icon = ExtResource("40")
 
 [node name="Contact2" parent="Board/Space14" index="3"]
@@ -326,6 +368,8 @@ path_weight = 0.5
 
 [node name="Button" parent="Board/Space25" index="0"]
 anchors_preset = 8
+grow_horizontal = 2
+grow_vertical = 2
 texture_normal = ExtResource("21")
 texture_disabled = ExtResource("23")
 
@@ -333,12 +377,17 @@ texture_disabled = ExtResource("23")
 visible = true
 anchors_preset = 5
 offset_left = -26.0
+offset_top = 0.0
 offset_right = 26.0
+offset_bottom = 14.0
+grow_horizontal = 2
 text = "[img]res://images/patrol-a-icon.png[/img][valign px=2] Fatat[/valign]"
 
 [node name="Contact1" parent="Board/Space25" index="2"]
 visible = true
 anchors_preset = 8
+offset_top = -9.5
+offset_bottom = 9.5
 
 [node name="Contact2" parent="Board/Space25" index="3"]
 visible = true
@@ -357,6 +406,8 @@ planet_name = "Ganal"
 
 [node name="Button" parent="Board/Space27" index="0"]
 anchors_preset = 8
+grow_horizontal = 2
+grow_vertical = 2
 texture_normal = ExtResource("24")
 texture_disabled = ExtResource("22")
 
@@ -364,12 +415,17 @@ texture_disabled = ExtResource("22")
 visible = true
 anchors_preset = 5
 offset_left = -25.0
+offset_top = 0.0
 offset_right = 26.0
+offset_bottom = 14.0
+grow_horizontal = 2
 text = "[img]res://images/patrol-a-icon.png[/img][valign px=2] Ganal[/valign]"
 
 [node name="Contact1" parent="Board/Space27" index="2"]
 visible = true
 anchors_preset = 8
+offset_top = -9.5
+offset_bottom = 9.5
 
 [node name="Contact2" parent="Board/Space27" index="3"]
 visible = true
@@ -397,17 +453,24 @@ planet_name = "Haryl"
 
 [node name="Button" parent="Board/Space31" index="0"]
 anchors_preset = 8
+grow_horizontal = 2
+grow_vertical = 2
 texture_normal = ExtResource("13")
 texture_disabled = ExtResource("11")
 
 [node name="Label" parent="Board/Space31" index="1"]
 visible = true
 anchors_preset = 5
+offset_top = 0.0
+offset_bottom = 14.0
+grow_horizontal = 2
 text = "[img]res://images/patrol-d-icon.png[/img][valign px=2] Haryl[/valign]"
 
 [node name="Contact1" parent="Board/Space31" index="2"]
 visible = true
 anchors_preset = 8
+offset_top = -9.5
+offset_bottom = 9.5
 icon = ExtResource("48")
 
 [node name="Contact2" parent="Board/Space31" index="3"]
@@ -447,6 +510,8 @@ planet_name = "Inab"
 
 [node name="Button" parent="Board/Space38" index="0"]
 anchors_preset = 8
+grow_horizontal = 2
+grow_vertical = 2
 texture_normal = ExtResource("19")
 texture_disabled = ExtResource("14")
 
@@ -454,12 +519,17 @@ texture_disabled = ExtResource("14")
 visible = true
 anchors_preset = 5
 offset_left = -21.0
+offset_top = 0.0
 offset_right = 22.0
+offset_bottom = 14.0
+grow_horizontal = 2
 text = "[img]res://images/patrol-c-icon.png[/img][valign px=2] Inab[/valign]"
 
 [node name="Contact1" parent="Board/Space38" index="2"]
 visible = true
 anchors_preset = 8
+offset_top = -9.5
+offset_bottom = 9.5
 
 [node name="Contact2" parent="Board/Space38" index="3"]
 visible = true
@@ -473,6 +543,8 @@ planet_name = "Jakaf"
 
 [node name="Button" parent="Board/Space39" index="0"]
 anchors_preset = 8
+grow_horizontal = 2
+grow_vertical = 2
 texture_normal = ExtResource("20")
 texture_disabled = ExtResource("25")
 
@@ -480,12 +552,17 @@ texture_disabled = ExtResource("25")
 visible = true
 anchors_preset = 5
 offset_left = -19.0
+offset_top = 0.0
 offset_right = 20.0
+offset_bottom = 14.0
+grow_horizontal = 2
 text = "Jakaf"
 
 [node name="Contact1" parent="Board/Space39" index="2"]
 visible = true
 anchors_preset = 8
+offset_top = -9.5
+offset_bottom = 9.5
 
 [node name="Contact2" parent="Board/Space39" index="3"]
 visible = true
@@ -507,6 +584,8 @@ planet_name = "Katak"
 
 [node name="Button" parent="Board/Space42" index="0"]
 anchors_preset = 8
+grow_horizontal = 2
+grow_vertical = 2
 texture_normal = ExtResource("18")
 texture_disabled = ExtResource("26")
 
@@ -514,12 +593,17 @@ texture_disabled = ExtResource("26")
 visible = true
 anchors_preset = 5
 offset_left = -18.0
+offset_top = 0.0
 offset_right = 19.0
+offset_bottom = 14.0
+grow_horizontal = 2
 text = "Katak"
 
 [node name="Contact1" parent="Board/Space42" index="2"]
 visible = true
 anchors_preset = 8
+offset_top = -9.5
+offset_bottom = 9.5
 icon = ExtResource("48")
 
 [node name="Contact2" parent="Board/Space42" index="3"]
@@ -892,13 +976,27 @@ layout_mode = 2
 
 [node name="Bg" parent="Dialogs/ShipSlots/CargoSlot3" index="0"]
 layout_mode = 0
+anchor_left = 0.0
+anchor_top = 0.0
+anchor_right = 0.0
+anchor_bottom = 0.0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 96.0
+offset_bottom = 96.0
 
 [node name="DeckType" parent="Dialogs/ShipSlots/CargoSlot3" index="1"]
 layout_mode = 0
+offset_left = 0.0
+offset_top = 0.0
+offset_right = 12.0
+offset_bottom = 12.0
 texture = ExtResource("54")
 
 [node name="MarginContainer" parent="Dialogs/ShipSlots/CargoSlot3" index="2"]
 layout_mode = 0
+anchor_right = 0.0
+anchor_bottom = 0.0
 
 [node name="VBoxContainer" parent="Dialogs/ShipSlots/CargoSlot3/MarginContainer" index="0"]
 layout_mode = 2
