@@ -11,6 +11,13 @@ const TEXT := Color("e8eeff")
 const MUTED := Color("5d6a8a")
 
 
+## Colour for owning a skill [param ranks] times.
+static func skill_color(ranks: int) -> Color:
+	if ranks <= 0:
+		return DANGER
+	return CREDIT if ranks == 1 else Color("5dffa0")
+
+
 static func box(fill: Color, border: Color, radius := 5, width := 1) -> StyleBoxFlat:
 	var style := StyleBoxFlat.new()
 	style.bg_color = fill

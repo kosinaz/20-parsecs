@@ -5,10 +5,13 @@ extends Button
 
 const MARKET_SHIFT := Vector2(0, -158)
 ## Button positions, relative to the screen centre.
-const CLOSED_AT := Vector2(-182, 254)
+const CLOSED_AT := Vector2(-262, 254)
 ## Reputation sits after the health readout; inside the panel while it is open.
-const REPUTATION_CLOSED_AT := Vector2(44, 254)
+const REPUTATION_CLOSED_AT := Vector2(-36, 254)
 const REPUTATION_OPEN_AT := Vector2(-446, 18)
+const SKILLS_CLOSED_AT := Vector2(110, 254)
+const SKILLS_OPEN_AT := Vector2(-446, 48)
+const SKILLS := ["influence", "knowledge", "piloting", "stealth", "strength", "tactics", "tech"]
 const OPEN_AT := Vector2(346, 18)
 
 var is_open := false
@@ -16,6 +19,9 @@ var is_open := false
 var _summary := ""
 var _reputation := PanelContainer.new()
 var _values: Array[Label] = []
+var _skills := PanelContainer.new()
+var _skill_row := HBoxContainer.new()
+var _skill_key := ""
 var _hurt := false
 var _movers: Array[Control] = []
 var _home: Array[Vector2] = []
@@ -28,6 +34,7 @@ func _ready() -> void:
 	for mover in _movers:
 		_home.append(Vector2(mover.offset_left, mover.offset_top))
 	pressed.connect(func() -> void: set_open(not is_open))
+	_build_skills()
 	_build_reputation()
 	set_open(false, false)
 
@@ -40,6 +47,7 @@ func set_open(open: bool, animate := true) -> void:
 	_relabel()
 	_move_to(OPEN_AT if open else CLOSED_AT, self)
 	_move_to(REPUTATION_OPEN_AT if open else REPUTATION_CLOSED_AT, _reputation)
+	_move_to(SKILLS_OPEN_AT if open else SKILLS_CLOSED_AT, _skills)
 	if _tween:
 		_tween.kill()
 	if animate and changed:
@@ -75,6 +83,57 @@ func update_reputation(player: PlayerState) -> void:
 		if value != 0:
 			color = Color("5dffa0") if value > 0 else Palette.DANGER
 		label.add_theme_color_override(&"font_color", color)
+
+
+## Lists the skills of your character and crew, with how often you have each.
+func update_skills(loadout: Loadout) -> void:
+	var ranks: Array = SKILLS.map(func(s: String) -> int: return loadout.skill_ranks(s))
+	if str(ranks) == _skill_key:
+		return
+	_skill_key = str(ranks)
+	for child in _skill_row.get_children():
+		_skill_row.remove_child(child)
+		child.queue_free()
+	for i in SKILLS.size():
+		if ranks[i] == 0:
+			continue
+		var item := HBoxContainer.new()
+		item.add_theme_constant_override(&"separation", 1)
+		item.tooltip_text = "%s skill x%d" % [SKILLS[i].capitalize(), ranks[i]]
+		var icon := TextureRect.new()
+		var file: String = SKILLS[i] if SKILLS[i] in ["piloting", "stealth", "strength", "tactics"] else "skill-" + SKILLS[i]
+		icon.texture = load("res://images/%s.svg" % file)
+		icon.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+		icon.size_flags_vertical = Control.SIZE_SHRINK_CENTER
+		icon.mouse_filter = Control.MOUSE_FILTER_IGNORE
+		icon.modulate = Palette.skill_color(ranks[i])
+		item.add_child(icon)
+		if ranks[i] > 1:
+			var count := Label.new()
+			count.text = "x%d" % ranks[i]
+			count.add_theme_color_override(&"font_color", Palette.skill_color(ranks[i]))
+			item.add_child(count)
+		_skill_row.add_child(item)
+	_skills.visible = _skill_row.get_child_count() > 0
+	_skills.size = Vector2.ZERO
+
+
+func _build_skills() -> void:
+	_skills.theme_type_variation = &"HudPanel"
+	for side: StringName in [&"anchor_left", &"anchor_right", &"anchor_top", &"anchor_bottom"]:
+		_skills.set(side, 0.5)
+	_skills.custom_minimum_size = Vector2(0, 24)
+	_skill_row.alignment = BoxContainer.ALIGNMENT_CENTER
+	_skill_row.add_theme_constant_override(&"separation", 8)
+	var margin := MarginContainer.new()
+	margin.add_theme_constant_override(&"margin_left", 8)
+	margin.add_theme_constant_override(&"margin_right", 8)
+	margin.add_child(_skill_row)
+	_skills.add_child(margin)
+	var parent := get_parent()
+	(func() -> void:
+		parent.add_child(_skills)
+		parent.move_child(_skills, get_index() + 1)).call_deferred()
 
 
 func _build_reputation() -> void:

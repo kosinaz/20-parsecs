@@ -16,6 +16,8 @@ func _unhandled_key_input(event: InputEvent) -> void:
 	var key := event as InputEventKey
 	if not key.pressed or key.echo or not KEYS.has(key.keycode):
 		return
+	if _root.dice_overlay.visible:
+		return
 	# Popups are modal: no shortcuts while one is open.
 	for popup in _root.get_node("%Dialogs").get_children():
 		if popup.has_node("Window") and popup.visible:

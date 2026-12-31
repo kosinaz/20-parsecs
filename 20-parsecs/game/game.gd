@@ -33,6 +33,7 @@ var _contact := ""
 var _offer: Contacts.Offer
 var _won := false
 var juice := Juice.new()
+var dice_overlay := DiceOverlay.new()
 var _markers := Markers.new()
 var _last_money := -1
 var _last_fame := 0
@@ -54,6 +55,8 @@ func _ready() -> void:
 	_setup_hud()
 	add_child(juice)
 	juice.setup(self)
+	Dice.history.clear()
+	add_child(dice_overlay)
 	_start_planning()
 
 
@@ -286,6 +289,14 @@ func refresh() -> void:
 	for row: CanvasItem in [%Market, %CharacterSlots, %ShipSlots]:
 		row.modulate = dim
 	_update_hud()
+	_tint_job_skills()
+
+
+func _tint_job_skills() -> void:
+	for holder: Node in _markets + loadout.contracts:
+		for view in holder.find_children("*", "VBoxContainer", true, false):
+			if view.visible and view.has_method(&"tint_skills") and view.card:
+				view.tint_skills(loadout)
 
 
 func _update_hud() -> void:
@@ -294,6 +305,7 @@ func _update_hud() -> void:
 	var fame := total_fame()
 	%Fame.text = "Fame: %d/%d" % [fame, FAME_TO_WIN]
 	%LoadoutToggle.update_reputation(player)
+	%LoadoutToggle.update_skills(loadout)
 	if _last_money >= 0:
 		if player.money != _last_money:
 			juice.float_text(%Money.global_position + Vector2(20, 14), "%+dK" % (player.money - _last_money),
@@ -310,7 +322,7 @@ func _update_hud() -> void:
 # --- Rules shared with jobs, contacts and smuggling -------------------------
 
 func skill_test(skill: String) -> bool:
-	return Dice.skill_test(loadout.skill_ranks(skill))
+	return Dice.skill_test(loadout.skill_ranks(skill), skill)
 
 
 func hurt_character(amount: int) -> void:
@@ -523,7 +535,11 @@ func _deliver_cargo(slot: CardSlot) -> void:
 		loadout.discard(slot)
 		return
 	var face := Dice.roll()
-	if Smuggling.succeeds(face, loadout.cargo[2].visible):
+	var safe := Smuggling.succeeds(face, loadout.cargo[2].visible)
+	Dice.record("Smuggling run", [["You", [face]]],
+		PackedStringArray(["Needs a Hit%s" % (" or Blank (compartment)" if loadout.cargo[2].visible else "")]),
+		"Delivered" if safe else "Caught", safe)
+	if safe:
 		Smuggling.deliver(self, slot)
 		return
 	_skip_encounter = true

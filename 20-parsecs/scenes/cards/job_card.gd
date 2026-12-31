@@ -27,6 +27,12 @@ func _render() -> void:
 		get_node("%OCNegativeRepTexture").set("texture", Factions.icon(c.overclock_rep_lost))
 
 
+## Red: you lack the skill. Yellow: you have it once. Green: twice or more.
+func tint_skills(loadout: Loadout) -> void:
+	for icon: CanvasItem in get_node("%Skills").get_children():
+		icon.self_modulate = Palette.skill_color(loadout.skill_ranks(icon.name.to_lower()))
+
+
 func help_text() -> String:
 	var c := card as JobData
 	var rewards: PackedStringArray = []
