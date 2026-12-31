@@ -30,6 +30,14 @@ offset_bottom = 48.0
 texture = ExtResource("11")
 self_modulate = Color(1, 1, 1, 0)
 
+[node name="Tab" type="Panel" parent="."]
+offset_left = 1.0
+offset_top = 1.0
+offset_right = 27.0
+offset_bottom = 27.0
+mouse_filter = 2
+theme_type_variation = &"TypeTab"
+
 [node name="DeckType" type="TextureRect" parent="."]
 offset_left = 8.0
 offset_top = 8.0

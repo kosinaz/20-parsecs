@@ -280,6 +280,14 @@ corner_radius_top_right = 4
 corner_radius_bottom_right = 4
 corner_radius_bottom_left = 4
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_3n26i"]
+bg_color = Color(0.105882354, 0.15686275, 0.27058825, 1)
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.16862746, 0.23921569, 0.4, 1)
+corner_radius_top_left = 4
+corner_radius_bottom_right = 5
+
 [resource]
 default_font = ExtResource("1")
 default_font_size = 10
@@ -318,3 +326,5 @@ Label/colors/font_color = Color(0.9098039, 0.93333334, 1, 1)
 RichTextLabel/colors/default_color = Color(0.9098039, 0.93333334, 1, 1)
 TooltipLabel/colors/font_color = Color(0.9098039, 0.93333334, 1, 1)
 TooltipPanel/styles/panel = SubResource("StyleBoxFlat_1rmny")
+TypeTab/base_type = &"Panel"
+TypeTab/styles/panel = SubResource("StyleBoxFlat_3n26i")
