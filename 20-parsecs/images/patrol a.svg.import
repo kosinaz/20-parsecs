@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/patrol a.svg-f8368a283391ba490ec0bfdaf53b8faa
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

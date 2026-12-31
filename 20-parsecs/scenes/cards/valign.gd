@@ -2,7 +2,7 @@
 class_name RichTextVAlign extends RichTextEffect
 
 # Custom Effects: Array[1]: RichTextVAlign
-# [img]res://images/yes.png[/img][valign px=2] Deliver:[/valign]
+# [img]res://images/yes.svg[/img][valign px=2] Deliver:[/valign]
 
 var bbcode := "valign"
 

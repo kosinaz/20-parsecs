@@ -1,16 +1,16 @@
 [gd_scene format=3]
 
-[ext_resource type="Texture2D" path="res://images/ship-armor.png" id="2"]
-[ext_resource type="Texture2D" path="res://images/ship-attack.png" id="3"]
-[ext_resource type="Texture2D" path="res://images/speed.png" id="4"]
+[ext_resource type="Texture2D" path="res://images/ship-armor.svg" id="2"]
+[ext_resource type="Texture2D" path="res://images/ship-attack.svg" id="3"]
+[ext_resource type="Texture2D" path="res://images/speed.svg" id="4"]
 [ext_resource type="Script" path="res://scenes/cards/ship_card.gd" id="5"]
-[ext_resource type="Texture2D" path="res://images/cargo.png" id="6"]
-[ext_resource type="Texture2D" path="res://images/mod.png" id="8"]
-[ext_resource type="Texture2D" path="res://images/cargo-mod.png" id="9"]
-[ext_resource type="Texture2D" path="res://images/person.png" id="10"]
+[ext_resource type="Texture2D" path="res://images/cargo.svg" id="6"]
+[ext_resource type="Texture2D" path="res://images/mod.svg" id="8"]
+[ext_resource type="Texture2D" path="res://images/cargomod.svg" id="9"]
+[ext_resource type="Texture2D" path="res://images/person.svg" id="10"]
 [ext_resource type="Script" path="res://scenes/cards/valign.gd" id="11"]
-[ext_resource type="Texture2D" path="res://images/ship.png" id="17"]
-[ext_resource type="Texture2D" path="res://images/buy.png" id="21"]
+[ext_resource type="Texture2D" path="res://images/ship.svg" id="17"]
+[ext_resource type="Texture2D" path="res://images/buy.svg" id="21"]
 [ext_resource type="FontVariation" path="res://scenes/card_font.tres" id="card_font"]
 
 [sub_resource type="RichTextEffect" id="2"]
@@ -43,6 +43,7 @@ offset_right = 63.0
 offset_bottom = 19.0
 
 [node name="Icon" type="TextureRect" parent="Top/Type/Type"]
+texture_filter = 2
 size_flags_vertical = 0
 unique_name_in_owner = true
 offset_right = 12.0
@@ -71,14 +72,15 @@ size_flags_vertical = 3
 theme_override_constants/margin_top = 8
 
 [node name="Used" type="RichTextLabel" parent="Card"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_top = 8.0
 offset_right = 85.0
 offset_bottom = 101.0
 theme_override_font_sizes/normal_font_size = 10
 bbcode_enabled = true
-text = "[valign px=2]Buy any [/valign][img]res://images/ship.png[/img][valign px=2]
-Suffer 3[/valign][img]res://images/hit.png[/img]"
+text = "[valign px=2]Buy any [/valign][img]res://images/ship.svg[/img][valign px=2]
+Suffer 3[/valign][img]res://images/hit.svg[/img]"
 custom_effects = [SubResource("2")]
 
 [node name="Data" type="VBoxContainer" parent="Card"]
@@ -94,6 +96,7 @@ offset_right = 85.0
 offset_bottom = 12.0
 
 [node name="BuyIcon" type="TextureRect" parent="Card/Data/Buy"]
+texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
 texture = ExtResource("21")
@@ -141,6 +144,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer/Speed"]
+texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
 offset_bottom = 12.0
@@ -162,6 +166,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer/Attack"]
+texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
 offset_bottom = 12.0
@@ -183,6 +188,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer/Armor"]
+texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
 offset_bottom = 12.0
@@ -208,6 +214,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer2/Cargo"]
+texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
 offset_bottom = 12.0
@@ -230,6 +237,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer2/CargoModContainer"]
+texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
 offset_bottom = 12.0
@@ -252,6 +260,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer2/ModContainer"]
+texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
 offset_bottom = 12.0
@@ -277,6 +286,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer3/Crew"]
+texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
 offset_bottom = 12.0

@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/bounty-job.svg-6c80dfbda0054b228df65ff7c296e1
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/strength.svg-5860fb198c166cd692c659c2bb540c0a
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

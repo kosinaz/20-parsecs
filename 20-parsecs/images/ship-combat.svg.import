@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/ship-combat.svg-2476577d276d3c226dbf9b7056805
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

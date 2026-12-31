@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/ship-attack.svg-292ff78452abd0e33c819caee7cf0
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

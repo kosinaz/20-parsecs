@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/fame.svg-968bc84c4511aacb0ee1629f3f8aef71.dpi
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

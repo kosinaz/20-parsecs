@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/gear.svg-7054853f9b92e52f6307f09f5b66313c.dpi
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

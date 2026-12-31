@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/bounty.svg-9ce89d7a9a9db0b9ff3d4787b57b0f15.d
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

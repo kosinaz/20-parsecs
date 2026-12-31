@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/skill-tech.svg-74095303dc11600ba6c613275e75a0
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

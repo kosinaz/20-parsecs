@@ -1,18 +1,18 @@
 [gd_scene format=3]
 
-[ext_resource type="Texture2D" path="res://images/ground-attack.png" id="2"]
-[ext_resource type="Texture2D" path="res://images/person.png" id="3"]
-[ext_resource type="Texture2D" path="res://images/skill-piloting.png" id="4"]
+[ext_resource type="Texture2D" path="res://images/ground-attack.svg" id="2"]
+[ext_resource type="Texture2D" path="res://images/person.svg" id="3"]
+[ext_resource type="Texture2D" path="res://images/piloting.svg" id="4"]
 [ext_resource type="Script" path="res://scenes/cards/crew_card.gd" id="5"]
-[ext_resource type="Texture2D" path="res://images/skill-tech.png" id="6"]
-[ext_resource type="Texture2D" path="res://images/skill-knowledge.png" id="8"]
-[ext_resource type="Texture2D" path="res://images/skill-influence.png" id="9"]
-[ext_resource type="Texture2D" path="res://images/skill-stealth.png" id="10"]
-[ext_resource type="Texture2D" path="res://images/skill-strength.png" id="11"]
-[ext_resource type="Texture2D" path="res://images/ship-armor.png" id="12"]
-[ext_resource type="Texture2D" path="res://images/skill-tactics.png" id="14"]
-[ext_resource type="Texture2D" path="res://images/roll.png" id="16"]
-[ext_resource type="Texture2D" path="res://images/armor.png" id="18"]
+[ext_resource type="Texture2D" path="res://images/skill-tech.svg" id="6"]
+[ext_resource type="Texture2D" path="res://images/skill-knowledge.svg" id="8"]
+[ext_resource type="Texture2D" path="res://images/skill-influence.svg" id="9"]
+[ext_resource type="Texture2D" path="res://images/stealth.svg" id="10"]
+[ext_resource type="Texture2D" path="res://images/strength.svg" id="11"]
+[ext_resource type="Texture2D" path="res://images/ship-armor.svg" id="12"]
+[ext_resource type="Texture2D" path="res://images/tactics.svg" id="14"]
+[ext_resource type="Texture2D" path="res://images/roll.svg" id="16"]
+[ext_resource type="Texture2D" path="res://images/armor.svg" id="18"]
 [ext_resource type="FontVariation" path="res://scenes/card_font.tres" id="card_font"]
 
 [node name="CrewCard" type="VBoxContainer"]
@@ -42,6 +42,7 @@ offset_right = 63.0
 offset_bottom = 19.0
 
 [node name="Icon" type="TextureRect" parent="Top/Type/Type"]
+texture_filter = 2
 size_flags_vertical = 0
 unique_name_in_owner = true
 offset_right = 12.0
@@ -109,6 +110,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer/Mol"]
+texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
 offset_bottom = 12.0
@@ -130,6 +132,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer/Acc"]
+texture_filter = 2
 offset_left = 6.0
 offset_right = 18.0
 offset_bottom = 12.0
@@ -145,6 +148,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "2"
 
 [node name="Icon2" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer/Acc"]
+texture_filter = 2
 offset_left = 27.0
 offset_right = 39.0
 offset_bottom = 12.0
@@ -167,6 +171,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "2"
 
 [node name="Icon" type="TextureRect" parent="Card/Data/VBoxContainer/HBoxContainer/Dio"]
+texture_filter = 2
 offset_left = 8.0
 offset_right = 20.0
 offset_bottom = 12.0
@@ -179,6 +184,7 @@ offset_bottom = 28.0
 theme_override_constants/separation = 4
 
 [node name="Success" type="TextureRect" parent="Card/Data/VBoxContainer/Skills"]
+texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
 texture = ExtResource("16")
@@ -200,12 +206,14 @@ offset_bottom = 12.0
 theme_override_constants/separation = 0
 
 [node name="Influence" type="TextureRect" parent="Card/Data/VBoxContainer/Skills/Skills"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_right = 12.0
 offset_bottom = 12.0
 texture = ExtResource("9")
 
 [node name="Knowledge" type="TextureRect" parent="Card/Data/VBoxContainer/Skills/Skills"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_left = 12.0
 offset_right = 24.0
@@ -213,6 +221,7 @@ offset_bottom = 12.0
 texture = ExtResource("8")
 
 [node name="Piloting" type="TextureRect" parent="Card/Data/VBoxContainer/Skills/Skills"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_left = 24.0
 offset_right = 36.0
@@ -220,6 +229,7 @@ offset_bottom = 12.0
 texture = ExtResource("4")
 
 [node name="Stealth" type="TextureRect" parent="Card/Data/VBoxContainer/Skills/Skills"]
+texture_filter = 2
 unique_name_in_owner = true
 visible = false
 offset_left = 36.0
@@ -228,6 +238,7 @@ offset_bottom = 12.0
 texture = ExtResource("10")
 
 [node name="Strength" type="TextureRect" parent="Card/Data/VBoxContainer/Skills/Skills"]
+texture_filter = 2
 unique_name_in_owner = true
 visible = false
 offset_left = 36.0
@@ -236,6 +247,7 @@ offset_bottom = 12.0
 texture = ExtResource("11")
 
 [node name="Tactics" type="TextureRect" parent="Card/Data/VBoxContainer/Skills/Skills"]
+texture_filter = 2
 unique_name_in_owner = true
 visible = false
 offset_left = 36.0
@@ -244,6 +256,7 @@ offset_bottom = 12.0
 texture = ExtResource("14")
 
 [node name="Tech" type="TextureRect" parent="Card/Data/VBoxContainer/Skills/Skills"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_left = 36.0
 offset_right = 48.0

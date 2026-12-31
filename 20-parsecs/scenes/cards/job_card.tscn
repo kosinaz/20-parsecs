@@ -1,20 +1,20 @@
 [gd_scene format=3]
 
-[ext_resource type="Texture2D" path="res://images/job.png" id="2"]
-[ext_resource type="Texture2D" path="res://images/skill-influence.png" id="3"]
+[ext_resource type="Texture2D" path="res://images/job.svg" id="2"]
+[ext_resource type="Texture2D" path="res://images/skill-influence.svg" id="3"]
 [ext_resource type="Script" path="res://scenes/cards/job_card.gd" id="4"]
-[ext_resource type="Texture2D" path="res://images/skill-knowledge.png" id="5"]
-[ext_resource type="Texture2D" path="res://images/skill-piloting.png" id="6"]
-[ext_resource type="Texture2D" path="res://images/skill-tech.png" id="8"]
-[ext_resource type="Texture2D" path="res://images/patrol-c-icon.png" id="9"]
-[ext_resource type="Texture2D" path="res://images/roll.png" id="10"]
-[ext_resource type="Texture2D" path="res://images/skill-strength.png" id="11"]
-[ext_resource type="Texture2D" path="res://images/skill-stealth.png" id="12"]
-[ext_resource type="Texture2D" path="res://images/skill-tactics.png" id="13"]
-[ext_resource type="Texture2D" path="res://images/positive-rep-a.png" id="14"]
-[ext_resource type="Texture2D" path="res://images/yes.png" id="15"]
-[ext_resource type="Texture2D" path="res://images/fame.png" id="16"]
-[ext_resource type="Texture2D" path="res://images/to.png" id="17"]
+[ext_resource type="Texture2D" path="res://images/skill-knowledge.svg" id="5"]
+[ext_resource type="Texture2D" path="res://images/piloting.svg" id="6"]
+[ext_resource type="Texture2D" path="res://images/skill-tech.svg" id="8"]
+[ext_resource type="Texture2D" path="res://images/patrol c.svg" id="9"]
+[ext_resource type="Texture2D" path="res://images/roll.svg" id="10"]
+[ext_resource type="Texture2D" path="res://images/strength.svg" id="11"]
+[ext_resource type="Texture2D" path="res://images/stealth.svg" id="12"]
+[ext_resource type="Texture2D" path="res://images/tactics.svg" id="13"]
+[ext_resource type="Texture2D" path="res://images/positive-rep-a.svg" id="14"]
+[ext_resource type="Texture2D" path="res://images/yes.svg" id="15"]
+[ext_resource type="Texture2D" path="res://images/fame.svg" id="16"]
+[ext_resource type="Texture2D" path="res://images/to.svg" id="17"]
 [ext_resource type="FontVariation" path="res://scenes/card_font.tres" id="card_font"]
 
 [node name="JobCard" type="VBoxContainer"]
@@ -44,6 +44,7 @@ offset_right = 65.0
 offset_bottom = 19.0
 
 [node name="Icon" type="TextureRect" parent="Top/Type/Type"]
+texture_filter = 2
 size_flags_vertical = 0
 offset_right = 12.0
 offset_bottom = 15.0
@@ -93,6 +94,7 @@ offset_bottom = 26.0
 theme_override_constants/separation = 4
 
 [node name="Success" type="TextureRect" parent="Card/VBoxContainer/Skills"]
+texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
 texture = ExtResource("10")
@@ -114,12 +116,14 @@ offset_bottom = 12.0
 theme_override_constants/separation = 0
 
 [node name="Influence" type="TextureRect" parent="Card/VBoxContainer/Skills/Skills"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_right = 12.0
 offset_bottom = 12.0
 texture = ExtResource("3")
 
 [node name="Knowledge" type="TextureRect" parent="Card/VBoxContainer/Skills/Skills"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_left = 12.0
 offset_right = 24.0
@@ -127,6 +131,7 @@ offset_bottom = 12.0
 texture = ExtResource("5")
 
 [node name="Piloting" type="TextureRect" parent="Card/VBoxContainer/Skills/Skills"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_left = 24.0
 offset_right = 36.0
@@ -134,6 +139,7 @@ offset_bottom = 12.0
 texture = ExtResource("6")
 
 [node name="Stealth" type="TextureRect" parent="Card/VBoxContainer/Skills/Skills"]
+texture_filter = 2
 unique_name_in_owner = true
 visible = false
 offset_left = 36.0
@@ -142,6 +148,7 @@ offset_bottom = 12.0
 texture = ExtResource("12")
 
 [node name="Strength" type="TextureRect" parent="Card/VBoxContainer/Skills/Skills"]
+texture_filter = 2
 unique_name_in_owner = true
 visible = false
 offset_left = 36.0
@@ -150,6 +157,7 @@ offset_bottom = 12.0
 texture = ExtResource("11")
 
 [node name="Tactics" type="TextureRect" parent="Card/VBoxContainer/Skills/Skills"]
+texture_filter = 2
 unique_name_in_owner = true
 visible = false
 offset_left = 36.0
@@ -158,6 +166,7 @@ offset_bottom = 12.0
 texture = ExtResource("13")
 
 [node name="Tech" type="TextureRect" parent="Card/VBoxContainer/Skills/Skills"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_left = 36.0
 offset_right = 48.0
@@ -170,6 +179,7 @@ offset_right = 87.0
 offset_bottom = 40.0
 
 [node name="ToIcon" type="TextureRect" parent="Card/VBoxContainer/To"]
+texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
 texture = ExtResource("17")
@@ -199,6 +209,7 @@ offset_right = 87.0
 offset_bottom = 54.0
 
 [node name="Success" type="TextureRect" parent="Card/VBoxContainer/Deliver"]
+texture_filter = 2
 offset_right = 12.0
 offset_bottom = 12.0
 texture = ExtResource("15")
@@ -259,6 +270,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "2"
 
 [node name="FameTexture" type="TextureRect" parent="Card/VBoxContainer/Deliver/HBoxContainer/Fame"]
+texture_filter = 2
 offset_left = 7.0
 offset_right = 19.0
 offset_bottom = 12.0
@@ -281,6 +293,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="PositiveRepTexture" type="TextureRect" parent="Card/VBoxContainer/Deliver/HBoxContainer/PositiveRep"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_left = 5.0
 offset_right = 17.0
@@ -303,6 +316,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "-1"
 
 [node name="NegativeRepTexture" type="TextureRect" parent="Card/VBoxContainer/Deliver/HBoxContainer/NegativeRep"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_left = 10.0
 offset_right = 22.0
@@ -316,6 +330,7 @@ offset_right = 87.0
 offset_bottom = 68.0
 
 [node name="OCPositiveRepTexture" type="TextureRect" parent="Card/VBoxContainer/Overclock"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_right = 12.0
 offset_bottom = 12.0
@@ -350,6 +365,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "1"
 
 [node name="OCFameTexture" type="TextureRect" parent="Card/VBoxContainer/Overclock/HBoxContainer/OCFame"]
+texture_filter = 2
 offset_left = 5.0
 offset_right = 17.0
 offset_bottom = 12.0
@@ -370,6 +386,7 @@ theme_override_fonts/font = ExtResource("card_font")
 text = "-1"
 
 [node name="OCNegativeRepTexture" type="TextureRect" parent="Card/VBoxContainer/Overclock/HBoxContainer/OCNegativeRep"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_left = 10.0
 offset_right = 22.0

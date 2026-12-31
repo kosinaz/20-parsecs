@@ -65,9 +65,9 @@ func show_bounty_choice(bounty: BountyData) -> void:
 	var kind := "ship" if bounty.ship_combat else "ground"
 	%BountyLevel.texture = _person(bounty.level)
 	%BountyNameLabel.text = bounty.title
-	%CombatTexture.texture = load("res://images/%s-combat.png" % kind)
+	%CombatTexture.texture = load("res://images/%s-combat.svg" % kind)
 	%CombatLabel.text = "%s Combat" % kind.capitalize()
-	%AttackTexture.texture = load("res://images/%s-attack.png" % kind)
+	%AttackTexture.texture = load("res://images/%s-attack.svg" % kind)
 	%AttackLabel.text = "%s Attack" % kind.capitalize()
 	%AttackValue.text = str(bounty.attack)
 	%ContactPrompt.show()
@@ -157,7 +157,7 @@ func _on_smuggling_choice(index: int) -> void:
 
 
 func _person(level: int) -> Texture2D:
-	return load("res://images/person%d.png" % level)
+	return load("res://images/person%d.svg" % level)
 
 
 func _on_press(path: String, action: Callable) -> void:

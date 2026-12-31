@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/planning.svg-8e9169a4939d84f2116b9d5eeff5d406
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

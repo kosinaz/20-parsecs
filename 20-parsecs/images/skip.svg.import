@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/skip.svg-0d85c4229701799f4424260445c1bfdb.dpi
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

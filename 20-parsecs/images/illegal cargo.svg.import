@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/illegal cargo.svg-81b7990a375e49f5ae761035a73
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

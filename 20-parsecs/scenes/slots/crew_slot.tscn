@@ -1,8 +1,8 @@
 [gd_scene format=3]
 
 [ext_resource type="Script" path="res://scenes/slots/card_slot.gd" id="2"]
-[ext_resource type="Texture2D" path="res://images/person.png" id="3"]
-[ext_resource type="Texture2D" path="res://images/skip.png" id="4"]
+[ext_resource type="Texture2D" path="res://images/person.svg" id="3"]
+[ext_resource type="Texture2D" path="res://images/skip.svg" id="4"]
 [ext_resource type="Texture2D" path="res://images/card.png" id="5"]
 [ext_resource type="PackedScene" path="res://scenes/cards/crew_card.tscn" id="6"]
 [ext_resource type="Texture2D" path="res://images/cargo-bg.png" id="11"]
@@ -39,6 +39,7 @@ mouse_filter = 2
 theme_type_variation = &"TypeTab"
 
 [node name="DeckType" type="TextureRect" parent="."]
+texture_filter = 2
 offset_left = 8.0
 offset_top = 8.0
 offset_right = 20.0
@@ -78,6 +79,7 @@ offset_bottom = 120.0
 size_flags_horizontal = 4
 
 [node name="Drop" type="Button" parent="MarginContainer/VBoxContainer/Buttons"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_right = 24.0
 offset_bottom = 19.0

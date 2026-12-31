@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/yes.svg-777f51b24d79725bb10b7633e1182a37.dpit
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

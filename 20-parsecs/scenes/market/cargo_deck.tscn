@@ -3,9 +3,9 @@
 [ext_resource type="Script" path="res://scenes/market/market_deck.gd" id="2"]
 [ext_resource type="PackedScene" path="res://scenes/cards/cargo_card.tscn" id="4"]
 [ext_resource type="Texture2D" path="res://images/card.png" id="5"]
-[ext_resource type="Texture2D" path="res://images/buy.png" id="6"]
-[ext_resource type="Texture2D" path="res://images/skip.png" id="7"]
-[ext_resource type="Texture2D" path="res://images/cargo.png" id="10"]
+[ext_resource type="Texture2D" path="res://images/buy.svg" id="6"]
+[ext_resource type="Texture2D" path="res://images/skip.svg" id="7"]
+[ext_resource type="Texture2D" path="res://images/cargo.svg" id="10"]
 [ext_resource type="Texture2D" path="res://images/cargo-bg.png" id="11"]
 [ext_resource type="Resource" path="res://data/cargo.tres" id="list"]
 
@@ -42,6 +42,7 @@ mouse_filter = 2
 theme_type_variation = &"TypeTab"
 
 [node name="DeckType" type="TextureRect" parent="."]
+texture_filter = 2
 offset_left = 8.0
 offset_top = 8.0
 offset_right = 20.0
@@ -80,6 +81,7 @@ offset_bottom = 19.0
 size_flags_horizontal = 3
 
 [node name="Buy" type="Button" parent="MarginContainer/VBoxContainer/Bottom/MarginContainer"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_right = 38.0
 offset_bottom = 19.0
@@ -97,6 +99,7 @@ offset_right = 85.0
 offset_bottom = 19.0
 
 [node name="Skip" type="Button" parent="MarginContainer/VBoxContainer/Bottom/MarginContainer2"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_right = 24.0
 offset_bottom = 19.0

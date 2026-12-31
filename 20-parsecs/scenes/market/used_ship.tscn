@@ -3,8 +3,8 @@
 [ext_resource type="Script" path="res://scenes/market/used_ship.gd" id="1"]
 [ext_resource type="PackedScene" path="res://scenes/cards/ship_card.tscn" id="4"]
 [ext_resource type="Texture2D" path="res://images/card.png" id="5"]
-[ext_resource type="Texture2D" path="res://images/buy.png" id="6"]
-[ext_resource type="Texture2D" path="res://images/ship.png" id="8"]
+[ext_resource type="Texture2D" path="res://images/buy.svg" id="6"]
+[ext_resource type="Texture2D" path="res://images/ship.svg" id="8"]
 [ext_resource type="Texture2D" path="res://images/cargo-bg.png" id="11"]
 
 [node name="UsedShip" type="Panel"]
@@ -38,6 +38,7 @@ mouse_filter = 2
 theme_type_variation = &"TypeTab"
 
 [node name="DeckType" type="TextureRect" parent="."]
+texture_filter = 2
 offset_left = 8.0
 offset_top = 8.0
 offset_right = 20.0
@@ -76,6 +77,7 @@ offset_bottom = 19.0
 size_flags_horizontal = 3
 
 [node name="Buy" type="Button" parent="MarginContainer/VBoxContainer/Bottom/MarginContainer"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_right = 38.0
 offset_bottom = 19.0

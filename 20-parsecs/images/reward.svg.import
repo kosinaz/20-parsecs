@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/reward.svg-389fa1e42e443c5619b26bbbcaa234ee.d
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

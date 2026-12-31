@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/speed.svg-11df094726577c7961727584c7159484.dp
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

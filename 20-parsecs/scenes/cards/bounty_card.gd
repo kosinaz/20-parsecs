@@ -10,7 +10,7 @@ func handles(value: CardData) -> bool:
 func _render() -> void:
 	var c := card as BountyData
 	_set_shown("Contact", not captured)
-	get_node("%Level").set("texture", load("res://images/person%d.png" % c.level))
+	get_node("%Level").set("texture", load("res://images/person%d.svg" % c.level))
 	_set_text("Name", c.title)
 	_set_text("Attack", c.attack)
 	_set_shown("GroundAttack", not c.ship_combat)

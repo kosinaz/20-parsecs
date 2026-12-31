@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/positive-rep-d.svg-9538baa0d9501fe1df72dbdde9
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/encounter.svg-5980a00332a666b491c7a607e48d357
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

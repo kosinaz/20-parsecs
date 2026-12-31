@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/ground-attack.svg-1cd36edc0be1cf198be7cb4b4ef
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

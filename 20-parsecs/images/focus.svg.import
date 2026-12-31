@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/focus.svg-87f454fef72bd943933179547ee84739.dp
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

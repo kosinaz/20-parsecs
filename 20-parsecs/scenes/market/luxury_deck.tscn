@@ -1,10 +1,10 @@
 [gd_scene format=3]
 
-[ext_resource type="Texture2D" path="res://images/fame.png" id="2"]
+[ext_resource type="Texture2D" path="res://images/fame.svg" id="2"]
 [ext_resource type="PackedScene" path="res://scenes/cards/cargo_card.tscn" id="4"]
 [ext_resource type="Texture2D" path="res://images/deck.png" id="5"]
-[ext_resource type="Texture2D" path="res://images/buy.png" id="6"]
-[ext_resource type="Texture2D" path="res://images/skip.png" id="7"]
+[ext_resource type="Texture2D" path="res://images/buy.svg" id="6"]
+[ext_resource type="Texture2D" path="res://images/skip.svg" id="7"]
 [ext_resource type="Script" path="res://scenes/market/market_deck.gd" id="8"]
 [ext_resource type="PackedScene" path="res://scenes/cards/gear_card.tscn" id="9"]
 [ext_resource type="PackedScene" path="res://scenes/cards/crew_card.tscn" id="10"]
@@ -45,6 +45,7 @@ mouse_filter = 2
 theme_type_variation = &"TypeTab"
 
 [node name="DeckType" type="TextureRect" parent="."]
+texture_filter = 2
 offset_left = 8.0
 offset_top = 8.0
 offset_right = 20.0
@@ -110,6 +111,7 @@ offset_bottom = 19.0
 size_flags_horizontal = 3
 
 [node name="Buy" type="Button" parent="MarginContainer/Card/Bottom/MarginContainer"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_right = 38.0
 offset_bottom = 19.0
@@ -127,6 +129,7 @@ offset_right = 85.0
 offset_bottom = 19.0
 
 [node name="Skip" type="Button" parent="MarginContainer/Card/Bottom/MarginContainer2"]
+texture_filter = 2
 unique_name_in_owner = true
 offset_right = 24.0
 offset_bottom = 19.0

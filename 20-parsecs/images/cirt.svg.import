@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/cirt.svg-c32956a4527bc4d64e21fe159c6d3944.dpi
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

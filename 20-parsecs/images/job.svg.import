@@ -12,7 +12,7 @@ dest_files=["res://.godot/imported/job.svg-32b6845290f5fb818ccbb92d9ab7a3e2.dpit
 
 [params]
 
-base_scale=1.0
+base_scale=0.025
 saturation=1.0
 color_map={}
 fix_alpha_border=false

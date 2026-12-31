@@ -4,7 +4,7 @@
 [ext_resource type="Texture2D" path="res://images/navpoint-on.png" id="2"]
 [ext_resource type="Texture2D" path="res://images/navpoint-off.png" id="3"]
 [ext_resource type="Script" path="res://scenes/cards/valign.gd" id="5"]
-[ext_resource type="Texture2D" path="res://images/person1.png" id="7"]
+[ext_resource type="Texture2D" path="res://images/person1.svg" id="7"]
 
 [sub_resource type="RichTextEffect" id="3"]
 script = ExtResource("5")
@@ -26,6 +26,7 @@ texture_normal = ExtResource("2")
 texture_disabled = ExtResource("3")
 
 [node name="Label" type="RichTextLabel" parent="."]
+texture_filter = 2
 visible = false
 offset_left = -24.0
 offset_top = -35.0
@@ -34,11 +35,12 @@ offset_bottom = -21.0
 theme_override_font_sizes/normal_font_size = 12
 bbcode_enabled = true
 autowrap_mode = 0
-text = "[img]res://images/patrol-b-icon.png[/img][valign px=2] Bord[/valign]"
+text = "[img]res://images/patrol b.svg[/img][valign px=2] Bord[/valign]"
 scroll_active = false
 custom_effects = [SubResource("3")]
 
 [node name="Contact1" type="Button" parent="."]
+texture_filter = 2
 visible = false
 offset_left = -22.0
 offset_top = 22.5
@@ -50,6 +52,7 @@ text = "???"
 icon = ExtResource("7")
 
 [node name="Contact2" type="Button" parent="."]
+texture_filter = 2
 visible = false
 offset_left = -22.0
 offset_top = 44.0

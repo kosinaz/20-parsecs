@@ -23,7 +23,7 @@ func _render() -> void:
 	_set_shown("Overclock", c.overclock_fame > 0)
 	if c.overclock_fame > 0:
 		get_node("%OCPositiveRepTexture").set("texture",
-			load("res://images/positive-rep-%s.png" % c.rep_gained.to_lower()))
+			load("res://images/positive-rep-%s.svg" % c.rep_gained.to_lower()))
 		get_node("%OCNegativeRepTexture").set("texture", Factions.icon(c.overclock_rep_lost))
 
 
