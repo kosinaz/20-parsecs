@@ -10,8 +10,8 @@ speed = 5
 attack = 3
 armor = 4
 mods = 1
-title = "Fighter"
 id = &"fighter"
+title = "G-1A Starfighter"
 
 [sub_resource type="Resource" id="Resource_yb30f"]
 script = ExtResource("2_1vdoc")
@@ -19,8 +19,8 @@ speed = 6
 attack = 2
 armor = 3
 mods = 1
-title = "Rigger"
 id = &"rigger"
+title = "G9 Rigger"
 
 [resource]
 script = ExtResource("3_xqr3m")

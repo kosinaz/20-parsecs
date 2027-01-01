@@ -8,6 +8,8 @@ extends Resource
 ## Display name.
 @export var title := ""
 @export var buy := 0
+## Starting cards only: the planet you begin on.
+@export var start_planet := ""
 ## Faction letter of the patrol that moves when this card is revealed, or "".
 @export var patrol := ""
 @export var patrol_move := 0

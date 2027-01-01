@@ -55,6 +55,19 @@ func show_victory(turns: int) -> void:
 	%End.show()
 
 
+## A message that does not end the turn.
+func show_note(text: String) -> void:
+	%HelpLabel.text = text
+	%Help.show()
+
+
+func show_defeat(turns: int) -> void:
+	var lines := %End.get_node("Window/VBoxContainer")
+	lines.get_node("AlertSummary").text = "The %s won in" % Bot.NAME
+	%WonTurns.text = str(turns)
+	%End.show()
+
+
 func show_alert(text: String) -> void:
 	%AlertSummary.text = text
 	%Alert.show()

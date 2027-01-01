@@ -5,6 +5,8 @@ extends RefCounted
 
 signal card_discarded(card: CardData)
 
+## The seat that owns these cards.
+var owner: PlayerState
 var character: VitalSlot
 var ship: VitalSlot
 var gear: Array[CardSlot] = []
@@ -91,6 +93,8 @@ func ship_attack() -> int:
 
 func speed() -> int:
 	var total := ship_data().speed
+	if owner and owner.ability == &"jace":
+		total += 2
 	for card in cards():
 		if card is ItemData:
 			total += card.speed

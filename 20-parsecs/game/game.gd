@@ -5,7 +5,9 @@ extends Node2D
 
 enum Phase { PLANNING, ACTION, ENCOUNTER }
 
-const STARTING_MONEY := 4
+## The player who starts gets less money than the other.
+const FIRST_MONEY := 4
+const SECOND_MONEY := 6
 const FAME_TO_WIN := 10
 const USED_YARD_FEE := 5
 const USED_SHIP_DAMAGE := 3
@@ -32,6 +34,27 @@ var _job_slot: CardSlot
 var _contact := ""
 var _offer: Contacts.Offer
 var _won := false
+var bot: Bot
+var bot_active := false
+var _rival_panel := RivalPanel.new()
+var _undo := Button.new()
+var _snapshot: TurnSnapshot
+## Something was done this turn that could be taken back.
+var _dirty := false
+## Hidden information has been revealed: the turn can no longer be undone.
+var _locked := false
+var _setup := Setup.new()
+var _action := Button.new()
+## [space, index] -> contact seen secretly.
+var _peeked := {}
+var _hero_cards: Array = []
+var _rival_hero: CharacterData
+var _rival_start: CardData
+var _my_start: CardData
+var _human_first := true
+## The human seat while the bot is the current one.
+var _human_loadout: Loadout
+var _human_space: Space
 var juice := Juice.new()
 var dice_overlay := DiceOverlay.new()
 var _markers := Markers.new()
@@ -47,7 +70,6 @@ var _last_fame := 0
 func _ready() -> void:
 	_setup_cards()
 	_connect_signals()
-	player.add_money(STARTING_MONEY)
 	var shortcuts := Shortcuts.new()
 	add_child(shortcuts)
 	shortcuts.setup(self)
@@ -57,7 +79,7 @@ func _ready() -> void:
 	juice.setup(self)
 	Dice.history.clear()
 	add_child(dice_overlay)
-	_start_planning()
+	_open_setup()
 
 
 func _setup_cards() -> void:
@@ -69,6 +91,7 @@ func _setup_cards() -> void:
 	loadout.cargo_mod = %CargoModSlot
 	loadout.mod = %ModSlot
 	loadout.crew.assign([%CrewSlot, %CrewSlot2, %CrewSlot3])
+	_setup_bot()
 
 	for market: MarketDeck in _markets:
 		_decks[market.deck_id] = market.deck
@@ -82,6 +105,7 @@ func _setup_cards() -> void:
 		shuffled.shuffle()
 		_contact_pools.append(shuffled)
 
+	loadout.owner = player
 	loadout.character.put(_load_cards("characters")[0])
 	loadout.ship.put(_load_cards("starter_ships")[0])
 	loadout.refresh()
@@ -93,6 +117,27 @@ func _setup_cards() -> void:
 
 
 func _setup_hud() -> void:
+	_action.theme_type_variation = &"ActionButton"
+	_action.tooltip_text = "Your character's action"
+	_action.visible = false
+	_action.pressed.connect(_on_action_pressed)
+	%Attack.add_sibling(_action)
+	_undo.name = "UndoTurn"
+	_undo.text = "Undo turn"
+	_undo.tooltip_text = "Start this turn over (Z). Not possible after a roll, a new card or a contact."
+	_undo.disabled = true
+	_undo.pressed.connect(_on_undo_pressed)
+	# Top right corner of the turn panel.
+	_undo.position = Vector2(234, 3)
+	_undo.size = Vector2(62, 18)
+	var turn_panel: Node = %TurnIndicator
+	while turn_panel.get_parent() != %Dialogs:
+		turn_panel = turn_panel.get_parent()
+	turn_panel.add_child(_undo)
+	_undo.owner = self
+	_undo.unique_name_in_owner = true
+	%Dialogs.add_child(_rival_panel)
+	%Dialogs.move_child(_rival_panel, %LoadoutToggle.get_index() + 1)
 	# Patrol stats now live under the patrols themselves.
 	var patrol_panel: Control = %Patrols.get_parent()
 	var reputation_panel: Control = %Reputations.get_parent()
@@ -126,6 +171,7 @@ func _guide() -> void:
 
 
 func _process(_delta: float) -> void:
+	_undo.disabled = not _can_undo()
 	# Patrols move on their own tweens, so their badges and flags follow here.
 	var seen := {}
 	for patrol: Patrol in board.patrols.values():
@@ -137,8 +183,125 @@ func _process(_delta: float) -> void:
 	_guide()
 
 
+func _setup_bot() -> void:
+	bot = Bot.new()
+	add_child(bot)
+	bot.setup(self)
+
+
 func _load_cards(list: String) -> Array[CardData]:
 	return (load("res://data/%s.tres" % list) as CardList).cards
+
+
+# --- New game ---------------------------------------------------------------
+
+func _open_setup() -> void:
+	var heroes := _load_cards("characters").duplicate()
+	heroes.shuffle()
+	var starting := _load_cards("starting_cards").duplicate()
+	starting.shuffle()
+	_hero_cards = starting
+	_rival_hero = heroes[2 + randi() % 2]
+	_human_first = randi() % 2 == 0
+	var intro := "You go %s and start with %dK." % [
+		"first" if _human_first else "second", FIRST_MONEY if _human_first else SECOND_MONEY]
+	%Dialogs.add_child(_setup)
+	%Dialogs.move_child(_setup, %Intro.get_index())
+	_setup.finished.connect(_begin)
+	_setup.open(heroes.slice(0, 2), _load_cards("starter_ships"), intro)
+	# Wait until the welcome panel has been dismissed.
+	_setup.hide()
+	%Intro.visibility_changed.connect(func() -> void:
+		if not %Intro.visible:
+			_setup.show(), CONNECT_ONE_SHOT)
+	%Gain2K.disabled = true
+
+
+## Draws a starting card of the character's databank number.
+func _draw_start(hero: CharacterData) -> CardData:
+	var script: Script = {90: BountyData, 91: CargoData, 92: JobData}[hero.databank]
+	for card: CardData in _hero_cards:
+		if card.get_script() == script:
+			_hero_cards.erase(card)
+			return card
+	return null
+
+
+func _home(card: CardData) -> Space:
+	return board.find_destination(card.start_planet)
+
+
+func _equip(seat: Loadout, card: CardData) -> void:
+	seat.find_slot(card).put(card)
+	seat.refresh()
+	# Nobody else should get a second bounty on the same target.
+	if card is BountyData:
+		var bounties := _decks[&"bounty"]
+		for other in bounties.cards():
+			if other.id == card.id:
+				bounties.remove(other)
+		for market: MarketDeck in _markets:
+			market.redraw()
+
+
+func _apply_reputation(who: PlayerState, hero: CharacterData, extra: String) -> void:
+	for faction: String in hero.reputation:
+		who.change_rep(faction, hero.reputation[faction])
+	who.change_rep(extra, 1)
+
+
+func _begin(hero: CharacterData, ship: ShipData, faction: String) -> void:
+	player.ability = hero.ability
+	loadout.character.put(hero)
+	loadout.ship.put(ship)
+	loadout.refresh()
+	_my_start = _draw_start(hero)
+	_rival_start = _draw_start(_rival_hero)
+	_apply_reputation(player, hero, faction)
+	player.add_money(FIRST_MONEY if _human_first else SECOND_MONEY)
+	var ships := _load_cards("starter_ships")
+	bot.start(_rival_hero, ships[randi() % ships.size()], _home(_rival_start),
+		SECOND_MONEY if _human_first else FIRST_MONEY)
+	_apply_reputation(bot.player, _rival_hero,
+		Factions.ALL.pick_random() if _rival_hero.choose_reputation else "")
+	_equip(loadout, _my_start)
+	_equip(bot.loadout, _rival_start)
+	board.move_player(_home(_my_start))
+	_rival_panel.hero = _rival_hero.title
+	if not _human_first:
+		_run_bot_turn()
+	_start_planning()
+
+
+# --- Character abilities ----------------------------------------------------
+
+func other_loadout() -> Loadout:
+	return _human_loadout if bot_active else bot.loadout
+
+
+func other_space() -> Space:
+	return _human_space if bot_active else bot.space
+
+
+## Looks at a contact without revealing it to anyone else.
+func peek(space: Space, index: int) -> String:
+	if not _peeked.has([space, index]):
+		var pool: Array = _contact_pools[space.contact_level(index) - 1]
+		if pool.is_empty():
+			return "nobody"
+		_peeked[[space, index]] = pool.pop_front()
+	return _peeked[[space, index]]
+
+
+func _on_action_pressed() -> void:
+	_dirty = true
+	# Peeking reveals a secret, and taking a droid changes the rival.
+	if player.ability in [&"dax", &"ax7"]:
+		_locked = true
+	var text := Heroes.act(self)
+	loadout.refresh()
+	refresh()
+	dialogs.show_note(text)
 
 
 func _connect_signals() -> void:
@@ -175,7 +338,38 @@ func _connect_signals() -> void:
 
 # --- Turn loop -------------------------------------------------------------
 
+func _on_undo_pressed() -> void:
+	if not _can_undo():
+		return
+	_show_used_yard(false)
+	%Finish.disabled = true
+	%Explore.disabled = true
+	%Attack.disabled = true
+	%Job.disabled = true
+	board.set_contacts_enabled(false)
+	_skip_encounter = false
+	_dirty = false
+	_snapshot.restore(self)
+	for market: MarketDeck in _markets:
+		market.redraw()
+	_show_planning()
+
+
+func _can_undo() -> bool:
+	return _snapshot != null and _dirty and not _locked and Dice.rolls == _snapshot.rolls
+
+
 func _start_planning() -> void:
+	player.new_turn()
+	if loadout.character.defeated or loadout.ship.defeated:
+		player.add_money(-DEFEAT_PENALTY)
+	_dirty = false
+	_locked = false
+	_show_planning()
+	_snapshot = TurnSnapshot.take(self)
+
+
+func _show_planning() -> void:
 	# The map is needed now.
 	%LoadoutToggle.set_open(false)
 	phase = Phase.PLANNING
@@ -187,7 +381,6 @@ func _start_planning() -> void:
 	if character.defeated or ship.defeated:
 		message = "You are defeated and lost %dK! Recover!" % DEFEAT_PENALTY
 		%Gain2K.disabled = true
-		player.add_money(-DEFEAT_PENALTY)
 		board.hide_moves()
 	else:
 		if character.damage > 0 or ship.damage > 0:
@@ -234,12 +427,12 @@ func _start_encounter() -> void:
 		return p.space == here and player.rep(p.faction) == -1)
 	var crew_target := _crewed_bounty()
 	_job_slot = _job_here(not hostile)
-	var contacts := here.is_planet() and not hostile
+	var contacts := not hostile and (here.is_planet() or player.ability == &"vexa")
 
 	%Explore.disabled = hostile
 	%Attack.disabled = patrol == null and crew_target == null
 	%Job.disabled = _job_slot == null
-	board.set_contacts_enabled(contacts)
+	board.set_contacts_enabled(contacts, Heroes.VEXA_RANGE if player.ability == &"vexa" else 0)
 
 	var options: PackedStringArray = []
 	if not hostile:
@@ -261,8 +454,19 @@ func _end_encounter() -> void:
 	%Attack.disabled = true
 	%Job.disabled = true
 	board.set_contacts_enabled(false)
+	if not _won:
+		_run_bot_turn()
 	turn += 1
 	_start_planning()
+
+
+func _run_bot_turn() -> void:
+	bot.take_turn()
+	for market: MarketDeck in _markets:
+		market.redraw()
+	if bot.fame() >= FAME_TO_WIN:
+		_won = true
+		dialogs.show_defeat(turn)
 
 
 func _announce(step: String, message: String) -> void:
@@ -277,6 +481,11 @@ func _announce(step: String, message: String) -> void:
 
 ## Re-evaluates every button and label. Call after anything changes.
 func refresh() -> void:
+	if Heroes.check_goal(self):
+		juice.announce("PERSONAL GOAL", "+1 fame", Palette.CREDIT)
+	_action.visible = player.ability in Heroes.ACTIVE
+	_action.text = Heroes.action_name(player)
+	_action.disabled = phase != Phase.ACTION or not Heroes.can_act(self)
 	var active := phase == Phase.ACTION and board.player_space.is_planet()
 	for market: MarketDeck in _markets:
 		market.refresh(active, self)
@@ -306,6 +515,7 @@ func _update_hud() -> void:
 	%Fame.text = "Fame: %d/%d" % [fame, FAME_TO_WIN]
 	%LoadoutToggle.update_reputation(player)
 	%LoadoutToggle.update_skills(loadout)
+	_rival_panel.refresh(bot)
 	if _last_money >= 0:
 		if player.money != _last_money:
 			juice.float_text(%Money.global_position + Vector2(20, 14), "%+dK" % (player.money - _last_money),
@@ -322,7 +532,7 @@ func _update_hud() -> void:
 # --- Rules shared with jobs, contacts and smuggling -------------------------
 
 func skill_test(skill: String) -> bool:
-	return Dice.skill_test(loadout.skill_ranks(skill), skill)
+	return Dice.skill_test(loadout.skill_ranks(skill), skill, player)
 
 
 func hurt_character(amount: int) -> void:
@@ -353,22 +563,28 @@ func total_fame() -> int:
 
 
 func show_smuggling(encounter: Smuggling.Encounter) -> void:
+	if bot_active:
+		bot.receive(encounter)
+		return
 	dialogs.show_smuggling(encounter)
 
 
 # --- Planning ---------------------------------------------------------------
 
 func _on_space_pressed(space: Space) -> void:
+	_dirty = true
 	board.move_player(space)
 	_start_action()
 
 
 func _on_gain_money_pressed() -> void:
+	_dirty = true
 	player.add_money(2)
 	_start_action()
 
 
 func _on_recover_pressed() -> void:
+	_dirty = true
 	loadout.character.heal()
 	loadout.ship.heal()
 	_start_action()
@@ -431,6 +647,7 @@ func _on_buy_pressed(market: MarketDeck) -> void:
 	var from: Vector2 = market.global_position
 	var into: Control = slot if slot and slot.is_visible_in_tree() else %LoadoutToggle
 	juice.fly(from, into.global_position + into.size / 2)
+	_locked = true
 	market.deck.draw()
 	player.add_money(-cost)
 	loadout.discard_bartered()
@@ -453,6 +670,7 @@ func _on_buy_pressed(market: MarketDeck) -> void:
 
 
 func _on_skip_pressed(market: MarketDeck) -> void:
+	_locked = true
 	skipped = true
 	market.deck.skip()
 	market.redraw()
@@ -467,6 +685,7 @@ func _show_used_yard(shown: bool) -> void:
 
 
 func _on_used_ship_pressed(ship: ShipData) -> void:
+	_locked = true
 	player.add_money(-price(ship))
 	loadout.discard_bartered()
 	loadout.ship.put(ship)
@@ -483,6 +702,7 @@ func _on_used_ship_pressed(ship: ShipData) -> void:
 # --- Player cards -----------------------------------------------------------
 
 func _on_slot_action(slot: CardSlot, action: StringName) -> void:
+	_dirty = true
 	match action:
 		&"Deliver":
 			%LoadoutToggle.set_open(false)
@@ -548,6 +768,7 @@ func _deliver_cargo(slot: CardSlot) -> void:
 
 func _complete_bounty(slot: CardSlot, delivered: bool) -> void:
 	var bounty := slot.card as BountyData
+	player.bounties_rewarded += 1
 	player.add_money(bounty.deliver_reward if delivered else bounty.kill_reward)
 	gain_fame(bounty.deliver_fame if delivered else bounty.kill_fame)
 	player.change_rep(bounty.rep_lost, -1)
@@ -562,6 +783,8 @@ func _patrol_here() -> Patrol:
 	var found: Patrol = null
 	for patrol: Patrol in board.patrols.values():
 		if patrol.space == board.player_space:
+			return patrol
+		if player.ability == &"vexa" and board.distance(board.player_space, patrol.space) <= Heroes.VEXA_RANGE:
 			found = patrol
 	return found
 
@@ -619,6 +842,12 @@ func _fight_bounty() -> void:
 
 
 func _fight_patrol(patrol: Patrol) -> void:
+	var text := resolve_patrol_fight(patrol)
+	refresh()
+	dialogs.show_alert(text)
+
+
+func resolve_patrol_fight(patrol: Patrol) -> String:
 	var text := ""
 	if patrol.invulnerable():
 		text = "You failed the combat against\nthe undefeatable patrol!"
@@ -643,22 +872,31 @@ func _fight_patrol(patrol: Patrol) -> void:
 		else:
 			text = "You failed the combat against the patrol!\n" + score
 			board.retreat(patrol)
-	refresh()
-	dialogs.show_alert(text)
+	return text
 
 
 func _on_contact_pressed(space: Space, index: int) -> void:
-	if space.contact_names[index] == "":
-		var pool: Array = _contact_pools[space.contact_level(index) - 1]
-		if pool.is_empty():
-			return
-		space.name_contact(index, pool.pop_front())
-	_contact = space.contact_names[index]
+	_locked = true
+	var found := contact_at(space, index)
+	if found == "":
+		return
+	_contact = found
 	_target = loadout.bounty_slot(_contact)
 	if _target:
 		dialogs.show_bounty_choice(_target.card)
 	else:
 		_meet_contact()
+
+
+## The contact on this spot, revealing it on first visit.
+func contact_at(space: Space, index: int) -> String:
+	if space.contact_names[index] == "":
+		var pool: Array = _contact_pools[space.contact_level(index) - 1]
+		if pool.is_empty() and not _peeked.has([space, index]):
+			return ""
+		var seen: String = _peeked.get([space, index], "")
+		space.name_contact(index, seen if seen else pool.pop_front())
+	return space.contact_names[index]
 
 
 func _meet_contact() -> void:

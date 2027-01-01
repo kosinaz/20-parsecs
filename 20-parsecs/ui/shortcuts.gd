@@ -3,7 +3,7 @@ class_name Shortcuts
 extends Node
 
 const KEYS := {KEY_G: "Gain2K", KEY_R: "Recover", KEY_SPACE: "Finish", KEY_S: "Explore", KEY_J: "Job", KEY_A: "Attack",
-	KEY_I: "LoadoutToggle", KEY_ESCAPE: "LoadoutToggle"}
+	KEY_Z: "UndoTurn", KEY_I: "LoadoutToggle", KEY_ESCAPE: "LoadoutToggle"}
 
 var _root: Node
 

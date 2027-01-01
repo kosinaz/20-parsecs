@@ -31,6 +31,9 @@ static func attempt(slot: CardSlot, game: Game) -> Report:
 		&"spy_hunt": _spy_hunt(slot, game, report)
 		&"clot_rebellion": _clot_rebellion(slot, game, report)
 		&"prison_break": _prison_break(slot, game, report)
+		&"safe_passage": _starter(slot, game, report, ["strength", "piloting"], true, true)
+		&"heavy_hitters": _starter(slot, game, report, ["strength"], true, false)
+		&"pirate_trouble": _starter(slot, game, report, ["piloting"], false, true)
 		_:
 			if job.overclock_rep_lost != "":
 				_favor(slot, game, report)
@@ -43,6 +46,7 @@ static func attempt(slot: CardSlot, game: Game) -> Report:
 static func _complete(slot: CardSlot, game: Game, report: Report) -> void:
 	var job := slot.card as JobData
 	report.completed = true
+	game.player.jobs_completed += 1
 	game.player.add_money(job.reward)
 	game.gain_fame(job.fame)
 	game.player.change_rep(job.rep_gained, 1)
@@ -76,10 +80,29 @@ static func _finish_hurt(slot: CardSlot, game: Game, report: Report, damage: int
 	_complete(slot, game, report)
 
 
+## Starting jobs: one test (with your best listed skill); failing costs 1 damage.
+static func _starter(slot: CardSlot, game: Game, report: Report, skills: Array,
+		hurts_you: bool, hurts_ship: bool) -> void:
+	var best: String = skills[0]
+	for skill: String in skills:
+		if game.loadout.skill_ranks(skill) > game.loadout.skill_ranks(best):
+			best = skill
+	if game.skill_test(best):
+		_complete(slot, game, report)
+		return
+	if hurts_you:
+		game.loadout.character.suffer(1)
+	if hurts_ship:
+		game.loadout.ship.suffer(1)
+	report.failed = true
+	report.damaged = true
+
+
 static func _favor(slot: CardSlot, game: Game, report: Report) -> void:
 	var job := slot.card as JobData
 	if game.skill_test(job.skills[0]):
 		report.completed = true
+		game.player.jobs_completed += 1
 		game.player.add_money(job.reward)
 		if game.player.rep(job.rep_gained) == 1:
 			game.player.change_rep(job.overclock_rep_lost, -1)

@@ -8,10 +8,115 @@
 script = ExtResource("2_1q1je")
 attack = 3
 armor = 4
-skills = PackedStringArray("piloting", "tactics")
-title = "San"
-id = &"san"
+ability = &"rhea"
+ability_text = "Once per turn, a Focus becomes a Crit in a fight or test.
+Action: on a Cimp planet, test Stealth to place a token there."
+goal_text = "Have tokens on two Cimp planets."
+databank = 92
+reputation = {
+"C": -1
+}
+skills = PackedStringArray("influence", "tactics")
+id = &"rhea"
+title = "Rhea Voss"
+
+[sub_resource type="Resource" id="Resource_8icgo"]
+script = ExtResource("2_1q1je")
+attack = 2
+armor = 4
+ability = &"nyra"
+ability_text = "Once per turn, gain the skill you need for one test."
+goal_text = "Complete two jobs."
+databank = 92
+reputation = {
+"C": -1
+}
+skills = PackedStringArray("knowledge", "stealth", "tech")
+id = &"nyra"
+title = "Doctor Nyra"
+
+[sub_resource type="Resource" id="Resource_d3yfn"]
+script = ExtResource("2_1q1je")
+attack = 3
+armor = 4
+ability = &"jace"
+ability_text = "Your ship has +2 speed."
+goal_text = "Own a ship costing at least 15K."
+databank = 91
+reputation = {
+"A": -1
+}
+skills = PackedStringArray("piloting", "tech")
+id = &"jace"
+title = "Jace Rook"
+
+[sub_resource type="Resource" id="Resource_i2p88"]
+script = ExtResource("2_1q1je")
+attack = 2
+armor = 4
+ability = &"silas"
+ability_text = "After your dice roll, reroll one die."
+goal_text = "Deliver two illegal cargo."
+databank = 91
+choose_reputation = true
+skills = PackedStringArray("influence", "knowledge", "piloting")
+id = &"silas"
+title = "Silas Venn"
+
+[sub_resource type="Resource" id="Resource_riiaa"]
+script = ExtResource("2_1q1je")
+attack = 3
+armor = 4
+ability = &"korr"
+ability_text = "Action: recover 2 character and 2 ship damage."
+goal_text = "Own a mod and two gear worth at least 15K together."
+reputation = {
+"A": 1
+}
+skills = PackedStringArray("strength", "tactics")
+id = &"korr"
+title = "Korr"
+
+[sub_resource type="Resource" id="Resource_lin1k"]
+script = ExtResource("2_1q1je")
+attack = 3
+armor = 4
+ability = &"vexa"
+ability_text = "You can encounter a patrol or contact within three spaces."
+goal_text = "Win three combats."
+reputation = {
+"B": 1
+}
+skills = PackedStringArray("stealth", "strength")
+id = &"vexa"
+title = "Vexa Thorn"
+
+[sub_resource type="Resource" id="Resource_v4hjg"]
+script = ExtResource("2_1q1je")
+attack = 3
+armor = 4
+ability = &"ax7"
+ability_text = "Droid. Once per combat, reroll any of your dice.
+Action: take a Droid crew from a player in your space."
+goal_text = "Have two Droid crew."
+skills = PackedStringArray("strength", "tech")
+id = &"ax7"
+title = "AX-7"
+
+[sub_resource type="Resource" id="Resource_l8rs1"]
+script = ExtResource("2_1q1je")
+attack = 3
+armor = 4
+ability = &"dax"
+ability_text = "Action: secretly look at one contact on your planet."
+goal_text = "Gain rewards from two bounties."
+reputation = {
+"A": 1
+}
+skills = PackedStringArray("stealth", "tactics")
+id = &"dax"
+title = "Dax Varro"
 
 [resource]
 script = ExtResource("3_k7v1l")
-cards = Array[ExtResource("1_u6m43")]([SubResource("Resource_x0kkb")])
+cards = Array[ExtResource("1_u6m43")]([SubResource("Resource_x0kkb"), SubResource("Resource_8icgo"), SubResource("Resource_d3yfn"), SubResource("Resource_i2p88"), SubResource("Resource_riiaa"), SubResource("Resource_lin1k"), SubResource("Resource_v4hjg"), SubResource("Resource_l8rs1")])

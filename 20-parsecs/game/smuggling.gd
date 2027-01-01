@@ -17,6 +17,7 @@ static func succeeds(face: Dice.Face, has_compartment: bool) -> bool:
 
 static func deliver(game: Game, slot: CardSlot, rep_lost := "", penalty := 0) -> void:
 	var cargo := slot.card as CargoData
+	game.player.illegal_delivered += 1
 	game.player.change_rep(rep_lost, -1)
 	game.gain_fame(cargo.fame)
 	game.player.add_money(cargo.sell - penalty)

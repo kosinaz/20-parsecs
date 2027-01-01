@@ -69,6 +69,17 @@ func set_contacts_enabled(enabled: bool) -> void:
 		button.disabled = not enabled
 
 
+## Whether the contact is still there to be met.
+func has_contact(index: int) -> bool:
+	return is_planet() and _contacts[index].visible
+
+
+## Whether this contact has been revealed here and is still around.
+func knows(contact_name: String) -> bool:
+	return range(2).any(func(i: int) -> bool:
+		return contact_names[i].to_lower() == contact_name.to_lower() and has_contact(i))
+
+
 func name_contact(index: int, contact_name: String) -> void:
 	contact_names[index] = contact_name
 	_contacts[index].text = contact_name

@@ -35,6 +35,8 @@ func tint_skills(loadout: Loadout) -> void:
 
 func help_text() -> String:
 	var c := card as JobData
+	if c.help != "":
+		return c.help
 	var rewards: PackedStringArray = []
 	if c.reward > 0:
 		rewards.append("%dK" % c.reward)

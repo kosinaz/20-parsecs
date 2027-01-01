@@ -1,0 +1,125 @@
+[gd_resource type="Resource" script_class="CardList" format=3]
+
+[ext_resource type="Script" path="res://game/data/card_data.gd" id="1_8otqr"]
+[ext_resource type="Script" path="res://game/data/bounty_data.gd" id="2_u45bw"]
+[ext_resource type="Script" path="res://game/data/cargo_data.gd" id="3_i6ws7"]
+[ext_resource type="Script" path="res://game/data/job_data.gd" id="4_tmgy1"]
+[ext_resource type="Script" path="res://game/data/card_list.gd" id="5_mwsav"]
+
+[sub_resource type="Resource" id="Resource_q0ntm"]
+script = ExtResource("2_u45bw")
+attack = 2
+kill_reward = 5
+kill_fame = 1
+destination = "Katak"
+deliver_reward = 10
+deliver_fame = 1
+id = &"aba"
+title = "Aba"
+start_planet = "Damon"
+
+[sub_resource type="Resource" id="Resource_2nsca"]
+script = ExtResource("2_u45bw")
+attack = 2
+kill_reward = 5
+kill_fame = 1
+destination = "Acan"
+deliver_reward = 10
+deliver_fame = 1
+id = &"tob"
+title = "Tob"
+start_planet = "Haryl"
+
+[sub_resource type="Resource" id="Resource_uekej"]
+script = ExtResource("2_u45bw")
+attack = 2
+kill_reward = 5
+kill_fame = 1
+destination = "Haryl"
+deliver_reward = 10
+deliver_fame = 1
+id = &"tne"
+title = "Tne"
+start_planet = "Acan"
+
+[sub_resource type="Resource" id="Resource_04cmr"]
+script = ExtResource("2_u45bw")
+attack = 2
+kill_reward = 5
+kill_fame = 1
+destination = "Damon"
+deliver_reward = 10
+deliver_fame = 1
+id = &"naz"
+title = "Naz"
+start_planet = "Katak"
+
+[sub_resource type="Resource" id="Resource_f4el2"]
+script = ExtResource("3_i6ws7")
+destination = "Jakaf"
+sell = 5
+id = &"vehicle_parts"
+title = "Vehicle Parts"
+start_planet = "Ganal"
+
+[sub_resource type="Resource" id="Resource_kh2do"]
+script = ExtResource("3_i6ws7")
+destination = "Ganal"
+sell = 5
+id = &"luxury_wares"
+title = "Luxury Wares"
+start_planet = "Jakaf"
+
+[sub_resource type="Resource" id="Resource_vu4ac"]
+script = ExtResource("3_i6ws7")
+destination = "Fatat"
+sell = 5
+id = &"moisture_vaporators"
+title = "Moisture Vaporators"
+start_planet = "Clot"
+
+[sub_resource type="Resource" id="Resource_1xw2a"]
+script = ExtResource("4_tmgy1")
+skills = PackedStringArray("strength", "piloting")
+destination = "Bord"
+reward = 5
+fame = 1
+id = &"safe_passage"
+title = "Safe Passage"
+start_planet = "Ekes"
+help = "Job
+Safe Passage
+Go to Bord. Test Strength or Piloting. Fail: you and your ship suffer 1 damage.
+Pass: 5K and 1 fame."
+
+[sub_resource type="Resource" id="Resource_icktt"]
+script = ExtResource("4_tmgy1")
+skills = PackedStringArray("strength")
+destination = "Katak"
+reward = 4
+fame = 1
+id = &"heavy_hitters"
+title = "Heavy Hitters"
+start_planet = "Fatat"
+help = "Job
+Heavy Hitters
+Go to Katak. Test Strength. Fail: you suffer 1 damage.
+Pass: 4K and 1 fame."
+
+[sub_resource type="Resource" id="Resource_2eleb"]
+script = ExtResource("4_tmgy1")
+skills = PackedStringArray("piloting")
+destination = "Ganal"
+reward = 4
+fame = 1
+id = &"pirate_trouble"
+title = "Pirate Trouble"
+start_planet = "Bord"
+help = "Job
+Pirate Trouble
+Go to Ganal. Test Piloting. Fail: your ship suffers 1 damage.
+Pass: 4K and 1 fame."
+
+[resource]
+script = ExtResource("5_mwsav")
+cards = Array[ExtResource("1_8otqr")]([SubResource("Resource_q0ntm"), SubResource("Resource_2nsca"), SubResource("Resource_uekej"), SubResource("Resource_04cmr"), SubResource("Resource_f4el2"), SubResource("Resource_kh2do"), SubResource("Resource_vu4ac"), SubResource("Resource_1xw2a"), SubResource("Resource_icktt"), SubResource("Resource_2eleb")])

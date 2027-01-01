@@ -35,6 +35,32 @@ static func _enemy_roll(dice: int) -> Array:
 	return [total, Dice.Face.HIT in faces, Dice.Face.CRIT in faces, faces]
 
 
+## Character abilities that change your dice after the roll.
+static func _abilities(mine: Array, me: PlayerState, notes: PackedStringArray) -> void:
+	if me == null:
+		return
+	match me.ability:
+		&"silas":
+			var worst := mine.find(Dice.Face.BLANK)
+			if worst >= 0:
+				mine[worst] = Dice.roll()
+				notes.append("Silas rerolled a blank")
+		&"ax7":
+			var rerolled := 0
+			for i in mine.size():
+				if mine[i] == Dice.Face.BLANK:
+					mine[i] = Dice.roll()
+					rerolled += 1
+			if rerolled:
+				notes.append("AX-7 rerolled %d dice" % rerolled)
+		&"rhea":
+			var focus := mine.find(Dice.Face.FOCUS)
+			if focus >= 0 and not me.focus_used:
+				me.focus_used = true
+				mine[focus] = Dice.Face.CRIT
+				notes.append("Rhea turned a Focus into a Crit")
+
+
 static func _show(title: String, mine: Array, enemy: Array, notes: PackedStringArray, result: Result) -> void:
 	Dice.record(title, [["You", mine], ["Enemy", enemy]], notes,
 		"%s  %d vs %d damage" % ["Victory" if result.won else "Defeat", result.dealt, result.taken], result.won)
@@ -58,8 +84,9 @@ static func ground(attack: int, enemy_attack: int, loadout: Loadout) -> Result:
 	var used_vibroax := false
 	var used_vibroknife := false
 	for i in attack:
-		var face := _attack_roll(loadout.has_item(&"targeting_computer"), notes)
-		mine.append(face)
+		mine.append(_attack_roll(loadout.has_item(&"targeting_computer"), notes))
+	_abilities(mine, loadout.owner, notes)
+	for face: Dice.Face in mine:
 		dealt += _damage(face)
 		if face != Dice.Face.FOCUS:
 			continue
@@ -85,6 +112,8 @@ static func ground(attack: int, enemy_attack: int, loadout: Loadout) -> Result:
 		if result.taken > 2:
 			notes.append("Blaster rifle limited your damage to 2")
 		result.taken = mini(result.taken, 2)
+	if result.won and loadout.owner:
+		loadout.owner.combats_won += 1
 	_show("Ground combat", mine, enemy[3], notes, result)
 	return result
 
@@ -102,8 +131,9 @@ static func ship(attack: int, enemy_attack: int, loadout: Loadout) -> Result:
 	if loadout.has_item(&"autoblaster"):
 		conversions = 1 if tactics else 2
 	for i in attack:
-		var face := _attack_roll(loadout.has_item(&"targeting_computer"), notes)
-		mine.append(face)
+		mine.append(_attack_roll(loadout.has_item(&"targeting_computer"), notes))
+	_abilities(mine, loadout.owner, notes)
+	for face: Dice.Face in mine:
 		dealt += _damage(face)
 		if face == Dice.Face.FOCUS and conversions > 0:
 			conversions -= 1
@@ -119,5 +149,7 @@ static func ship(attack: int, enemy_attack: int, loadout: Loadout) -> Result:
 	if taken < enemy[0]:
 		notes.append("Ion cannon blocked %d damage" % (enemy[0] - maxi(taken, 0)))
 	var result := _result(dealt, taken)
+	if result.won and loadout.owner:
+		loadout.owner.combats_won += 1
 	_show("Ship combat", mine, enemy[3], notes, result)
 	return result

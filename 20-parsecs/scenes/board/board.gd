@@ -119,6 +119,25 @@ func press(space: Space) -> void:
 		space_pressed.emit(space)
 
 
+func player_token() -> Sprite2D:
+	return _player_token
+
+
+## Hands the "player" role to another ship, without moving anything.
+func set_seat(token: Sprite2D, at: Space) -> void:
+	_player_token = token
+	player_space = at
+
+
+func spaces() -> Array:
+	return _spaces.values()
+
+
+## Number of moves between two spaces.
+func distance(from: Space, to: Space) -> int:
+	return maxi(_astar.get_id_path(from.id, to.id).size() - 1, 0)
+
+
 func maelstrom() -> Space:
 	for space: Space in _spaces.values():
 		if space.hazard:
@@ -185,9 +204,9 @@ func mark_targets(targets: Dictionary) -> void:
 		space.mark_targets(targets)
 
 
-func set_contacts_enabled(enabled: bool) -> void:
+func set_contacts_enabled(enabled: bool, reach := 0) -> void:
 	for space: Space in _spaces.values():
-		space.set_contacts_enabled(enabled and space == player_space and space.is_planet())
+		space.set_contacts_enabled(enabled and space.is_planet() and distance(player_space, space) <= reach)
 
 
 func remove_contact(contact_name: String) -> void:
